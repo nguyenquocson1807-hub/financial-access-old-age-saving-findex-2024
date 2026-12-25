@@ -1,0 +1,2109 @@
+model,codewb
+LMIC M5 old dependency,ALB
+LMIC M5 old dependency,ARG
+LMIC M5 old dependency,ARM
+LMIC M5 old dependency,AZE
+LMIC M5 old dependency,BGD
+LMIC M5 old dependency,BLZ
+LMIC M5 old dependency,BEN
+LMIC M5 old dependency,BOL
+LMIC M5 old dependency,BIH
+LMIC M5 old dependency,BWA
+LMIC M5 old dependency,BRA
+LMIC M5 old dependency,BGR
+LMIC M5 old dependency,BFA
+LMIC M5 old dependency,KHM
+LMIC M5 old dependency,CMR
+LMIC M5 old dependency,TCD
+LMIC M5 old dependency,COL
+LMIC M5 old dependency,COM
+LMIC M5 old dependency,COD
+LMIC M5 old dependency,COG
+LMIC M5 old dependency,CRI
+LMIC M5 old dependency,CIV
+LMIC M5 old dependency,DOM
+LMIC M5 old dependency,ECU
+LMIC M5 old dependency,EGY
+LMIC M5 old dependency,SLV
+LMIC M5 old dependency,SWZ
+LMIC M5 old dependency,ETH
+LMIC M5 old dependency,GAB
+LMIC M5 old dependency,GMB
+LMIC M5 old dependency,GEO
+LMIC M5 old dependency,GHA
+LMIC M5 old dependency,GTM
+LMIC M5 old dependency,GIN
+LMIC M5 old dependency,HND
+LMIC M5 old dependency,IND
+LMIC M5 old dependency,IDN
+LMIC M5 old dependency,IRQ
+LMIC M5 old dependency,JOR
+LMIC M5 old dependency,KAZ
+LMIC M5 old dependency,KEN
+LMIC M5 old dependency,XKX
+LMIC M5 old dependency,KGZ
+LMIC M5 old dependency,LAO
+LMIC M5 old dependency,LBN
+LMIC M5 old dependency,LSO
+LMIC M5 old dependency,LBR
+LMIC M5 old dependency,MDG
+LMIC M5 old dependency,MWI
+LMIC M5 old dependency,MYS
+LMIC M5 old dependency,MLI
+LMIC M5 old dependency,MRT
+LMIC M5 old dependency,MEX
+LMIC M5 old dependency,MDA
+LMIC M5 old dependency,MNG
+LMIC M5 old dependency,MNE
+LMIC M5 old dependency,MAR
+LMIC M5 old dependency,MOZ
+LMIC M5 old dependency,NAM
+LMIC M5 old dependency,NPL
+LMIC M5 old dependency,NIC
+LMIC M5 old dependency,NER
+LMIC M5 old dependency,NGA
+LMIC M5 old dependency,MKD
+LMIC M5 old dependency,PAK
+LMIC M5 old dependency,PRY
+LMIC M5 old dependency,PER
+LMIC M5 old dependency,PHL
+LMIC M5 old dependency,SEN
+LMIC M5 old dependency,SRB
+LMIC M5 old dependency,SLE
+LMIC M5 old dependency,ZAF
+LMIC M5 old dependency,LKA
+LMIC M5 old dependency,TJK
+LMIC M5 old dependency,TZA
+LMIC M5 old dependency,THA
+LMIC M5 old dependency,TGO
+LMIC M5 old dependency,TUN
+LMIC M5 old dependency,TUR
+LMIC M5 old dependency,UGA
+LMIC M5 old dependency,UZB
+LMIC M5 old dependency,VEN
+LMIC M5 old dependency,VNM
+LMIC M5 old dependency,PSE
+LMIC M5 old dependency,ZMB
+LMIC M5 old dependency,ZWE
+LMIC M6 life expectancy,ALB
+LMIC M6 life expectancy,ARG
+LMIC M6 life expectancy,ARM
+LMIC M6 life expectancy,AZE
+LMIC M6 life expectancy,BGD
+LMIC M6 life expectancy,BLZ
+LMIC M6 life expectancy,BEN
+LMIC M6 life expectancy,BOL
+LMIC M6 life expectancy,BIH
+LMIC M6 life expectancy,BWA
+LMIC M6 life expectancy,BRA
+LMIC M6 life expectancy,BGR
+LMIC M6 life expectancy,BFA
+LMIC M6 life expectancy,KHM
+LMIC M6 life expectancy,CMR
+LMIC M6 life expectancy,TCD
+LMIC M6 life expectancy,COL
+LMIC M6 life expectancy,COM
+LMIC M6 life expectancy,COD
+LMIC M6 life expectancy,COG
+LMIC M6 life expectancy,CRI
+LMIC M6 life expectancy,CIV
+LMIC M6 life expectancy,DOM
+LMIC M6 life expectancy,ECU
+LMIC M6 life expectancy,EGY
+LMIC M6 life expectancy,SLV
+LMIC M6 life expectancy,SWZ
+LMIC M6 life expectancy,ETH
+LMIC M6 life expectancy,GAB
+LMIC M6 life expectancy,GMB
+LMIC M6 life expectancy,GEO
+LMIC M6 life expectancy,GHA
+LMIC M6 life expectancy,GTM
+LMIC M6 life expectancy,GIN
+LMIC M6 life expectancy,HND
+LMIC M6 life expectancy,IND
+LMIC M6 life expectancy,IDN
+LMIC M6 life expectancy,IRQ
+LMIC M6 life expectancy,JOR
+LMIC M6 life expectancy,KAZ
+LMIC M6 life expectancy,KEN
+LMIC M6 life expectancy,XKX
+LMIC M6 life expectancy,KGZ
+LMIC M6 life expectancy,LAO
+LMIC M6 life expectancy,LBN
+LMIC M6 life expectancy,LSO
+LMIC M6 life expectancy,LBR
+LMIC M6 life expectancy,MDG
+LMIC M6 life expectancy,MWI
+LMIC M6 life expectancy,MYS
+LMIC M6 life expectancy,MLI
+LMIC M6 life expectancy,MRT
+LMIC M6 life expectancy,MEX
+LMIC M6 life expectancy,MDA
+LMIC M6 life expectancy,MNG
+LMIC M6 life expectancy,MNE
+LMIC M6 life expectancy,MAR
+LMIC M6 life expectancy,MOZ
+LMIC M6 life expectancy,NAM
+LMIC M6 life expectancy,NPL
+LMIC M6 life expectancy,NIC
+LMIC M6 life expectancy,NER
+LMIC M6 life expectancy,NGA
+LMIC M6 life expectancy,MKD
+LMIC M6 life expectancy,PAK
+LMIC M6 life expectancy,PRY
+LMIC M6 life expectancy,PER
+LMIC M6 life expectancy,PHL
+LMIC M6 life expectancy,SEN
+LMIC M6 life expectancy,SRB
+LMIC M6 life expectancy,SLE
+LMIC M6 life expectancy,ZAF
+LMIC M6 life expectancy,LKA
+LMIC M6 life expectancy,TJK
+LMIC M6 life expectancy,TZA
+LMIC M6 life expectancy,THA
+LMIC M6 life expectancy,TGO
+LMIC M6 life expectancy,TUN
+LMIC M6 life expectancy,TUR
+LMIC M6 life expectancy,UGA
+LMIC M6 life expectancy,UZB
+LMIC M6 life expectancy,VEN
+LMIC M6 life expectancy,VNM
+LMIC M6 life expectancy,PSE
+LMIC M6 life expectancy,ZMB
+LMIC M6 life expectancy,ZWE
+LMIC M7 GDP and Gini,ALB
+LMIC M7 GDP and Gini,ARG
+LMIC M7 GDP and Gini,ARM
+LMIC M7 GDP and Gini,BGD
+LMIC M7 GDP and Gini,BLZ
+LMIC M7 GDP and Gini,BEN
+LMIC M7 GDP and Gini,BOL
+LMIC M7 GDP and Gini,BIH
+LMIC M7 GDP and Gini,BRA
+LMIC M7 GDP and Gini,BGR
+LMIC M7 GDP and Gini,BFA
+LMIC M7 GDP and Gini,CMR
+LMIC M7 GDP and Gini,TCD
+LMIC M7 GDP and Gini,COL
+LMIC M7 GDP and Gini,COM
+LMIC M7 GDP and Gini,COD
+LMIC M7 GDP and Gini,CRI
+LMIC M7 GDP and Gini,CIV
+LMIC M7 GDP and Gini,DOM
+LMIC M7 GDP and Gini,ECU
+LMIC M7 GDP and Gini,EGY
+LMIC M7 GDP and Gini,SLV
+LMIC M7 GDP and Gini,ETH
+LMIC M7 GDP and Gini,GMB
+LMIC M7 GDP and Gini,GEO
+LMIC M7 GDP and Gini,GTM
+LMIC M7 GDP and Gini,GIN
+LMIC M7 GDP and Gini,HND
+LMIC M7 GDP and Gini,IND
+LMIC M7 GDP and Gini,IDN
+LMIC M7 GDP and Gini,IRQ
+LMIC M7 GDP and Gini,KAZ
+LMIC M7 GDP and Gini,KEN
+LMIC M7 GDP and Gini,XKX
+LMIC M7 GDP and Gini,KGZ
+LMIC M7 GDP and Gini,LAO
+LMIC M7 GDP and Gini,LBN
+LMIC M7 GDP and Gini,MDG
+LMIC M7 GDP and Gini,MWI
+LMIC M7 GDP and Gini,MYS
+LMIC M7 GDP and Gini,MLI
+LMIC M7 GDP and Gini,MRT
+LMIC M7 GDP and Gini,MEX
+LMIC M7 GDP and Gini,MDA
+LMIC M7 GDP and Gini,MNG
+LMIC M7 GDP and Gini,MNE
+LMIC M7 GDP and Gini,MOZ
+LMIC M7 GDP and Gini,NPL
+LMIC M7 GDP and Gini,NER
+LMIC M7 GDP and Gini,NGA
+LMIC M7 GDP and Gini,MKD
+LMIC M7 GDP and Gini,PAK
+LMIC M7 GDP and Gini,PRY
+LMIC M7 GDP and Gini,PER
+LMIC M7 GDP and Gini,PHL
+LMIC M7 GDP and Gini,SEN
+LMIC M7 GDP and Gini,SRB
+LMIC M7 GDP and Gini,SLE
+LMIC M7 GDP and Gini,ZAF
+LMIC M7 GDP and Gini,LKA
+LMIC M7 GDP and Gini,TJK
+LMIC M7 GDP and Gini,TZA
+LMIC M7 GDP and Gini,THA
+LMIC M7 GDP and Gini,TGO
+LMIC M7 GDP and Gini,TUN
+LMIC M7 GDP and Gini,TUR
+LMIC M7 GDP and Gini,UGA
+LMIC M7 GDP and Gini,UZB
+LMIC M7 GDP and Gini,VNM
+LMIC M7 GDP and Gini,PSE
+LMIC M7 GDP and Gini,ZMB
+LMIC M7 GDP and Gini,ZWE
+LMIC M8 all WDI,ALB
+LMIC M8 all WDI,ARG
+LMIC M8 all WDI,ARM
+LMIC M8 all WDI,BGD
+LMIC M8 all WDI,BLZ
+LMIC M8 all WDI,BEN
+LMIC M8 all WDI,BOL
+LMIC M8 all WDI,BIH
+LMIC M8 all WDI,BRA
+LMIC M8 all WDI,BGR
+LMIC M8 all WDI,BFA
+LMIC M8 all WDI,CMR
+LMIC M8 all WDI,TCD
+LMIC M8 all WDI,COL
+LMIC M8 all WDI,COM
+LMIC M8 all WDI,COD
+LMIC M8 all WDI,CRI
+LMIC M8 all WDI,CIV
+LMIC M8 all WDI,DOM
+LMIC M8 all WDI,ECU
+LMIC M8 all WDI,EGY
+LMIC M8 all WDI,SLV
+LMIC M8 all WDI,ETH
+LMIC M8 all WDI,GMB
+LMIC M8 all WDI,GEO
+LMIC M8 all WDI,GTM
+LMIC M8 all WDI,GIN
+LMIC M8 all WDI,HND
+LMIC M8 all WDI,IND
+LMIC M8 all WDI,IDN
+LMIC M8 all WDI,IRQ
+LMIC M8 all WDI,KAZ
+LMIC M8 all WDI,KEN
+LMIC M8 all WDI,XKX
+LMIC M8 all WDI,KGZ
+LMIC M8 all WDI,LAO
+LMIC M8 all WDI,LBN
+LMIC M8 all WDI,MDG
+LMIC M8 all WDI,MWI
+LMIC M8 all WDI,MYS
+LMIC M8 all WDI,MLI
+LMIC M8 all WDI,MRT
+LMIC M8 all WDI,MEX
+LMIC M8 all WDI,MDA
+LMIC M8 all WDI,MNG
+LMIC M8 all WDI,MNE
+LMIC M8 all WDI,MOZ
+LMIC M8 all WDI,NPL
+LMIC M8 all WDI,NER
+LMIC M8 all WDI,NGA
+LMIC M8 all WDI,MKD
+LMIC M8 all WDI,PAK
+LMIC M8 all WDI,PRY
+LMIC M8 all WDI,PER
+LMIC M8 all WDI,PHL
+LMIC M8 all WDI,SEN
+LMIC M8 all WDI,SRB
+LMIC M8 all WDI,SLE
+LMIC M8 all WDI,ZAF
+LMIC M8 all WDI,LKA
+LMIC M8 all WDI,TJK
+LMIC M8 all WDI,TZA
+LMIC M8 all WDI,THA
+LMIC M8 all WDI,TGO
+LMIC M8 all WDI,TUN
+LMIC M8 all WDI,TUR
+LMIC M8 all WDI,UGA
+LMIC M8 all WDI,UZB
+LMIC M8 all WDI,VNM
+LMIC M8 all WDI,PSE
+LMIC M8 all WDI,ZMB
+LMIC M8 all WDI,ZWE
+LMIC M4 on M8 sample,ALB
+LMIC M4 on M8 sample,ARG
+LMIC M4 on M8 sample,ARM
+LMIC M4 on M8 sample,BGD
+LMIC M4 on M8 sample,BLZ
+LMIC M4 on M8 sample,BEN
+LMIC M4 on M8 sample,BOL
+LMIC M4 on M8 sample,BIH
+LMIC M4 on M8 sample,BRA
+LMIC M4 on M8 sample,BGR
+LMIC M4 on M8 sample,BFA
+LMIC M4 on M8 sample,CMR
+LMIC M4 on M8 sample,TCD
+LMIC M4 on M8 sample,COL
+LMIC M4 on M8 sample,COM
+LMIC M4 on M8 sample,COD
+LMIC M4 on M8 sample,CRI
+LMIC M4 on M8 sample,CIV
+LMIC M4 on M8 sample,DOM
+LMIC M4 on M8 sample,ECU
+LMIC M4 on M8 sample,EGY
+LMIC M4 on M8 sample,SLV
+LMIC M4 on M8 sample,ETH
+LMIC M4 on M8 sample,GMB
+LMIC M4 on M8 sample,GEO
+LMIC M4 on M8 sample,GTM
+LMIC M4 on M8 sample,GIN
+LMIC M4 on M8 sample,HND
+LMIC M4 on M8 sample,IND
+LMIC M4 on M8 sample,IDN
+LMIC M4 on M8 sample,IRQ
+LMIC M4 on M8 sample,KAZ
+LMIC M4 on M8 sample,KEN
+LMIC M4 on M8 sample,XKX
+LMIC M4 on M8 sample,KGZ
+LMIC M4 on M8 sample,LAO
+LMIC M4 on M8 sample,LBN
+LMIC M4 on M8 sample,MDG
+LMIC M4 on M8 sample,MWI
+LMIC M4 on M8 sample,MYS
+LMIC M4 on M8 sample,MLI
+LMIC M4 on M8 sample,MRT
+LMIC M4 on M8 sample,MEX
+LMIC M4 on M8 sample,MDA
+LMIC M4 on M8 sample,MNG
+LMIC M4 on M8 sample,MNE
+LMIC M4 on M8 sample,MOZ
+LMIC M4 on M8 sample,NPL
+LMIC M4 on M8 sample,NER
+LMIC M4 on M8 sample,NGA
+LMIC M4 on M8 sample,MKD
+LMIC M4 on M8 sample,PAK
+LMIC M4 on M8 sample,PRY
+LMIC M4 on M8 sample,PER
+LMIC M4 on M8 sample,PHL
+LMIC M4 on M8 sample,SEN
+LMIC M4 on M8 sample,SRB
+LMIC M4 on M8 sample,SLE
+LMIC M4 on M8 sample,ZAF
+LMIC M4 on M8 sample,LKA
+LMIC M4 on M8 sample,TJK
+LMIC M4 on M8 sample,TZA
+LMIC M4 on M8 sample,THA
+LMIC M4 on M8 sample,TGO
+LMIC M4 on M8 sample,TUN
+LMIC M4 on M8 sample,TUR
+LMIC M4 on M8 sample,UGA
+LMIC M4 on M8 sample,UZB
+LMIC M4 on M8 sample,VNM
+LMIC M4 on M8 sample,PSE
+LMIC M4 on M8 sample,ZMB
+LMIC M4 on M8 sample,ZWE
+All social insurance common M8,ALB
+All social insurance common M8,ARG
+All social insurance common M8,ARM
+All social insurance common M8,BGD
+All social insurance common M8,BEN
+All social insurance common M8,BOL
+All social insurance common M8,BRA
+All social insurance common M8,BFA
+All social insurance common M8,CMR
+All social insurance common M8,TCD
+All social insurance common M8,COL
+All social insurance common M8,COM
+All social insurance common M8,CRI
+All social insurance common M8,CIV
+All social insurance common M8,DOM
+All social insurance common M8,ECU
+All social insurance common M8,SLV
+All social insurance common M8,ETH
+All social insurance common M8,GIN
+All social insurance common M8,HND
+All social insurance common M8,IDN
+All social insurance common M8,KAZ
+All social insurance common M8,KGZ
+All social insurance common M8,LAO
+All social insurance common M8,MWI
+All social insurance common M8,MLI
+All social insurance common M8,MEX
+All social insurance common M8,MDA
+All social insurance common M8,MNG
+All social insurance common M8,MOZ
+All social insurance common M8,NER
+All social insurance common M8,NGA
+All social insurance common M8,PAK
+All social insurance common M8,PRY
+All social insurance common M8,PER
+All social insurance common M8,PHL
+All social insurance common M8,SEN
+All social insurance common M8,SRB
+All social insurance common M8,SLE
+All social insurance common M8,ZAF
+All social insurance common M8,LKA
+All social insurance common M8,THA
+All social insurance common M8,TGO
+All social insurance common M8,TUR
+All social insurance common M8,UZB
+All social insurance common M8,VNM
+All social insurance common M8,ZWE
+All social insurance common M9,ALB
+All social insurance common M9,ARG
+All social insurance common M9,ARM
+All social insurance common M9,BGD
+All social insurance common M9,BEN
+All social insurance common M9,BOL
+All social insurance common M9,BRA
+All social insurance common M9,BFA
+All social insurance common M9,CMR
+All social insurance common M9,TCD
+All social insurance common M9,COL
+All social insurance common M9,COM
+All social insurance common M9,CRI
+All social insurance common M9,CIV
+All social insurance common M9,DOM
+All social insurance common M9,ECU
+All social insurance common M9,SLV
+All social insurance common M9,ETH
+All social insurance common M9,GIN
+All social insurance common M9,HND
+All social insurance common M9,IDN
+All social insurance common M9,KAZ
+All social insurance common M9,KGZ
+All social insurance common M9,LAO
+All social insurance common M9,MWI
+All social insurance common M9,MLI
+All social insurance common M9,MEX
+All social insurance common M9,MDA
+All social insurance common M9,MNG
+All social insurance common M9,MOZ
+All social insurance common M9,NER
+All social insurance common M9,NGA
+All social insurance common M9,PAK
+All social insurance common M9,PRY
+All social insurance common M9,PER
+All social insurance common M9,PHL
+All social insurance common M9,SEN
+All social insurance common M9,SRB
+All social insurance common M9,SLE
+All social insurance common M9,ZAF
+All social insurance common M9,LKA
+All social insurance common M9,THA
+All social insurance common M9,TGO
+All social insurance common M9,TUR
+All social insurance common M9,UZB
+All social insurance common M9,VNM
+All social insurance common M9,ZWE
+All social insurance lag-adjusted M8,ALB
+All social insurance lag-adjusted M8,ARG
+All social insurance lag-adjusted M8,ARM
+All social insurance lag-adjusted M8,BGD
+All social insurance lag-adjusted M8,BEN
+All social insurance lag-adjusted M8,BOL
+All social insurance lag-adjusted M8,BRA
+All social insurance lag-adjusted M8,BFA
+All social insurance lag-adjusted M8,CMR
+All social insurance lag-adjusted M8,TCD
+All social insurance lag-adjusted M8,COL
+All social insurance lag-adjusted M8,COM
+All social insurance lag-adjusted M8,CRI
+All social insurance lag-adjusted M8,CIV
+All social insurance lag-adjusted M8,DOM
+All social insurance lag-adjusted M8,ECU
+All social insurance lag-adjusted M8,SLV
+All social insurance lag-adjusted M8,ETH
+All social insurance lag-adjusted M8,GIN
+All social insurance lag-adjusted M8,HND
+All social insurance lag-adjusted M8,IDN
+All social insurance lag-adjusted M8,KAZ
+All social insurance lag-adjusted M8,KGZ
+All social insurance lag-adjusted M8,LAO
+All social insurance lag-adjusted M8,MWI
+All social insurance lag-adjusted M8,MLI
+All social insurance lag-adjusted M8,MEX
+All social insurance lag-adjusted M8,MDA
+All social insurance lag-adjusted M8,MNG
+All social insurance lag-adjusted M8,MOZ
+All social insurance lag-adjusted M8,NER
+All social insurance lag-adjusted M8,NGA
+All social insurance lag-adjusted M8,PAK
+All social insurance lag-adjusted M8,PRY
+All social insurance lag-adjusted M8,PER
+All social insurance lag-adjusted M8,PHL
+All social insurance lag-adjusted M8,SEN
+All social insurance lag-adjusted M8,SRB
+All social insurance lag-adjusted M8,SLE
+All social insurance lag-adjusted M8,ZAF
+All social insurance lag-adjusted M8,LKA
+All social insurance lag-adjusted M8,THA
+All social insurance lag-adjusted M8,TGO
+All social insurance lag-adjusted M8,TUR
+All social insurance lag-adjusted M8,UZB
+All social insurance lag-adjusted M8,VNM
+All social insurance lag-adjusted M8,ZWE
+All social insurance lag-adjusted M9,ALB
+All social insurance lag-adjusted M9,ARG
+All social insurance lag-adjusted M9,ARM
+All social insurance lag-adjusted M9,BGD
+All social insurance lag-adjusted M9,BEN
+All social insurance lag-adjusted M9,BOL
+All social insurance lag-adjusted M9,BRA
+All social insurance lag-adjusted M9,BFA
+All social insurance lag-adjusted M9,CMR
+All social insurance lag-adjusted M9,TCD
+All social insurance lag-adjusted M9,COL
+All social insurance lag-adjusted M9,COM
+All social insurance lag-adjusted M9,CRI
+All social insurance lag-adjusted M9,CIV
+All social insurance lag-adjusted M9,DOM
+All social insurance lag-adjusted M9,ECU
+All social insurance lag-adjusted M9,SLV
+All social insurance lag-adjusted M9,ETH
+All social insurance lag-adjusted M9,GIN
+All social insurance lag-adjusted M9,HND
+All social insurance lag-adjusted M9,IDN
+All social insurance lag-adjusted M9,KAZ
+All social insurance lag-adjusted M9,KGZ
+All social insurance lag-adjusted M9,LAO
+All social insurance lag-adjusted M9,MWI
+All social insurance lag-adjusted M9,MLI
+All social insurance lag-adjusted M9,MEX
+All social insurance lag-adjusted M9,MDA
+All social insurance lag-adjusted M9,MNG
+All social insurance lag-adjusted M9,MOZ
+All social insurance lag-adjusted M9,NER
+All social insurance lag-adjusted M9,NGA
+All social insurance lag-adjusted M9,PAK
+All social insurance lag-adjusted M9,PRY
+All social insurance lag-adjusted M9,PER
+All social insurance lag-adjusted M9,PHL
+All social insurance lag-adjusted M9,SEN
+All social insurance lag-adjusted M9,SRB
+All social insurance lag-adjusted M9,SLE
+All social insurance lag-adjusted M9,ZAF
+All social insurance lag-adjusted M9,LKA
+All social insurance lag-adjusted M9,THA
+All social insurance lag-adjusted M9,TGO
+All social insurance lag-adjusted M9,TUR
+All social insurance lag-adjusted M9,UZB
+All social insurance lag-adjusted M9,VNM
+All social insurance lag-adjusted M9,ZWE
+All social insurance recent no-region M8,ARG
+All social insurance recent no-region M8,ARM
+All social insurance recent no-region M8,BGD
+All social insurance recent no-region M8,BEN
+All social insurance recent no-region M8,BOL
+All social insurance recent no-region M8,BRA
+All social insurance recent no-region M8,BFA
+All social insurance recent no-region M8,CMR
+All social insurance recent no-region M8,TCD
+All social insurance recent no-region M8,COL
+All social insurance recent no-region M8,CRI
+All social insurance recent no-region M8,CIV
+All social insurance recent no-region M8,DOM
+All social insurance recent no-region M8,ECU
+All social insurance recent no-region M8,SLV
+All social insurance recent no-region M8,IDN
+All social insurance recent no-region M8,KAZ
+All social insurance recent no-region M8,MLI
+All social insurance recent no-region M8,MEX
+All social insurance recent no-region M8,NER
+All social insurance recent no-region M8,PRY
+All social insurance recent no-region M8,PER
+All social insurance recent no-region M8,SEN
+All social insurance recent no-region M8,SRB
+All social insurance recent no-region M8,ZAF
+All social insurance recent no-region M8,THA
+All social insurance recent no-region M8,TGO
+All social insurance recent no-region M9,ARG
+All social insurance recent no-region M9,ARM
+All social insurance recent no-region M9,BGD
+All social insurance recent no-region M9,BEN
+All social insurance recent no-region M9,BOL
+All social insurance recent no-region M9,BRA
+All social insurance recent no-region M9,BFA
+All social insurance recent no-region M9,CMR
+All social insurance recent no-region M9,TCD
+All social insurance recent no-region M9,COL
+All social insurance recent no-region M9,CRI
+All social insurance recent no-region M9,CIV
+All social insurance recent no-region M9,DOM
+All social insurance recent no-region M9,ECU
+All social insurance recent no-region M9,SLV
+All social insurance recent no-region M9,IDN
+All social insurance recent no-region M9,KAZ
+All social insurance recent no-region M9,MLI
+All social insurance recent no-region M9,MEX
+All social insurance recent no-region M9,NER
+All social insurance recent no-region M9,PRY
+All social insurance recent no-region M9,PER
+All social insurance recent no-region M9,SEN
+All social insurance recent no-region M9,SRB
+All social insurance recent no-region M9,ZAF
+All social insurance recent no-region M9,THA
+All social insurance recent no-region M9,TGO
+Contributory pensions common M8,ALB
+Contributory pensions common M8,ARG
+Contributory pensions common M8,ARM
+Contributory pensions common M8,BGD
+Contributory pensions common M8,BEN
+Contributory pensions common M8,BOL
+Contributory pensions common M8,BRA
+Contributory pensions common M8,BFA
+Contributory pensions common M8,CMR
+Contributory pensions common M8,TCD
+Contributory pensions common M8,COL
+Contributory pensions common M8,COM
+Contributory pensions common M8,CRI
+Contributory pensions common M8,CIV
+Contributory pensions common M8,DOM
+Contributory pensions common M8,ECU
+Contributory pensions common M8,SLV
+Contributory pensions common M8,ETH
+Contributory pensions common M8,GIN
+Contributory pensions common M8,HND
+Contributory pensions common M8,IDN
+Contributory pensions common M8,KAZ
+Contributory pensions common M8,KGZ
+Contributory pensions common M8,LAO
+Contributory pensions common M8,MWI
+Contributory pensions common M8,MLI
+Contributory pensions common M8,MEX
+Contributory pensions common M8,MDA
+Contributory pensions common M8,MNG
+Contributory pensions common M8,MOZ
+Contributory pensions common M8,NER
+Contributory pensions common M8,NGA
+Contributory pensions common M8,PAK
+Contributory pensions common M8,PRY
+Contributory pensions common M8,PER
+Contributory pensions common M8,PHL
+Contributory pensions common M8,SEN
+Contributory pensions common M8,SRB
+Contributory pensions common M8,SLE
+Contributory pensions common M8,ZAF
+Contributory pensions common M8,LKA
+Contributory pensions common M8,THA
+Contributory pensions common M8,TGO
+Contributory pensions common M8,TUR
+Contributory pensions common M8,UZB
+Contributory pensions common M8,VNM
+Contributory pensions common M8,ZWE
+Contributory pensions common M9,ALB
+Contributory pensions common M9,ARG
+Contributory pensions common M9,ARM
+Contributory pensions common M9,BGD
+Contributory pensions common M9,BEN
+Contributory pensions common M9,BOL
+Contributory pensions common M9,BRA
+Contributory pensions common M9,BFA
+Contributory pensions common M9,CMR
+Contributory pensions common M9,TCD
+Contributory pensions common M9,COL
+Contributory pensions common M9,COM
+Contributory pensions common M9,CRI
+Contributory pensions common M9,CIV
+Contributory pensions common M9,DOM
+Contributory pensions common M9,ECU
+Contributory pensions common M9,SLV
+Contributory pensions common M9,ETH
+Contributory pensions common M9,GIN
+Contributory pensions common M9,HND
+Contributory pensions common M9,IDN
+Contributory pensions common M9,KAZ
+Contributory pensions common M9,KGZ
+Contributory pensions common M9,LAO
+Contributory pensions common M9,MWI
+Contributory pensions common M9,MLI
+Contributory pensions common M9,MEX
+Contributory pensions common M9,MDA
+Contributory pensions common M9,MNG
+Contributory pensions common M9,MOZ
+Contributory pensions common M9,NER
+Contributory pensions common M9,NGA
+Contributory pensions common M9,PAK
+Contributory pensions common M9,PRY
+Contributory pensions common M9,PER
+Contributory pensions common M9,PHL
+Contributory pensions common M9,SEN
+Contributory pensions common M9,SRB
+Contributory pensions common M9,SLE
+Contributory pensions common M9,ZAF
+Contributory pensions common M9,LKA
+Contributory pensions common M9,THA
+Contributory pensions common M9,TGO
+Contributory pensions common M9,TUR
+Contributory pensions common M9,UZB
+Contributory pensions common M9,VNM
+Contributory pensions common M9,ZWE
+Contributory pensions lag-adjusted M8,ALB
+Contributory pensions lag-adjusted M8,ARG
+Contributory pensions lag-adjusted M8,ARM
+Contributory pensions lag-adjusted M8,BGD
+Contributory pensions lag-adjusted M8,BEN
+Contributory pensions lag-adjusted M8,BOL
+Contributory pensions lag-adjusted M8,BRA
+Contributory pensions lag-adjusted M8,BFA
+Contributory pensions lag-adjusted M8,CMR
+Contributory pensions lag-adjusted M8,TCD
+Contributory pensions lag-adjusted M8,COL
+Contributory pensions lag-adjusted M8,COM
+Contributory pensions lag-adjusted M8,CRI
+Contributory pensions lag-adjusted M8,CIV
+Contributory pensions lag-adjusted M8,DOM
+Contributory pensions lag-adjusted M8,ECU
+Contributory pensions lag-adjusted M8,SLV
+Contributory pensions lag-adjusted M8,ETH
+Contributory pensions lag-adjusted M8,GIN
+Contributory pensions lag-adjusted M8,HND
+Contributory pensions lag-adjusted M8,IDN
+Contributory pensions lag-adjusted M8,KAZ
+Contributory pensions lag-adjusted M8,KGZ
+Contributory pensions lag-adjusted M8,LAO
+Contributory pensions lag-adjusted M8,MWI
+Contributory pensions lag-adjusted M8,MLI
+Contributory pensions lag-adjusted M8,MEX
+Contributory pensions lag-adjusted M8,MDA
+Contributory pensions lag-adjusted M8,MNG
+Contributory pensions lag-adjusted M8,MOZ
+Contributory pensions lag-adjusted M8,NER
+Contributory pensions lag-adjusted M8,NGA
+Contributory pensions lag-adjusted M8,PAK
+Contributory pensions lag-adjusted M8,PRY
+Contributory pensions lag-adjusted M8,PER
+Contributory pensions lag-adjusted M8,PHL
+Contributory pensions lag-adjusted M8,SEN
+Contributory pensions lag-adjusted M8,SRB
+Contributory pensions lag-adjusted M8,SLE
+Contributory pensions lag-adjusted M8,ZAF
+Contributory pensions lag-adjusted M8,LKA
+Contributory pensions lag-adjusted M8,THA
+Contributory pensions lag-adjusted M8,TGO
+Contributory pensions lag-adjusted M8,TUR
+Contributory pensions lag-adjusted M8,UZB
+Contributory pensions lag-adjusted M8,VNM
+Contributory pensions lag-adjusted M8,ZWE
+Contributory pensions lag-adjusted M9,ALB
+Contributory pensions lag-adjusted M9,ARG
+Contributory pensions lag-adjusted M9,ARM
+Contributory pensions lag-adjusted M9,BGD
+Contributory pensions lag-adjusted M9,BEN
+Contributory pensions lag-adjusted M9,BOL
+Contributory pensions lag-adjusted M9,BRA
+Contributory pensions lag-adjusted M9,BFA
+Contributory pensions lag-adjusted M9,CMR
+Contributory pensions lag-adjusted M9,TCD
+Contributory pensions lag-adjusted M9,COL
+Contributory pensions lag-adjusted M9,COM
+Contributory pensions lag-adjusted M9,CRI
+Contributory pensions lag-adjusted M9,CIV
+Contributory pensions lag-adjusted M9,DOM
+Contributory pensions lag-adjusted M9,ECU
+Contributory pensions lag-adjusted M9,SLV
+Contributory pensions lag-adjusted M9,ETH
+Contributory pensions lag-adjusted M9,GIN
+Contributory pensions lag-adjusted M9,HND
+Contributory pensions lag-adjusted M9,IDN
+Contributory pensions lag-adjusted M9,KAZ
+Contributory pensions lag-adjusted M9,KGZ
+Contributory pensions lag-adjusted M9,LAO
+Contributory pensions lag-adjusted M9,MWI
+Contributory pensions lag-adjusted M9,MLI
+Contributory pensions lag-adjusted M9,MEX
+Contributory pensions lag-adjusted M9,MDA
+Contributory pensions lag-adjusted M9,MNG
+Contributory pensions lag-adjusted M9,MOZ
+Contributory pensions lag-adjusted M9,NER
+Contributory pensions lag-adjusted M9,NGA
+Contributory pensions lag-adjusted M9,PAK
+Contributory pensions lag-adjusted M9,PRY
+Contributory pensions lag-adjusted M9,PER
+Contributory pensions lag-adjusted M9,PHL
+Contributory pensions lag-adjusted M9,SEN
+Contributory pensions lag-adjusted M9,SRB
+Contributory pensions lag-adjusted M9,SLE
+Contributory pensions lag-adjusted M9,ZAF
+Contributory pensions lag-adjusted M9,LKA
+Contributory pensions lag-adjusted M9,THA
+Contributory pensions lag-adjusted M9,TGO
+Contributory pensions lag-adjusted M9,TUR
+Contributory pensions lag-adjusted M9,UZB
+Contributory pensions lag-adjusted M9,VNM
+Contributory pensions lag-adjusted M9,ZWE
+Contributory pensions recent no-region M8,ARG
+Contributory pensions recent no-region M8,ARM
+Contributory pensions recent no-region M8,BGD
+Contributory pensions recent no-region M8,BEN
+Contributory pensions recent no-region M8,BOL
+Contributory pensions recent no-region M8,BRA
+Contributory pensions recent no-region M8,BFA
+Contributory pensions recent no-region M8,CMR
+Contributory pensions recent no-region M8,TCD
+Contributory pensions recent no-region M8,COL
+Contributory pensions recent no-region M8,CRI
+Contributory pensions recent no-region M8,CIV
+Contributory pensions recent no-region M8,DOM
+Contributory pensions recent no-region M8,ECU
+Contributory pensions recent no-region M8,SLV
+Contributory pensions recent no-region M8,IDN
+Contributory pensions recent no-region M8,KAZ
+Contributory pensions recent no-region M8,MLI
+Contributory pensions recent no-region M8,MEX
+Contributory pensions recent no-region M8,NER
+Contributory pensions recent no-region M8,PRY
+Contributory pensions recent no-region M8,PER
+Contributory pensions recent no-region M8,SEN
+Contributory pensions recent no-region M8,SRB
+Contributory pensions recent no-region M8,ZAF
+Contributory pensions recent no-region M8,THA
+Contributory pensions recent no-region M8,TGO
+Contributory pensions recent no-region M9,ARG
+Contributory pensions recent no-region M9,ARM
+Contributory pensions recent no-region M9,BGD
+Contributory pensions recent no-region M9,BEN
+Contributory pensions recent no-region M9,BOL
+Contributory pensions recent no-region M9,BRA
+Contributory pensions recent no-region M9,BFA
+Contributory pensions recent no-region M9,CMR
+Contributory pensions recent no-region M9,TCD
+Contributory pensions recent no-region M9,COL
+Contributory pensions recent no-region M9,CRI
+Contributory pensions recent no-region M9,CIV
+Contributory pensions recent no-region M9,DOM
+Contributory pensions recent no-region M9,ECU
+Contributory pensions recent no-region M9,SLV
+Contributory pensions recent no-region M9,IDN
+Contributory pensions recent no-region M9,KAZ
+Contributory pensions recent no-region M9,MLI
+Contributory pensions recent no-region M9,MEX
+Contributory pensions recent no-region M9,NER
+Contributory pensions recent no-region M9,PRY
+Contributory pensions recent no-region M9,PER
+Contributory pensions recent no-region M9,SEN
+Contributory pensions recent no-region M9,SRB
+Contributory pensions recent no-region M9,ZAF
+Contributory pensions recent no-region M9,THA
+Contributory pensions recent no-region M9,TGO
+Social pensions recent no-region M8,ARM
+Social pensions recent no-region M8,BGD
+Social pensions recent no-region M8,BOL
+Social pensions recent no-region M8,BRA
+Social pensions recent no-region M8,COL
+Social pensions recent no-region M8,CRI
+Social pensions recent no-region M8,ECU
+Social pensions recent no-region M8,SLV
+Social pensions recent no-region M8,GEO
+Social pensions recent no-region M8,IDN
+Social pensions recent no-region M8,KAZ
+Social pensions recent no-region M8,MEX
+Social pensions recent no-region M8,PRY
+Social pensions recent no-region M8,PER
+Social pensions recent no-region M8,SRB
+Social pensions recent no-region M8,ZAF
+Social pensions recent no-region M8,THA
+Social pensions recent no-region M9,ARM
+Social pensions recent no-region M9,BGD
+Social pensions recent no-region M9,BOL
+Social pensions recent no-region M9,BRA
+Social pensions recent no-region M9,COL
+Social pensions recent no-region M9,CRI
+Social pensions recent no-region M9,ECU
+Social pensions recent no-region M9,SLV
+Social pensions recent no-region M9,GEO
+Social pensions recent no-region M9,IDN
+Social pensions recent no-region M9,KAZ
+Social pensions recent no-region M9,MEX
+Social pensions recent no-region M9,PRY
+Social pensions recent no-region M9,PER
+Social pensions recent no-region M9,SRB
+Social pensions recent no-region M9,ZAF
+Social pensions recent no-region M9,THA
+Social pensions common no-region M8,ARM
+Social pensions common no-region M8,BGD
+Social pensions common no-region M8,BOL
+Social pensions common no-region M8,BRA
+Social pensions common no-region M8,COL
+Social pensions common no-region M8,CRI
+Social pensions common no-region M8,DOM
+Social pensions common no-region M8,ECU
+Social pensions common no-region M8,SLV
+Social pensions common no-region M8,GEO
+Social pensions common no-region M8,IDN
+Social pensions common no-region M8,KAZ
+Social pensions common no-region M8,KGZ
+Social pensions common no-region M8,MEX
+Social pensions common no-region M8,MDA
+Social pensions common no-region M8,MNG
+Social pensions common no-region M8,PRY
+Social pensions common no-region M8,PER
+Social pensions common no-region M8,PHL
+Social pensions common no-region M8,SRB
+Social pensions common no-region M8,ZAF
+Social pensions common no-region M8,LKA
+Social pensions common no-region M8,THA
+Social pensions common no-region M8,TUR
+Social pensions common no-region M9,ARM
+Social pensions common no-region M9,BGD
+Social pensions common no-region M9,BOL
+Social pensions common no-region M9,BRA
+Social pensions common no-region M9,COL
+Social pensions common no-region M9,CRI
+Social pensions common no-region M9,DOM
+Social pensions common no-region M9,ECU
+Social pensions common no-region M9,SLV
+Social pensions common no-region M9,GEO
+Social pensions common no-region M9,IDN
+Social pensions common no-region M9,KAZ
+Social pensions common no-region M9,KGZ
+Social pensions common no-region M9,MEX
+Social pensions common no-region M9,MDA
+Social pensions common no-region M9,MNG
+Social pensions common no-region M9,PRY
+Social pensions common no-region M9,PER
+Social pensions common no-region M9,PHL
+Social pensions common no-region M9,SRB
+Social pensions common no-region M9,ZAF
+Social pensions common no-region M9,LKA
+Social pensions common no-region M9,THA
+Social pensions common no-region M9,TUR
+LMIC recent M8,ARG
+LMIC recent M8,ARM
+LMIC recent M8,BGD
+LMIC recent M8,BEN
+LMIC recent M8,BOL
+LMIC recent M8,BIH
+LMIC recent M8,BRA
+LMIC recent M8,BGR
+LMIC recent M8,BFA
+LMIC recent M8,CMR
+LMIC recent M8,TCD
+LMIC recent M8,COL
+LMIC recent M8,COM
+LMIC recent M8,CRI
+LMIC recent M8,CIV
+LMIC recent M8,DOM
+LMIC recent M8,ECU
+LMIC recent M8,EGY
+LMIC recent M8,SLV
+LMIC recent M8,ETH
+LMIC recent M8,GEO
+LMIC recent M8,GTM
+LMIC recent M8,HND
+LMIC recent M8,IND
+LMIC recent M8,IDN
+LMIC recent M8,IRQ
+LMIC recent M8,KAZ
+LMIC recent M8,KEN
+LMIC recent M8,XKX
+LMIC recent M8,KGZ
+LMIC recent M8,LAO
+LMIC recent M8,LBN
+LMIC recent M8,MDG
+LMIC recent M8,MYS
+LMIC recent M8,MLI
+LMIC recent M8,MEX
+LMIC recent M8,MDA
+LMIC recent M8,MNG
+LMIC recent M8,MNE
+LMIC recent M8,MOZ
+LMIC recent M8,NPL
+LMIC recent M8,NER
+LMIC recent M8,NGA
+LMIC recent M8,PAK
+LMIC recent M8,PRY
+LMIC recent M8,PER
+LMIC recent M8,PHL
+LMIC recent M8,SEN
+LMIC recent M8,SRB
+LMIC recent M8,ZAF
+LMIC recent M8,TJK
+LMIC recent M8,THA
+LMIC recent M8,TGO
+LMIC recent M8,TUN
+LMIC recent M8,TUR
+LMIC recent M8,UGA
+LMIC recent M8,UZB
+LMIC recent M8,VNM
+LMIC recent M8,PSE
+LMIC recent M8,ZMB
+LMIC GDP common constant PPP,ALB
+LMIC GDP common constant PPP,ARG
+LMIC GDP common constant PPP,ARM
+LMIC GDP common constant PPP,BGD
+LMIC GDP common constant PPP,BLZ
+LMIC GDP common constant PPP,BEN
+LMIC GDP common constant PPP,BOL
+LMIC GDP common constant PPP,BIH
+LMIC GDP common constant PPP,BRA
+LMIC GDP common constant PPP,BGR
+LMIC GDP common constant PPP,BFA
+LMIC GDP common constant PPP,CMR
+LMIC GDP common constant PPP,TCD
+LMIC GDP common constant PPP,COL
+LMIC GDP common constant PPP,COM
+LMIC GDP common constant PPP,COD
+LMIC GDP common constant PPP,CRI
+LMIC GDP common constant PPP,CIV
+LMIC GDP common constant PPP,DOM
+LMIC GDP common constant PPP,ECU
+LMIC GDP common constant PPP,EGY
+LMIC GDP common constant PPP,SLV
+LMIC GDP common constant PPP,ETH
+LMIC GDP common constant PPP,GMB
+LMIC GDP common constant PPP,GEO
+LMIC GDP common constant PPP,GTM
+LMIC GDP common constant PPP,GIN
+LMIC GDP common constant PPP,HND
+LMIC GDP common constant PPP,IND
+LMIC GDP common constant PPP,IDN
+LMIC GDP common constant PPP,IRQ
+LMIC GDP common constant PPP,KAZ
+LMIC GDP common constant PPP,KEN
+LMIC GDP common constant PPP,XKX
+LMIC GDP common constant PPP,KGZ
+LMIC GDP common constant PPP,LAO
+LMIC GDP common constant PPP,LBN
+LMIC GDP common constant PPP,MDG
+LMIC GDP common constant PPP,MWI
+LMIC GDP common constant PPP,MYS
+LMIC GDP common constant PPP,MLI
+LMIC GDP common constant PPP,MRT
+LMIC GDP common constant PPP,MEX
+LMIC GDP common constant PPP,MDA
+LMIC GDP common constant PPP,MNG
+LMIC GDP common constant PPP,MNE
+LMIC GDP common constant PPP,MOZ
+LMIC GDP common constant PPP,NPL
+LMIC GDP common constant PPP,NER
+LMIC GDP common constant PPP,NGA
+LMIC GDP common constant PPP,MKD
+LMIC GDP common constant PPP,PAK
+LMIC GDP common constant PPP,PRY
+LMIC GDP common constant PPP,PER
+LMIC GDP common constant PPP,PHL
+LMIC GDP common constant PPP,SEN
+LMIC GDP common constant PPP,SRB
+LMIC GDP common constant PPP,SLE
+LMIC GDP common constant PPP,ZAF
+LMIC GDP common constant PPP,LKA
+LMIC GDP common constant PPP,TJK
+LMIC GDP common constant PPP,TZA
+LMIC GDP common constant PPP,THA
+LMIC GDP common constant PPP,TGO
+LMIC GDP common constant PPP,TUN
+LMIC GDP common constant PPP,TUR
+LMIC GDP common constant PPP,UGA
+LMIC GDP common constant PPP,UZB
+LMIC GDP common constant PPP,VNM
+LMIC GDP common constant PPP,PSE
+LMIC GDP common constant PPP,ZMB
+LMIC GDP common constant PPP,ZWE
+LMIC GDP common current PPP,ALB
+LMIC GDP common current PPP,ARG
+LMIC GDP common current PPP,ARM
+LMIC GDP common current PPP,BGD
+LMIC GDP common current PPP,BLZ
+LMIC GDP common current PPP,BEN
+LMIC GDP common current PPP,BOL
+LMIC GDP common current PPP,BIH
+LMIC GDP common current PPP,BRA
+LMIC GDP common current PPP,BGR
+LMIC GDP common current PPP,BFA
+LMIC GDP common current PPP,CMR
+LMIC GDP common current PPP,TCD
+LMIC GDP common current PPP,COL
+LMIC GDP common current PPP,COM
+LMIC GDP common current PPP,COD
+LMIC GDP common current PPP,CRI
+LMIC GDP common current PPP,CIV
+LMIC GDP common current PPP,DOM
+LMIC GDP common current PPP,ECU
+LMIC GDP common current PPP,EGY
+LMIC GDP common current PPP,SLV
+LMIC GDP common current PPP,ETH
+LMIC GDP common current PPP,GMB
+LMIC GDP common current PPP,GEO
+LMIC GDP common current PPP,GTM
+LMIC GDP common current PPP,GIN
+LMIC GDP common current PPP,HND
+LMIC GDP common current PPP,IND
+LMIC GDP common current PPP,IDN
+LMIC GDP common current PPP,IRQ
+LMIC GDP common current PPP,KAZ
+LMIC GDP common current PPP,KEN
+LMIC GDP common current PPP,XKX
+LMIC GDP common current PPP,KGZ
+LMIC GDP common current PPP,LAO
+LMIC GDP common current PPP,LBN
+LMIC GDP common current PPP,MDG
+LMIC GDP common current PPP,MWI
+LMIC GDP common current PPP,MYS
+LMIC GDP common current PPP,MLI
+LMIC GDP common current PPP,MRT
+LMIC GDP common current PPP,MEX
+LMIC GDP common current PPP,MDA
+LMIC GDP common current PPP,MNG
+LMIC GDP common current PPP,MNE
+LMIC GDP common current PPP,MOZ
+LMIC GDP common current PPP,NPL
+LMIC GDP common current PPP,NER
+LMIC GDP common current PPP,NGA
+LMIC GDP common current PPP,MKD
+LMIC GDP common current PPP,PAK
+LMIC GDP common current PPP,PRY
+LMIC GDP common current PPP,PER
+LMIC GDP common current PPP,PHL
+LMIC GDP common current PPP,SEN
+LMIC GDP common current PPP,SRB
+LMIC GDP common current PPP,SLE
+LMIC GDP common current PPP,ZAF
+LMIC GDP common current PPP,LKA
+LMIC GDP common current PPP,TJK
+LMIC GDP common current PPP,TZA
+LMIC GDP common current PPP,THA
+LMIC GDP common current PPP,TGO
+LMIC GDP common current PPP,TUN
+LMIC GDP common current PPP,TUR
+LMIC GDP common current PPP,UGA
+LMIC GDP common current PPP,UZB
+LMIC GDP common current PPP,VNM
+LMIC GDP common current PPP,PSE
+LMIC GDP common current PPP,ZMB
+LMIC GDP common current PPP,ZWE
+All income 2018-2024 M5,ALB
+All income 2018-2024 M5,ARG
+All income 2018-2024 M5,ARM
+All income 2018-2024 M5,AZE
+All income 2018-2024 M5,BGD
+All income 2018-2024 M5,BLZ
+All income 2018-2024 M5,BEN
+All income 2018-2024 M5,BOL
+All income 2018-2024 M5,BIH
+All income 2018-2024 M5,BWA
+All income 2018-2024 M5,BRA
+All income 2018-2024 M5,BGR
+All income 2018-2024 M5,BFA
+All income 2018-2024 M5,KHM
+All income 2018-2024 M5,CMR
+All income 2018-2024 M5,TCD
+All income 2018-2024 M5,COL
+All income 2018-2024 M5,COM
+All income 2018-2024 M5,COD
+All income 2018-2024 M5,COG
+All income 2018-2024 M5,CRI
+All income 2018-2024 M5,CIV
+All income 2018-2024 M5,HRV
+All income 2018-2024 M5,DOM
+All income 2018-2024 M5,ECU
+All income 2018-2024 M5,EGY
+All income 2018-2024 M5,SLV
+All income 2018-2024 M5,SWZ
+All income 2018-2024 M5,ETH
+All income 2018-2024 M5,GAB
+All income 2018-2024 M5,GMB
+All income 2018-2024 M5,GEO
+All income 2018-2024 M5,GHA
+All income 2018-2024 M5,GTM
+All income 2018-2024 M5,GIN
+All income 2018-2024 M5,HND
+All income 2018-2024 M5,IND
+All income 2018-2024 M5,IDN
+All income 2018-2024 M5,IRQ
+All income 2018-2024 M5,JOR
+All income 2018-2024 M5,KAZ
+All income 2018-2024 M5,KEN
+All income 2018-2024 M5,XKX
+All income 2018-2024 M5,KGZ
+All income 2018-2024 M5,LAO
+All income 2018-2024 M5,LBN
+All income 2018-2024 M5,LSO
+All income 2018-2024 M5,LBR
+All income 2018-2024 M5,MDG
+All income 2018-2024 M5,MWI
+All income 2018-2024 M5,MYS
+All income 2018-2024 M5,MLI
+All income 2018-2024 M5,MRT
+All income 2018-2024 M5,MEX
+All income 2018-2024 M5,MDA
+All income 2018-2024 M5,MNG
+All income 2018-2024 M5,MNE
+All income 2018-2024 M5,MAR
+All income 2018-2024 M5,MOZ
+All income 2018-2024 M5,NAM
+All income 2018-2024 M5,NPL
+All income 2018-2024 M5,NIC
+All income 2018-2024 M5,NER
+All income 2018-2024 M5,NGA
+All income 2018-2024 M5,MKD
+All income 2018-2024 M5,PAK
+All income 2018-2024 M5,PAN
+All income 2018-2024 M5,PRY
+All income 2018-2024 M5,PER
+All income 2018-2024 M5,PHL
+All income 2018-2024 M5,POL
+All income 2018-2024 M5,ROU
+All income 2018-2024 M5,SEN
+All income 2018-2024 M5,SRB
+All income 2018-2024 M5,SLE
+All income 2018-2024 M5,ZAF
+All income 2018-2024 M5,LKA
+All income 2018-2024 M5,TJK
+All income 2018-2024 M5,TZA
+All income 2018-2024 M5,THA
+All income 2018-2024 M5,TGO
+All income 2018-2024 M5,TUN
+All income 2018-2024 M5,TUR
+All income 2018-2024 M5,UGA
+All income 2018-2024 M5,UZB
+All income 2018-2024 M5,VEN
+All income 2018-2024 M5,VNM
+All income 2018-2024 M5,PSE
+All income 2018-2024 M5,ZMB
+All income 2018-2024 M5,ZWE
+All income 2018-2024 M6,ALB
+All income 2018-2024 M6,ARG
+All income 2018-2024 M6,ARM
+All income 2018-2024 M6,AZE
+All income 2018-2024 M6,BGD
+All income 2018-2024 M6,BLZ
+All income 2018-2024 M6,BEN
+All income 2018-2024 M6,BOL
+All income 2018-2024 M6,BIH
+All income 2018-2024 M6,BWA
+All income 2018-2024 M6,BRA
+All income 2018-2024 M6,BGR
+All income 2018-2024 M6,BFA
+All income 2018-2024 M6,KHM
+All income 2018-2024 M6,CMR
+All income 2018-2024 M6,TCD
+All income 2018-2024 M6,COL
+All income 2018-2024 M6,COM
+All income 2018-2024 M6,COD
+All income 2018-2024 M6,COG
+All income 2018-2024 M6,CRI
+All income 2018-2024 M6,CIV
+All income 2018-2024 M6,HRV
+All income 2018-2024 M6,DOM
+All income 2018-2024 M6,ECU
+All income 2018-2024 M6,EGY
+All income 2018-2024 M6,SLV
+All income 2018-2024 M6,SWZ
+All income 2018-2024 M6,ETH
+All income 2018-2024 M6,GAB
+All income 2018-2024 M6,GMB
+All income 2018-2024 M6,GEO
+All income 2018-2024 M6,GHA
+All income 2018-2024 M6,GTM
+All income 2018-2024 M6,GIN
+All income 2018-2024 M6,HND
+All income 2018-2024 M6,IND
+All income 2018-2024 M6,IDN
+All income 2018-2024 M6,IRQ
+All income 2018-2024 M6,JOR
+All income 2018-2024 M6,KAZ
+All income 2018-2024 M6,KEN
+All income 2018-2024 M6,XKX
+All income 2018-2024 M6,KGZ
+All income 2018-2024 M6,LAO
+All income 2018-2024 M6,LBN
+All income 2018-2024 M6,LSO
+All income 2018-2024 M6,LBR
+All income 2018-2024 M6,MDG
+All income 2018-2024 M6,MWI
+All income 2018-2024 M6,MYS
+All income 2018-2024 M6,MLI
+All income 2018-2024 M6,MRT
+All income 2018-2024 M6,MEX
+All income 2018-2024 M6,MDA
+All income 2018-2024 M6,MNG
+All income 2018-2024 M6,MNE
+All income 2018-2024 M6,MAR
+All income 2018-2024 M6,MOZ
+All income 2018-2024 M6,NAM
+All income 2018-2024 M6,NPL
+All income 2018-2024 M6,NIC
+All income 2018-2024 M6,NER
+All income 2018-2024 M6,NGA
+All income 2018-2024 M6,MKD
+All income 2018-2024 M6,PAK
+All income 2018-2024 M6,PAN
+All income 2018-2024 M6,PRY
+All income 2018-2024 M6,PER
+All income 2018-2024 M6,PHL
+All income 2018-2024 M6,POL
+All income 2018-2024 M6,ROU
+All income 2018-2024 M6,SEN
+All income 2018-2024 M6,SRB
+All income 2018-2024 M6,SLE
+All income 2018-2024 M6,ZAF
+All income 2018-2024 M6,LKA
+All income 2018-2024 M6,TJK
+All income 2018-2024 M6,TZA
+All income 2018-2024 M6,THA
+All income 2018-2024 M6,TGO
+All income 2018-2024 M6,TUN
+All income 2018-2024 M6,TUR
+All income 2018-2024 M6,UGA
+All income 2018-2024 M6,UZB
+All income 2018-2024 M6,VEN
+All income 2018-2024 M6,VNM
+All income 2018-2024 M6,PSE
+All income 2018-2024 M6,ZMB
+All income 2018-2024 M6,ZWE
+All income 2018-2024 M7,ALB
+All income 2018-2024 M7,ARG
+All income 2018-2024 M7,ARM
+All income 2018-2024 M7,BGD
+All income 2018-2024 M7,BLZ
+All income 2018-2024 M7,BEN
+All income 2018-2024 M7,BOL
+All income 2018-2024 M7,BIH
+All income 2018-2024 M7,BRA
+All income 2018-2024 M7,BGR
+All income 2018-2024 M7,BFA
+All income 2018-2024 M7,CMR
+All income 2018-2024 M7,TCD
+All income 2018-2024 M7,COL
+All income 2018-2024 M7,COM
+All income 2018-2024 M7,COD
+All income 2018-2024 M7,CRI
+All income 2018-2024 M7,CIV
+All income 2018-2024 M7,HRV
+All income 2018-2024 M7,DOM
+All income 2018-2024 M7,ECU
+All income 2018-2024 M7,EGY
+All income 2018-2024 M7,SLV
+All income 2018-2024 M7,ETH
+All income 2018-2024 M7,GMB
+All income 2018-2024 M7,GEO
+All income 2018-2024 M7,GTM
+All income 2018-2024 M7,GIN
+All income 2018-2024 M7,HND
+All income 2018-2024 M7,IND
+All income 2018-2024 M7,IDN
+All income 2018-2024 M7,IRQ
+All income 2018-2024 M7,KAZ
+All income 2018-2024 M7,KEN
+All income 2018-2024 M7,XKX
+All income 2018-2024 M7,KGZ
+All income 2018-2024 M7,LAO
+All income 2018-2024 M7,LBN
+All income 2018-2024 M7,MDG
+All income 2018-2024 M7,MWI
+All income 2018-2024 M7,MYS
+All income 2018-2024 M7,MLI
+All income 2018-2024 M7,MRT
+All income 2018-2024 M7,MEX
+All income 2018-2024 M7,MDA
+All income 2018-2024 M7,MNG
+All income 2018-2024 M7,MNE
+All income 2018-2024 M7,MOZ
+All income 2018-2024 M7,NPL
+All income 2018-2024 M7,NER
+All income 2018-2024 M7,NGA
+All income 2018-2024 M7,MKD
+All income 2018-2024 M7,PAK
+All income 2018-2024 M7,PAN
+All income 2018-2024 M7,PRY
+All income 2018-2024 M7,PER
+All income 2018-2024 M7,PHL
+All income 2018-2024 M7,POL
+All income 2018-2024 M7,ROU
+All income 2018-2024 M7,SEN
+All income 2018-2024 M7,SRB
+All income 2018-2024 M7,SLE
+All income 2018-2024 M7,ZAF
+All income 2018-2024 M7,LKA
+All income 2018-2024 M7,TJK
+All income 2018-2024 M7,TZA
+All income 2018-2024 M7,THA
+All income 2018-2024 M7,TGO
+All income 2018-2024 M7,TUN
+All income 2018-2024 M7,TUR
+All income 2018-2024 M7,UGA
+All income 2018-2024 M7,UZB
+All income 2018-2024 M7,VNM
+All income 2018-2024 M7,PSE
+All income 2018-2024 M7,ZMB
+All income 2018-2024 M7,ZWE
+All income 2018-2024 M8,ALB
+All income 2018-2024 M8,ARG
+All income 2018-2024 M8,ARM
+All income 2018-2024 M8,BGD
+All income 2018-2024 M8,BLZ
+All income 2018-2024 M8,BEN
+All income 2018-2024 M8,BOL
+All income 2018-2024 M8,BIH
+All income 2018-2024 M8,BRA
+All income 2018-2024 M8,BGR
+All income 2018-2024 M8,BFA
+All income 2018-2024 M8,CMR
+All income 2018-2024 M8,TCD
+All income 2018-2024 M8,COL
+All income 2018-2024 M8,COM
+All income 2018-2024 M8,COD
+All income 2018-2024 M8,CRI
+All income 2018-2024 M8,CIV
+All income 2018-2024 M8,HRV
+All income 2018-2024 M8,DOM
+All income 2018-2024 M8,ECU
+All income 2018-2024 M8,EGY
+All income 2018-2024 M8,SLV
+All income 2018-2024 M8,ETH
+All income 2018-2024 M8,GMB
+All income 2018-2024 M8,GEO
+All income 2018-2024 M8,GTM
+All income 2018-2024 M8,GIN
+All income 2018-2024 M8,HND
+All income 2018-2024 M8,IND
+All income 2018-2024 M8,IDN
+All income 2018-2024 M8,IRQ
+All income 2018-2024 M8,KAZ
+All income 2018-2024 M8,KEN
+All income 2018-2024 M8,XKX
+All income 2018-2024 M8,KGZ
+All income 2018-2024 M8,LAO
+All income 2018-2024 M8,LBN
+All income 2018-2024 M8,MDG
+All income 2018-2024 M8,MWI
+All income 2018-2024 M8,MYS
+All income 2018-2024 M8,MLI
+All income 2018-2024 M8,MRT
+All income 2018-2024 M8,MEX
+All income 2018-2024 M8,MDA
+All income 2018-2024 M8,MNG
+All income 2018-2024 M8,MNE
+All income 2018-2024 M8,MOZ
+All income 2018-2024 M8,NPL
+All income 2018-2024 M8,NER
+All income 2018-2024 M8,NGA
+All income 2018-2024 M8,MKD
+All income 2018-2024 M8,PAK
+All income 2018-2024 M8,PAN
+All income 2018-2024 M8,PRY
+All income 2018-2024 M8,PER
+All income 2018-2024 M8,PHL
+All income 2018-2024 M8,POL
+All income 2018-2024 M8,ROU
+All income 2018-2024 M8,SEN
+All income 2018-2024 M8,SRB
+All income 2018-2024 M8,SLE
+All income 2018-2024 M8,ZAF
+All income 2018-2024 M8,LKA
+All income 2018-2024 M8,TJK
+All income 2018-2024 M8,TZA
+All income 2018-2024 M8,THA
+All income 2018-2024 M8,TGO
+All income 2018-2024 M8,TUN
+All income 2018-2024 M8,TUR
+All income 2018-2024 M8,UGA
+All income 2018-2024 M8,UZB
+All income 2018-2024 M8,VNM
+All income 2018-2024 M8,PSE
+All income 2018-2024 M8,ZMB
+All income 2018-2024 M8,ZWE
+All income 2018-2024 M8 common,ALB
+All income 2018-2024 M8 common,ARG
+All income 2018-2024 M8 common,ARM
+All income 2018-2024 M8 common,BGD
+All income 2018-2024 M8 common,BEN
+All income 2018-2024 M8 common,BOL
+All income 2018-2024 M8 common,BRA
+All income 2018-2024 M8 common,BFA
+All income 2018-2024 M8 common,CMR
+All income 2018-2024 M8 common,TCD
+All income 2018-2024 M8 common,COL
+All income 2018-2024 M8 common,COM
+All income 2018-2024 M8 common,CRI
+All income 2018-2024 M8 common,CIV
+All income 2018-2024 M8 common,DOM
+All income 2018-2024 M8 common,ECU
+All income 2018-2024 M8 common,SLV
+All income 2018-2024 M8 common,ETH
+All income 2018-2024 M8 common,GIN
+All income 2018-2024 M8 common,HND
+All income 2018-2024 M8 common,IDN
+All income 2018-2024 M8 common,KAZ
+All income 2018-2024 M8 common,KGZ
+All income 2018-2024 M8 common,LAO
+All income 2018-2024 M8 common,MWI
+All income 2018-2024 M8 common,MLI
+All income 2018-2024 M8 common,MEX
+All income 2018-2024 M8 common,MDA
+All income 2018-2024 M8 common,MNG
+All income 2018-2024 M8 common,MOZ
+All income 2018-2024 M8 common,NER
+All income 2018-2024 M8 common,NGA
+All income 2018-2024 M8 common,PAK
+All income 2018-2024 M8 common,PAN
+All income 2018-2024 M8 common,PRY
+All income 2018-2024 M8 common,PER
+All income 2018-2024 M8 common,PHL
+All income 2018-2024 M8 common,POL
+All income 2018-2024 M8 common,ROU
+All income 2018-2024 M8 common,SEN
+All income 2018-2024 M8 common,SRB
+All income 2018-2024 M8 common,SLE
+All income 2018-2024 M8 common,ZAF
+All income 2018-2024 M8 common,LKA
+All income 2018-2024 M8 common,THA
+All income 2018-2024 M8 common,TGO
+All income 2018-2024 M8 common,TUR
+All income 2018-2024 M8 common,UZB
+All income 2018-2024 M8 common,VNM
+All income 2018-2024 M8 common,ZWE
+All income 2018-2024 M9 common,ALB
+All income 2018-2024 M9 common,ARG
+All income 2018-2024 M9 common,ARM
+All income 2018-2024 M9 common,BGD
+All income 2018-2024 M9 common,BEN
+All income 2018-2024 M9 common,BOL
+All income 2018-2024 M9 common,BRA
+All income 2018-2024 M9 common,BFA
+All income 2018-2024 M9 common,CMR
+All income 2018-2024 M9 common,TCD
+All income 2018-2024 M9 common,COL
+All income 2018-2024 M9 common,COM
+All income 2018-2024 M9 common,CRI
+All income 2018-2024 M9 common,CIV
+All income 2018-2024 M9 common,DOM
+All income 2018-2024 M9 common,ECU
+All income 2018-2024 M9 common,SLV
+All income 2018-2024 M9 common,ETH
+All income 2018-2024 M9 common,GIN
+All income 2018-2024 M9 common,HND
+All income 2018-2024 M9 common,IDN
+All income 2018-2024 M9 common,KAZ
+All income 2018-2024 M9 common,KGZ
+All income 2018-2024 M9 common,LAO
+All income 2018-2024 M9 common,MWI
+All income 2018-2024 M9 common,MLI
+All income 2018-2024 M9 common,MEX
+All income 2018-2024 M9 common,MDA
+All income 2018-2024 M9 common,MNG
+All income 2018-2024 M9 common,MOZ
+All income 2018-2024 M9 common,NER
+All income 2018-2024 M9 common,NGA
+All income 2018-2024 M9 common,PAK
+All income 2018-2024 M9 common,PAN
+All income 2018-2024 M9 common,PRY
+All income 2018-2024 M9 common,PER
+All income 2018-2024 M9 common,PHL
+All income 2018-2024 M9 common,POL
+All income 2018-2024 M9 common,ROU
+All income 2018-2024 M9 common,SEN
+All income 2018-2024 M9 common,SRB
+All income 2018-2024 M9 common,SLE
+All income 2018-2024 M9 common,ZAF
+All income 2018-2024 M9 common,LKA
+All income 2018-2024 M9 common,THA
+All income 2018-2024 M9 common,TGO
+All income 2018-2024 M9 common,TUR
+All income 2018-2024 M9 common,UZB
+All income 2018-2024 M9 common,VNM
+All income 2018-2024 M9 common,ZWE
+All income 2018-2023 M5,ALB
+All income 2018-2023 M5,ARG
+All income 2018-2023 M5,ARM
+All income 2018-2023 M5,AZE
+All income 2018-2023 M5,BGD
+All income 2018-2023 M5,BLZ
+All income 2018-2023 M5,BEN
+All income 2018-2023 M5,BOL
+All income 2018-2023 M5,BIH
+All income 2018-2023 M5,BWA
+All income 2018-2023 M5,BRA
+All income 2018-2023 M5,BGR
+All income 2018-2023 M5,BFA
+All income 2018-2023 M5,KHM
+All income 2018-2023 M5,CMR
+All income 2018-2023 M5,TCD
+All income 2018-2023 M5,COL
+All income 2018-2023 M5,COM
+All income 2018-2023 M5,COD
+All income 2018-2023 M5,COG
+All income 2018-2023 M5,CRI
+All income 2018-2023 M5,CIV
+All income 2018-2023 M5,HRV
+All income 2018-2023 M5,DOM
+All income 2018-2023 M5,ECU
+All income 2018-2023 M5,EGY
+All income 2018-2023 M5,SLV
+All income 2018-2023 M5,SWZ
+All income 2018-2023 M5,ETH
+All income 2018-2023 M5,GAB
+All income 2018-2023 M5,GMB
+All income 2018-2023 M5,GEO
+All income 2018-2023 M5,GHA
+All income 2018-2023 M5,GTM
+All income 2018-2023 M5,GIN
+All income 2018-2023 M5,HND
+All income 2018-2023 M5,IND
+All income 2018-2023 M5,IDN
+All income 2018-2023 M5,IRQ
+All income 2018-2023 M5,JOR
+All income 2018-2023 M5,KAZ
+All income 2018-2023 M5,KEN
+All income 2018-2023 M5,XKX
+All income 2018-2023 M5,KGZ
+All income 2018-2023 M5,LAO
+All income 2018-2023 M5,LBN
+All income 2018-2023 M5,LSO
+All income 2018-2023 M5,LBR
+All income 2018-2023 M5,MDG
+All income 2018-2023 M5,MWI
+All income 2018-2023 M5,MYS
+All income 2018-2023 M5,MLI
+All income 2018-2023 M5,MRT
+All income 2018-2023 M5,MEX
+All income 2018-2023 M5,MDA
+All income 2018-2023 M5,MNG
+All income 2018-2023 M5,MNE
+All income 2018-2023 M5,MAR
+All income 2018-2023 M5,MOZ
+All income 2018-2023 M5,NAM
+All income 2018-2023 M5,NPL
+All income 2018-2023 M5,NIC
+All income 2018-2023 M5,NER
+All income 2018-2023 M5,NGA
+All income 2018-2023 M5,MKD
+All income 2018-2023 M5,PAK
+All income 2018-2023 M5,PAN
+All income 2018-2023 M5,PRY
+All income 2018-2023 M5,PER
+All income 2018-2023 M5,PHL
+All income 2018-2023 M5,POL
+All income 2018-2023 M5,ROU
+All income 2018-2023 M5,SEN
+All income 2018-2023 M5,SRB
+All income 2018-2023 M5,SLE
+All income 2018-2023 M5,ZAF
+All income 2018-2023 M5,LKA
+All income 2018-2023 M5,TJK
+All income 2018-2023 M5,TZA
+All income 2018-2023 M5,THA
+All income 2018-2023 M5,TGO
+All income 2018-2023 M5,TUN
+All income 2018-2023 M5,TUR
+All income 2018-2023 M5,UGA
+All income 2018-2023 M5,UZB
+All income 2018-2023 M5,VEN
+All income 2018-2023 M5,VNM
+All income 2018-2023 M5,PSE
+All income 2018-2023 M5,ZMB
+All income 2018-2023 M5,ZWE
+All income 2018-2023 M6,ALB
+All income 2018-2023 M6,ARG
+All income 2018-2023 M6,ARM
+All income 2018-2023 M6,AZE
+All income 2018-2023 M6,BGD
+All income 2018-2023 M6,BLZ
+All income 2018-2023 M6,BEN
+All income 2018-2023 M6,BOL
+All income 2018-2023 M6,BIH
+All income 2018-2023 M6,BWA
+All income 2018-2023 M6,BRA
+All income 2018-2023 M6,BGR
+All income 2018-2023 M6,BFA
+All income 2018-2023 M6,KHM
+All income 2018-2023 M6,CMR
+All income 2018-2023 M6,TCD
+All income 2018-2023 M6,COL
+All income 2018-2023 M6,COM
+All income 2018-2023 M6,COD
+All income 2018-2023 M6,COG
+All income 2018-2023 M6,CRI
+All income 2018-2023 M6,CIV
+All income 2018-2023 M6,HRV
+All income 2018-2023 M6,DOM
+All income 2018-2023 M6,ECU
+All income 2018-2023 M6,EGY
+All income 2018-2023 M6,SLV
+All income 2018-2023 M6,SWZ
+All income 2018-2023 M6,ETH
+All income 2018-2023 M6,GAB
+All income 2018-2023 M6,GMB
+All income 2018-2023 M6,GEO
+All income 2018-2023 M6,GHA
+All income 2018-2023 M6,GTM
+All income 2018-2023 M6,GIN
+All income 2018-2023 M6,HND
+All income 2018-2023 M6,IND
+All income 2018-2023 M6,IDN
+All income 2018-2023 M6,IRQ
+All income 2018-2023 M6,JOR
+All income 2018-2023 M6,KAZ
+All income 2018-2023 M6,KEN
+All income 2018-2023 M6,XKX
+All income 2018-2023 M6,KGZ
+All income 2018-2023 M6,LAO
+All income 2018-2023 M6,LBN
+All income 2018-2023 M6,LSO
+All income 2018-2023 M6,LBR
+All income 2018-2023 M6,MDG
+All income 2018-2023 M6,MWI
+All income 2018-2023 M6,MYS
+All income 2018-2023 M6,MLI
+All income 2018-2023 M6,MRT
+All income 2018-2023 M6,MEX
+All income 2018-2023 M6,MDA
+All income 2018-2023 M6,MNG
+All income 2018-2023 M6,MNE
+All income 2018-2023 M6,MAR
+All income 2018-2023 M6,MOZ
+All income 2018-2023 M6,NAM
+All income 2018-2023 M6,NPL
+All income 2018-2023 M6,NIC
+All income 2018-2023 M6,NER
+All income 2018-2023 M6,NGA
+All income 2018-2023 M6,MKD
+All income 2018-2023 M6,PAK
+All income 2018-2023 M6,PAN
+All income 2018-2023 M6,PRY
+All income 2018-2023 M6,PER
+All income 2018-2023 M6,PHL
+All income 2018-2023 M6,POL
+All income 2018-2023 M6,ROU
+All income 2018-2023 M6,SEN
+All income 2018-2023 M6,SRB
+All income 2018-2023 M6,SLE
+All income 2018-2023 M6,ZAF
+All income 2018-2023 M6,LKA
+All income 2018-2023 M6,TJK
+All income 2018-2023 M6,TZA
+All income 2018-2023 M6,THA
+All income 2018-2023 M6,TGO
+All income 2018-2023 M6,TUN
+All income 2018-2023 M6,TUR
+All income 2018-2023 M6,UGA
+All income 2018-2023 M6,UZB
+All income 2018-2023 M6,VEN
+All income 2018-2023 M6,VNM
+All income 2018-2023 M6,PSE
+All income 2018-2023 M6,ZMB
+All income 2018-2023 M6,ZWE
+All income 2018-2023 M7,ALB
+All income 2018-2023 M7,ARG
+All income 2018-2023 M7,ARM
+All income 2018-2023 M7,BGD
+All income 2018-2023 M7,BLZ
+All income 2018-2023 M7,BEN
+All income 2018-2023 M7,BOL
+All income 2018-2023 M7,BIH
+All income 2018-2023 M7,BRA
+All income 2018-2023 M7,BGR
+All income 2018-2023 M7,BFA
+All income 2018-2023 M7,CMR
+All income 2018-2023 M7,TCD
+All income 2018-2023 M7,COL
+All income 2018-2023 M7,COM
+All income 2018-2023 M7,COD
+All income 2018-2023 M7,CRI
+All income 2018-2023 M7,CIV
+All income 2018-2023 M7,HRV
+All income 2018-2023 M7,DOM
+All income 2018-2023 M7,ECU
+All income 2018-2023 M7,EGY
+All income 2018-2023 M7,SLV
+All income 2018-2023 M7,ETH
+All income 2018-2023 M7,GMB
+All income 2018-2023 M7,GEO
+All income 2018-2023 M7,GTM
+All income 2018-2023 M7,GIN
+All income 2018-2023 M7,HND
+All income 2018-2023 M7,IND
+All income 2018-2023 M7,IDN
+All income 2018-2023 M7,IRQ
+All income 2018-2023 M7,KAZ
+All income 2018-2023 M7,KEN
+All income 2018-2023 M7,XKX
+All income 2018-2023 M7,KGZ
+All income 2018-2023 M7,LAO
+All income 2018-2023 M7,LBN
+All income 2018-2023 M7,MDG
+All income 2018-2023 M7,MWI
+All income 2018-2023 M7,MYS
+All income 2018-2023 M7,MLI
+All income 2018-2023 M7,MRT
+All income 2018-2023 M7,MEX
+All income 2018-2023 M7,MDA
+All income 2018-2023 M7,MNG
+All income 2018-2023 M7,MNE
+All income 2018-2023 M7,MOZ
+All income 2018-2023 M7,NPL
+All income 2018-2023 M7,NER
+All income 2018-2023 M7,NGA
+All income 2018-2023 M7,MKD
+All income 2018-2023 M7,PAK
+All income 2018-2023 M7,PAN
+All income 2018-2023 M7,PRY
+All income 2018-2023 M7,PER
+All income 2018-2023 M7,PHL
+All income 2018-2023 M7,POL
+All income 2018-2023 M7,ROU
+All income 2018-2023 M7,SEN
+All income 2018-2023 M7,SRB
+All income 2018-2023 M7,SLE
+All income 2018-2023 M7,ZAF
+All income 2018-2023 M7,LKA
+All income 2018-2023 M7,TJK
+All income 2018-2023 M7,TZA
+All income 2018-2023 M7,THA
+All income 2018-2023 M7,TGO
+All income 2018-2023 M7,TUN
+All income 2018-2023 M7,TUR
+All income 2018-2023 M7,UGA
+All income 2018-2023 M7,UZB
+All income 2018-2023 M7,VNM
+All income 2018-2023 M7,PSE
+All income 2018-2023 M7,ZMB
+All income 2018-2023 M7,ZWE
+All income 2018-2023 M8,ALB
+All income 2018-2023 M8,ARG
+All income 2018-2023 M8,ARM
+All income 2018-2023 M8,BGD
+All income 2018-2023 M8,BLZ
+All income 2018-2023 M8,BEN
+All income 2018-2023 M8,BOL
+All income 2018-2023 M8,BIH
+All income 2018-2023 M8,BRA
+All income 2018-2023 M8,BGR
+All income 2018-2023 M8,BFA
+All income 2018-2023 M8,CMR
+All income 2018-2023 M8,TCD
+All income 2018-2023 M8,COL
+All income 2018-2023 M8,COM
+All income 2018-2023 M8,COD
+All income 2018-2023 M8,CRI
+All income 2018-2023 M8,CIV
+All income 2018-2023 M8,HRV
+All income 2018-2023 M8,DOM
+All income 2018-2023 M8,ECU
+All income 2018-2023 M8,EGY
+All income 2018-2023 M8,SLV
+All income 2018-2023 M8,ETH
+All income 2018-2023 M8,GMB
+All income 2018-2023 M8,GEO
+All income 2018-2023 M8,GTM
+All income 2018-2023 M8,GIN
+All income 2018-2023 M8,HND
+All income 2018-2023 M8,IND
+All income 2018-2023 M8,IDN
+All income 2018-2023 M8,IRQ
+All income 2018-2023 M8,KAZ
+All income 2018-2023 M8,KEN
+All income 2018-2023 M8,XKX
+All income 2018-2023 M8,KGZ
+All income 2018-2023 M8,LAO
+All income 2018-2023 M8,LBN
+All income 2018-2023 M8,MDG
+All income 2018-2023 M8,MWI
+All income 2018-2023 M8,MYS
+All income 2018-2023 M8,MLI
+All income 2018-2023 M8,MRT
+All income 2018-2023 M8,MEX
+All income 2018-2023 M8,MDA
+All income 2018-2023 M8,MNG
+All income 2018-2023 M8,MNE
+All income 2018-2023 M8,MOZ
+All income 2018-2023 M8,NPL
+All income 2018-2023 M8,NER
+All income 2018-2023 M8,NGA
+All income 2018-2023 M8,MKD
+All income 2018-2023 M8,PAK
+All income 2018-2023 M8,PAN
+All income 2018-2023 M8,PRY
+All income 2018-2023 M8,PER
+All income 2018-2023 M8,PHL
+All income 2018-2023 M8,POL
+All income 2018-2023 M8,ROU
+All income 2018-2023 M8,SEN
+All income 2018-2023 M8,SRB
+All income 2018-2023 M8,SLE
+All income 2018-2023 M8,ZAF
+All income 2018-2023 M8,LKA
+All income 2018-2023 M8,TJK
+All income 2018-2023 M8,TZA
+All income 2018-2023 M8,THA
+All income 2018-2023 M8,TGO
+All income 2018-2023 M8,TUN
+All income 2018-2023 M8,TUR
+All income 2018-2023 M8,UGA
+All income 2018-2023 M8,UZB
+All income 2018-2023 M8,VNM
+All income 2018-2023 M8,PSE
+All income 2018-2023 M8,ZMB
+All income 2018-2023 M8,ZWE
+All income 2018-2023 M8 common,ALB
+All income 2018-2023 M8 common,ARG
+All income 2018-2023 M8 common,ARM
+All income 2018-2023 M8 common,BGD
+All income 2018-2023 M8 common,BEN
+All income 2018-2023 M8 common,BOL
+All income 2018-2023 M8 common,BRA
+All income 2018-2023 M8 common,BFA
+All income 2018-2023 M8 common,CMR
+All income 2018-2023 M8 common,TCD
+All income 2018-2023 M8 common,COL
+All income 2018-2023 M8 common,COM
+All income 2018-2023 M8 common,CRI
+All income 2018-2023 M8 common,CIV
+All income 2018-2023 M8 common,DOM
+All income 2018-2023 M8 common,ECU
+All income 2018-2023 M8 common,SLV
+All income 2018-2023 M8 common,ETH
+All income 2018-2023 M8 common,GIN
+All income 2018-2023 M8 common,HND
+All income 2018-2023 M8 common,IDN
+All income 2018-2023 M8 common,KAZ
+All income 2018-2023 M8 common,KGZ
+All income 2018-2023 M8 common,LAO
+All income 2018-2023 M8 common,MWI
+All income 2018-2023 M8 common,MLI
+All income 2018-2023 M8 common,MEX
+All income 2018-2023 M8 common,MDA
+All income 2018-2023 M8 common,MNG
+All income 2018-2023 M8 common,MOZ
+All income 2018-2023 M8 common,NER
+All income 2018-2023 M8 common,NGA
+All income 2018-2023 M8 common,PAK
+All income 2018-2023 M8 common,PAN
+All income 2018-2023 M8 common,PRY
+All income 2018-2023 M8 common,PER
+All income 2018-2023 M8 common,PHL
+All income 2018-2023 M8 common,POL
+All income 2018-2023 M8 common,ROU
+All income 2018-2023 M8 common,SEN
+All income 2018-2023 M8 common,SRB
+All income 2018-2023 M8 common,SLE
+All income 2018-2023 M8 common,ZAF
+All income 2018-2023 M8 common,LKA
+All income 2018-2023 M8 common,THA
+All income 2018-2023 M8 common,TGO
+All income 2018-2023 M8 common,TUR
+All income 2018-2023 M8 common,UZB
+All income 2018-2023 M8 common,VNM
+All income 2018-2023 M8 common,ZWE
+All income 2018-2023 M9 common,ALB
+All income 2018-2023 M9 common,ARG
+All income 2018-2023 M9 common,ARM
+All income 2018-2023 M9 common,BGD
+All income 2018-2023 M9 common,BEN
+All income 2018-2023 M9 common,BOL
+All income 2018-2023 M9 common,BRA
+All income 2018-2023 M9 common,BFA
+All income 2018-2023 M9 common,CMR
+All income 2018-2023 M9 common,TCD
+All income 2018-2023 M9 common,COL
+All income 2018-2023 M9 common,COM
+All income 2018-2023 M9 common,CRI
+All income 2018-2023 M9 common,CIV
+All income 2018-2023 M9 common,DOM
+All income 2018-2023 M9 common,ECU
+All income 2018-2023 M9 common,SLV
+All income 2018-2023 M9 common,ETH
+All income 2018-2023 M9 common,GIN
+All income 2018-2023 M9 common,HND
+All income 2018-2023 M9 common,IDN
+All income 2018-2023 M9 common,KAZ
+All income 2018-2023 M9 common,KGZ
+All income 2018-2023 M9 common,LAO
+All income 2018-2023 M9 common,MWI
+All income 2018-2023 M9 common,MLI
+All income 2018-2023 M9 common,MEX
+All income 2018-2023 M9 common,MDA
+All income 2018-2023 M9 common,MNG
+All income 2018-2023 M9 common,MOZ
+All income 2018-2023 M9 common,NER
+All income 2018-2023 M9 common,NGA
+All income 2018-2023 M9 common,PAK
+All income 2018-2023 M9 common,PAN
+All income 2018-2023 M9 common,PRY
+All income 2018-2023 M9 common,PER
+All income 2018-2023 M9 common,PHL
+All income 2018-2023 M9 common,POL
+All income 2018-2023 M9 common,ROU
+All income 2018-2023 M9 common,SEN
+All income 2018-2023 M9 common,SRB
+All income 2018-2023 M9 common,SLE
+All income 2018-2023 M9 common,ZAF
+All income 2018-2023 M9 common,LKA
+All income 2018-2023 M9 common,THA
+All income 2018-2023 M9 common,TGO
+All income 2018-2023 M9 common,TUR
+All income 2018-2023 M9 common,UZB
+All income 2018-2023 M9 common,VNM
+All income 2018-2023 M9 common,ZWE
+LMIC access PCA,ALB
+LMIC access PCA,ARG
+LMIC access PCA,ARM
+LMIC access PCA,AZE
+LMIC access PCA,BGD
+LMIC access PCA,BLZ
+LMIC access PCA,BEN
+LMIC access PCA,BOL
+LMIC access PCA,BIH
+LMIC access PCA,BWA
+LMIC access PCA,BRA
+LMIC access PCA,BGR
+LMIC access PCA,BFA
+LMIC access PCA,KHM
+LMIC access PCA,CMR
+LMIC access PCA,TCD
+LMIC access PCA,COL
+LMIC access PCA,COM
+LMIC access PCA,COD
+LMIC access PCA,COG
+LMIC access PCA,CRI
+LMIC access PCA,CIV
+LMIC access PCA,DOM
+LMIC access PCA,ECU
+LMIC access PCA,EGY
+LMIC access PCA,SLV
+LMIC access PCA,SWZ
+LMIC access PCA,ETH
+LMIC access PCA,GAB
+LMIC access PCA,GMB
+LMIC access PCA,GEO
+LMIC access PCA,GHA
+LMIC access PCA,GTM
+LMIC access PCA,GIN
+LMIC access PCA,HND
+LMIC access PCA,IND
+LMIC access PCA,IDN
+LMIC access PCA,IRQ
+LMIC access PCA,JOR
+LMIC access PCA,KAZ
+LMIC access PCA,KEN
+LMIC access PCA,XKX
+LMIC access PCA,KGZ
+LMIC access PCA,LAO
+LMIC access PCA,LBN
+LMIC access PCA,LSO
+LMIC access PCA,LBR
+LMIC access PCA,MDG
+LMIC access PCA,MWI
+LMIC access PCA,MYS
+LMIC access PCA,MLI
+LMIC access PCA,MRT
+LMIC access PCA,MEX
+LMIC access PCA,MDA
+LMIC access PCA,MNG
+LMIC access PCA,MNE
+LMIC access PCA,MAR
+LMIC access PCA,MOZ
+LMIC access PCA,NAM
+LMIC access PCA,NPL
+LMIC access PCA,NIC
+LMIC access PCA,NER
+LMIC access PCA,NGA
+LMIC access PCA,MKD
+LMIC access PCA,PAK
+LMIC access PCA,PRY
+LMIC access PCA,PER
+LMIC access PCA,PHL
+LMIC access PCA,SEN
+LMIC access PCA,SRB
+LMIC access PCA,SLE
+LMIC access PCA,ZAF
+LMIC access PCA,LKA
+LMIC access PCA,TJK
+LMIC access PCA,TZA
+LMIC access PCA,THA
+LMIC access PCA,TGO
+LMIC access PCA,TUN
+LMIC access PCA,TUR
+LMIC access PCA,UGA
+LMIC access PCA,UZB
+LMIC access PCA,VEN
+LMIC access PCA,VNM
+LMIC access PCA,PSE
+LMIC access PCA,ZMB
+LMIC access PCA,ZWE

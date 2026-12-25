@@ -1,0 +1,10 @@
+# Do not commit original respondent-level data or downloaded source archives.
+inputs/*.dta
+inputs/*.sav
+inputs/*.zip
+inputs/aggregate.csv
+*.dta
+*.sav
+*.zip
+__pycache__/
+.venv/

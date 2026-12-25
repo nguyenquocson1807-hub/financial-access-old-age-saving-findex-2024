@@ -1,0 +1,1337 @@
+country,economy,year,code,value,indicator,year_raw
+EAS,East Asia & Pacific,,per_si_allsi.cov_pop_tot,19.236483336731016,Coverage (%) - All Social Insurance ,20112021S
+EAS,East Asia & Pacific,,per_si_allsi.cov_pop_tot,27.158939674659685,Coverage (%) - All Social Insurance ,20112021W
+ECS,Europe & Central Asia,,per_si_allsi.cov_pop_tot,44.79319678778284,Coverage (%) - All Social Insurance ,20112021S
+ECS,Europe & Central Asia,,per_si_allsi.cov_pop_tot,46.19053518995241,Coverage (%) - All Social Insurance ,20112021W
+HIC,High income,,per_si_allsi.cov_pop_tot,36.58658916379569,Coverage (%) - All Social Insurance ,20112021S
+HIC,High income,,per_si_allsi.cov_pop_tot,41.91356628322755,Coverage (%) - All Social Insurance ,20112021W
+LCN,Latin America & Caribbean,,per_si_allsi.cov_pop_tot,15.749586655168493,Coverage (%) - All Social Insurance ,20112021S
+LCN,Latin America & Caribbean,,per_si_allsi.cov_pop_tot,20.004103134960555,Coverage (%) - All Social Insurance ,20112021W
+LIC,Low income,,per_si_allsi.cov_pop_tot,4.577174265190895,Coverage (%) - All Social Insurance ,20112021S
+LIC,Low income,,per_si_allsi.cov_pop_tot,2.887333774275122,Coverage (%) - All Social Insurance ,20112021W
+LMC,Lower middle income,,per_si_allsi.cov_pop_tot,12.11423183085256,Coverage (%) - All Social Insurance ,20112021S
+LMC,Lower middle income,,per_si_allsi.cov_pop_tot,12.899921316219299,Coverage (%) - All Social Insurance ,20112021W
+MEA,Middle East & North Africa,,per_si_allsi.cov_pop_tot,11.680348216439235,Coverage (%) - All Social Insurance ,20112021S
+MEA,Middle East & North Africa,,per_si_allsi.cov_pop_tot,16.759885272437316,Coverage (%) - All Social Insurance ,20112021W
+SAS,South Asia,,per_si_allsi.cov_pop_tot,6.558664566127984,Coverage (%) - All Social Insurance ,20112021S
+SAS,South Asia,,per_si_allsi.cov_pop_tot,14.413629904495991,Coverage (%) - All Social Insurance ,20112021W
+SSF,Sub-Saharan Africa,,per_si_allsi.cov_pop_tot,3.6062111272712762,Coverage (%) - All Social Insurance ,20112021S
+SSF,Sub-Saharan Africa,,per_si_allsi.cov_pop_tot,2.6331663949414423,Coverage (%) - All Social Insurance ,20112021W
+UMC,Upper middle income,,per_si_allsi.cov_pop_tot,25.025357133434497,Coverage (%) - All Social Insurance ,20112021S
+UMC,Upper middle income,,per_si_allsi.cov_pop_tot,29.13089641167725,Coverage (%) - All Social Insurance ,20112021W
+WLD,World,,per_si_allsi.cov_pop_tot,16.974301305946202,Coverage (%) - All Social Insurance ,20112021S
+WLD,World,,per_si_allsi.cov_pop_tot,20.098476995079295,Coverage (%) - All Social Insurance ,20112021W
+PLW,Palau,2006.0,per_si_cp.cov_pop_tot,36.422922980913654,Coverage (%) - Contributory Pensions ,2006
+PLW,Palau,2006.0,per_si_allsi.cov_pop_tot,36.422922980913654,Coverage (%) - All Social Insurance ,2006
+KHM,Cambodia,2008.0,per_si_allsi.cov_pop_tot,2.645623736923898,Coverage (%) - All Social Insurance ,2008
+KHM,Cambodia,2008.0,per_si_cp.cov_pop_tot,2.645623736923898,Coverage (%) - Contributory Pensions ,2008
+KHM,Cambodia,2013.0,per_si_allsi.cov_pop_tot,1.8691389896538224,Coverage (%) - All Social Insurance ,2013
+KHM,Cambodia,2013.0,per_si_cp.cov_pop_tot,1.8691389896538224,Coverage (%) - Contributory Pensions ,2013
+KIR,Kiribati,2019.0,per_si_cp.cov_pop_tot,5.099995715734848,Coverage (%) - Contributory Pensions ,2019
+KIR,Kiribati,2019.0,per_sa_sp.cov_pop_tot,15.607435487912008,Coverage (%) - Social Pensions ,2019
+KIR,Kiribati,2019.0,per_si_allsi.cov_pop_tot,43.099555961966644,Coverage (%) - All Social Insurance ,2019
+LAO,Lao PDR,2007.0,per_si_cp.cov_pop_tot,1.2017635902762285,Coverage (%) - Contributory Pensions ,2007
+LAO,Lao PDR,2007.0,per_si_allsi.cov_pop_tot,1.6525262984624935,Coverage (%) - All Social Insurance ,2007
+LAO,Lao PDR,2018.0,per_si_cp.cov_pop_tot,1.4678131869810933,Coverage (%) - Contributory Pensions ,2018
+LAO,Lao PDR,2018.0,per_si_allsi.cov_pop_tot,2.1592234596438256,Coverage (%) - All Social Insurance ,2018
+FSM,"Micronesia, Fed. Sts.",2000.0,per_si_allsi.cov_pop_tot,17.36119007991068,Coverage (%) - All Social Insurance ,2000
+FSM,"Micronesia, Fed. Sts.",2000.0,per_si_cp.cov_pop_tot,17.36119007991068,Coverage (%) - Contributory Pensions ,2000
+MMR,Myanmar,2017.0,per_si_allsi.cov_pop_tot,5.349876301109851,Coverage (%) - All Social Insurance ,2017
+MMR,Myanmar,2017.0,per_si_cp.cov_pop_tot,5.349876301109851,Coverage (%) - Contributory Pensions ,2017
+PNG,Papua New Guinea,2009.0,per_si_cp.cov_pop_tot,1.0051684786700799,Coverage (%) - Contributory Pensions ,2009
+PNG,Papua New Guinea,2009.0,per_si_allsi.cov_pop_tot,1.0051684786700799,Coverage (%) - All Social Insurance ,2009
+PHL,Philippines,2006.0,per_si_allsi.cov_pop_tot,7.472534029135312,Coverage (%) - All Social Insurance ,2006
+PHL,Philippines,2006.0,per_si_cp.cov_pop_tot,7.472534029135312,Coverage (%) - Contributory Pensions ,2006
+PHL,Philippines,2013.0,per_si_allsi.cov_pop_tot,11.147379271642311,Coverage (%) - All Social Insurance ,2013
+PHL,Philippines,2013.0,per_si_cp.cov_pop_tot,5.184541719804351,Coverage (%) - Contributory Pensions ,2013
+PHL,Philippines,2015.0,per_si_cp.cov_pop_tot,7.163567220592494,Coverage (%) - Contributory Pensions ,2015
+PHL,Philippines,2015.0,per_si_allsi.cov_pop_tot,8.92214945787277,Coverage (%) - All Social Insurance ,2015
+PHL,Philippines,2018.0,per_si_allsi.cov_pop_tot,13.655029227215934,Coverage (%) - All Social Insurance ,2018
+PHL,Philippines,2018.0,per_si_cp.cov_pop_tot,12.436837142199941,Coverage (%) - Contributory Pensions ,2018
+PHL,Philippines,2018.0,per_sa_sp.cov_pop_tot,13.111137691056113,Coverage (%) - Social Pensions ,2018
+WSM,Samoa,2008.0,per_si_cp.cov_pop_tot,33.63806766636924,Coverage (%) - Contributory Pensions ,2008
+WSM,Samoa,2008.0,per_si_allsi.cov_pop_tot,33.63806766636924,Coverage (%) - All Social Insurance ,2008
+TLS,Timor-Leste,2011.0,per_sa_sp.cov_pop_tot,33.396603262283136,Coverage (%) - Social Pensions ,2011
+VUT,Vanuatu,2019.0,per_si_allsi.cov_pop_tot,29.917715648287118,Coverage (%) - All Social Insurance ,2019
+VUT,Vanuatu,2019.0,per_si_cp.cov_pop_tot,2.410595574333141,Coverage (%) - Contributory Pensions ,2019
+VNM,Vietnam,2006.0,per_sa_sp.cov_pop_tot,8.892777502724938,Coverage (%) - Social Pensions ,2006
+VNM,Vietnam,2006.0,per_si_allsi.cov_pop_tot,17.15988245497607,Coverage (%) - All Social Insurance ,2006
+VNM,Vietnam,2006.0,per_si_cp.cov_pop_tot,9.099614362661299,Coverage (%) - Contributory Pensions ,2006
+VNM,Vietnam,2010.0,per_si_allsi.cov_pop_tot,14.092349149251366,Coverage (%) - All Social Insurance ,2010
+VNM,Vietnam,2010.0,per_si_cp.cov_pop_tot,8.934899616600076,Coverage (%) - Contributory Pensions ,2010
+VNM,Vietnam,2012.0,per_si_cp.cov_pop_tot,9.63357377069752,Coverage (%) - Contributory Pensions ,2012
+VNM,Vietnam,2012.0,per_si_allsi.cov_pop_tot,14.410716137414836,Coverage (%) - All Social Insurance ,2012
+VNM,Vietnam,2014.0,per_si_allsi.cov_pop_tot,15.249243266617585,Coverage (%) - All Social Insurance ,2014
+VNM,Vietnam,2014.0,per_si_cp.cov_pop_tot,10.435097673075726,Coverage (%) - Contributory Pensions ,2014
+VNM,Vietnam,2018.0,per_si_cp.cov_pop_tot,2.4395994638833582,Coverage (%) - Contributory Pensions ,2018
+VNM,Vietnam,2018.0,per_si_allsi.cov_pop_tot,3.5153674895298357,Coverage (%) - All Social Insurance ,2018
+VNM,Vietnam,2020.0,per_si_allsi.cov_pop_tot,12.693072505263444,Coverage (%) - All Social Insurance ,2020
+VNM,Vietnam,2020.0,per_si_cp.cov_pop_tot,9.461562295911854,Coverage (%) - Contributory Pensions ,2020
+CHN,China,2013.0,per_si_cp.cov_pop_tot,35.57958061049696,Coverage (%) - Contributory Pensions ,2013
+CHN,China,2013.0,per_si_allsi.cov_pop_tot,35.57958061049696,Coverage (%) - All Social Insurance ,2013
+FJI,Fiji,2008.0,per_si_allsi.cov_pop_tot,5.3256897946976745,Coverage (%) - All Social Insurance ,2008
+FJI,Fiji,2008.0,per_si_cp.cov_pop_tot,4.831006323054013,Coverage (%) - Contributory Pensions ,2008
+FJI,Fiji,2013.0,per_si_cp.cov_pop_tot,4.300556387021362,Coverage (%) - Contributory Pensions ,2013
+FJI,Fiji,2013.0,per_si_allsi.cov_pop_tot,8.91776451577618,Coverage (%) - All Social Insurance ,2013
+IDN,Indonesia,2014.0,per_si_cp.cov_pop_tot,3.2145824737305477,Coverage (%) - Contributory Pensions ,2014
+IDN,Indonesia,2014.0,per_si_allsi.cov_pop_tot,9.300685763906502,Coverage (%) - All Social Insurance ,2014
+IDN,Indonesia,2015.0,per_si_cp.cov_pop_tot,5.881910089627204,Coverage (%) - Contributory Pensions ,2015
+IDN,Indonesia,2015.0,per_si_allsi.cov_pop_tot,8.178754438705974,Coverage (%) - All Social Insurance ,2015
+IDN,Indonesia,2016.0,per_si_allsi.cov_pop_tot,8.574631283837038,Coverage (%) - All Social Insurance ,2016
+IDN,Indonesia,2016.0,per_si_cp.cov_pop_tot,6.653544701900523,Coverage (%) - Contributory Pensions ,2016
+IDN,Indonesia,2017.0,per_si_cp.cov_pop_tot,7.290303288477519,Coverage (%) - Contributory Pensions ,2017
+IDN,Indonesia,2017.0,per_si_allsi.cov_pop_tot,9.28596136270476,Coverage (%) - All Social Insurance ,2017
+IDN,Indonesia,2018.0,per_si_allsi.cov_pop_tot,11.096901111754471,Coverage (%) - All Social Insurance ,2018
+IDN,Indonesia,2018.0,per_si_cp.cov_pop_tot,8.92885510613052,Coverage (%) - Contributory Pensions ,2018
+IDN,Indonesia,2018.0,per_sa_sp.cov_pop_tot,0.140768749215582,Coverage (%) - Social Pensions ,2018
+IDN,Indonesia,2019.0,per_sa_sp.cov_pop_tot,0.2232460653270871,Coverage (%) - Social Pensions ,2019
+IDN,Indonesia,2019.0,per_si_cp.cov_pop_tot,8.76794184286745,Coverage (%) - Contributory Pensions ,2019
+IDN,Indonesia,2019.0,per_si_allsi.cov_pop_tot,10.905069306758792,Coverage (%) - All Social Insurance ,2019
+IDN,Indonesia,2020.0,per_si_allsi.cov_pop_tot,12.004628806755715,Coverage (%) - All Social Insurance ,2020
+IDN,Indonesia,2020.0,per_sa_sp.cov_pop_tot,0.2511158998777426,Coverage (%) - Social Pensions ,2020
+IDN,Indonesia,2020.0,per_si_cp.cov_pop_tot,9.623623876885294,Coverage (%) - Contributory Pensions ,2020
+IDN,Indonesia,2021.0,per_si_cp.cov_pop_tot,8.11397731197137,Coverage (%) - Contributory Pensions ,2021
+IDN,Indonesia,2021.0,per_sa_sp.cov_pop_tot,1.5376762971279152,Coverage (%) - Social Pensions ,2021
+IDN,Indonesia,2021.0,per_si_allsi.cov_pop_tot,10.174175003929054,Coverage (%) - All Social Insurance ,2021
+IDN,Indonesia,2022.0,per_si_cp.cov_pop_tot,7.74366763738646,Coverage (%) - Contributory Pensions ,2022
+IDN,Indonesia,2022.0,per_sa_sp.cov_pop_tot,1.0098173437438378,Coverage (%) - Social Pensions ,2022
+IDN,Indonesia,2022.0,per_si_allsi.cov_pop_tot,9.330017144165899,Coverage (%) - All Social Insurance ,2022
+MYS,Malaysia,2008.0,per_si_cp.cov_pop_tot,6.769033594444316,Coverage (%) - Contributory Pensions ,2008
+MYS,Malaysia,2008.0,per_si_allsi.cov_pop_tot,6.769033594444316,Coverage (%) - All Social Insurance ,2008
+MYS,Malaysia,2012.0,per_si_allsi.cov_pop_tot,7.338409976905442,Coverage (%) - All Social Insurance ,2012
+MYS,Malaysia,2012.0,per_si_cp.cov_pop_tot,7.338409976905442,Coverage (%) - Contributory Pensions ,2012
+MYS,Malaysia,2014.0,per_si_allsi.cov_pop_tot,8.124485497489575,Coverage (%) - All Social Insurance ,2014
+MYS,Malaysia,2014.0,per_si_cp.cov_pop_tot,8.124485497489575,Coverage (%) - Contributory Pensions ,2014
+MYS,Malaysia,2016.0,per_si_allsi.cov_pop_tot,8.719263280199879,Coverage (%) - All Social Insurance ,2016
+MYS,Malaysia,2016.0,per_si_cp.cov_pop_tot,8.383144145550462,Coverage (%) - Contributory Pensions ,2016
+MHL,Marshall Islands,1999.0,per_si_cp.cov_pop_tot,22.950524377551837,Coverage (%) - Contributory Pensions ,1999
+MHL,Marshall Islands,1999.0,per_si_allsi.cov_pop_tot,22.950524377551837,Coverage (%) - All Social Insurance ,1999
+MHL,Marshall Islands,2019.0,per_si_allsi.cov_pop_tot,55.623470610811275,Coverage (%) - All Social Insurance ,2019
+MHL,Marshall Islands,2019.0,per_si_cp.cov_pop_tot,20.058099345065,Coverage (%) - Contributory Pensions ,2019
+MNG,Mongolia,2007.0,per_si_cp.cov_pop_tot,33.8188602175463,Coverage (%) - Contributory Pensions ,2007
+MNG,Mongolia,2007.0,per_si_allsi.cov_pop_tot,40.535767352369675,Coverage (%) - All Social Insurance ,2007
+MNG,Mongolia,2009.0,per_si_allsi.cov_pop_tot,41.8668656490382,Coverage (%) - All Social Insurance ,2009
+MNG,Mongolia,2009.0,per_si_cp.cov_pop_tot,32.76501770543352,Coverage (%) - Contributory Pensions ,2009
+MNG,Mongolia,2010.0,per_si_cp.cov_pop_tot,34.08866855202371,Coverage (%) - Contributory Pensions ,2010
+MNG,Mongolia,2010.0,per_si_allsi.cov_pop_tot,42.92851094379414,Coverage (%) - All Social Insurance ,2010
+MNG,Mongolia,2011.0,per_si_allsi.cov_pop_tot,38.447657592542924,Coverage (%) - All Social Insurance ,2011
+MNG,Mongolia,2011.0,per_si_cp.cov_pop_tot,31.50719012236438,Coverage (%) - Contributory Pensions ,2011
+MNG,Mongolia,2012.0,per_si_allsi.cov_pop_tot,43.27927886027457,Coverage (%) - All Social Insurance ,2012
+MNG,Mongolia,2012.0,per_si_cp.cov_pop_tot,33.89447753803086,Coverage (%) - Contributory Pensions ,2012
+MNG,Mongolia,2014.0,per_si_allsi.cov_pop_tot,43.006368441566735,Coverage (%) - All Social Insurance ,2014
+MNG,Mongolia,2014.0,per_si_cp.cov_pop_tot,34.05280040616815,Coverage (%) - Contributory Pensions ,2014
+MNG,Mongolia,2016.0,per_si_cp.cov_pop_tot,35.184245780835695,Coverage (%) - Contributory Pensions ,2016
+MNG,Mongolia,2016.0,per_si_allsi.cov_pop_tot,44.52233342443419,Coverage (%) - All Social Insurance ,2016
+MNG,Mongolia,2018.0,per_sa_sp.cov_pop_tot,7.305482339610658,Coverage (%) - Social Pensions ,2018
+MNG,Mongolia,2018.0,per_si_allsi.cov_pop_tot,35.54498036128497,Coverage (%) - All Social Insurance ,2018
+MNG,Mongolia,2018.0,per_si_cp.cov_pop_tot,31.80308162623274,Coverage (%) - Contributory Pensions ,2018
+MNG,Mongolia,2020.0,per_si_cp.cov_pop_tot,32.37915073612082,Coverage (%) - Contributory Pensions ,2020
+MNG,Mongolia,2020.0,per_sa_sp.cov_pop_tot,6.852232391853498,Coverage (%) - Social Pensions ,2020
+MNG,Mongolia,2020.0,per_si_allsi.cov_pop_tot,37.00647041205541,Coverage (%) - All Social Insurance ,2020
+THA,Thailand,2006.0,per_sa_sp.cov_pop_tot,36.12662815343046,Coverage (%) - Social Pensions ,2006
+THA,Thailand,2006.0,per_si_cp.cov_pop_tot,1.854561102261467,Coverage (%) - Contributory Pensions ,2006
+THA,Thailand,2006.0,per_si_allsi.cov_pop_tot,1.854561102261467,Coverage (%) - All Social Insurance ,2006
+THA,Thailand,2009.0,per_sa_sp.cov_pop_tot,44.4216497259345,Coverage (%) - Social Pensions ,2009
+THA,Thailand,2009.0,per_si_cp.cov_pop_tot,2.3006385126620272,Coverage (%) - Contributory Pensions ,2009
+THA,Thailand,2009.0,per_si_allsi.cov_pop_tot,2.3006385126620272,Coverage (%) - All Social Insurance ,2009
+THA,Thailand,2011.0,per_si_allsi.cov_pop_tot,2.676852071310521,Coverage (%) - All Social Insurance ,2011
+THA,Thailand,2011.0,per_si_cp.cov_pop_tot,2.676852071310521,Coverage (%) - Contributory Pensions ,2011
+THA,Thailand,2011.0,per_sa_sp.cov_pop_tot,38.99304925194424,Coverage (%) - Social Pensions ,2011
+THA,Thailand,2013.0,per_si_allsi.cov_pop_tot,2.9385537727332625,Coverage (%) - All Social Insurance ,2013
+THA,Thailand,2013.0,per_si_cp.cov_pop_tot,2.9385537727332625,Coverage (%) - Contributory Pensions ,2013
+THA,Thailand,2013.0,per_sa_sp.cov_pop_tot,37.671625781683495,Coverage (%) - Social Pensions ,2013
+THA,Thailand,2017.0,per_sa_sp.cov_pop_tot,41.760632423744106,Coverage (%) - Social Pensions ,2017
+THA,Thailand,2017.0,per_si_cp.cov_pop_tot,3.5301855361908636,Coverage (%) - Contributory Pensions ,2017
+THA,Thailand,2017.0,per_si_allsi.cov_pop_tot,3.6493748149212273,Coverage (%) - All Social Insurance ,2017
+THA,Thailand,2018.0,per_sa_sp.cov_pop_tot,41.93291796846623,Coverage (%) - Social Pensions ,2018
+THA,Thailand,2019.0,per_si_allsi.cov_pop_tot,3.7389255626042206,Coverage (%) - All Social Insurance ,2019
+THA,Thailand,2019.0,per_si_cp.cov_pop_tot,3.646440714069136,Coverage (%) - Contributory Pensions ,2019
+THA,Thailand,2019.0,per_sa_sp.cov_pop_tot,43.37823968517416,Coverage (%) - Social Pensions ,2019
+THA,Thailand,2020.0,per_sa_sp.cov_pop_tot,45.416924542617316,Coverage (%) - Social Pensions ,2020
+THA,Thailand,2021.0,per_si_allsi.cov_pop_tot,4.546430187824788,Coverage (%) - All Social Insurance ,2021
+THA,Thailand,2021.0,per_sa_sp.cov_pop_tot,47.582995859282576,Coverage (%) - Social Pensions ,2021
+THA,Thailand,2021.0,per_si_cp.cov_pop_tot,4.208344283785928,Coverage (%) - Contributory Pensions ,2021
+BGR,Bulgaria,2007.0,per_si_cp.cov_pop_tot,47.715361911723946,Coverage (%) - Contributory Pensions ,2007
+BGR,Bulgaria,2007.0,per_sa_sp.cov_pop_tot,16.418277115810806,Coverage (%) - Social Pensions ,2007
+BGR,Bulgaria,2007.0,per_si_allsi.cov_pop_tot,47.715361911723946,Coverage (%) - All Social Insurance ,2007
+HRV,Croatia,2008.0,per_si_cp.cov_pop_tot,50.88144439744288,Coverage (%) - Contributory Pensions ,2008
+HRV,Croatia,2008.0,per_si_allsi.cov_pop_tot,54.743129002662336,Coverage (%) - All Social Insurance ,2008
+HRV,Croatia,2010.0,per_si_cp.cov_pop_tot,53.517447938726505,Coverage (%) - Contributory Pensions ,2010
+HRV,Croatia,2010.0,per_si_allsi.cov_pop_tot,57.51293012579515,Coverage (%) - All Social Insurance ,2010
+HRV,Croatia,2011.0,per_si_cp.cov_pop_tot,55.14043045043945,Coverage (%) - Contributory Pensions ,2011
+HRV,Croatia,2011.0,per_si_allsi.cov_pop_tot,56.34706497192383,Coverage (%) - All Social Insurance ,2011
+HRV,Croatia,2014.0,per_si_allsi.cov_pop_tot,52.556217193603516,Coverage (%) - All Social Insurance ,2014
+HRV,Croatia,2014.0,per_si_cp.cov_pop_tot,50.76832580566406,Coverage (%) - Contributory Pensions ,2014
+HUN,Hungary,2007.0,per_si_allsi.cov_pop_tot,57.120810706680345,Coverage (%) - All Social Insurance ,2007
+HUN,Hungary,2007.0,per_si_cp.cov_pop_tot,44.755739142714184,Coverage (%) - Contributory Pensions ,2007
+LVA,Latvia,2008.0,per_si_cp.cov_pop_tot,49.65237314654306,Coverage (%) - Contributory Pensions ,2008
+LVA,Latvia,2008.0,per_si_allsi.cov_pop_tot,52.44335700248291,Coverage (%) - All Social Insurance ,2008
+LVA,Latvia,2009.0,per_si_allsi.cov_pop_tot,45.72374573966685,Coverage (%) - All Social Insurance ,2009
+LVA,Latvia,2009.0,per_si_cp.cov_pop_tot,40.84302809274193,Coverage (%) - Contributory Pensions ,2009
+LTU,Lithuania,2008.0,per_si_cp.cov_pop_tot,41.46774124946375,Coverage (%) - Contributory Pensions ,2008
+LTU,Lithuania,2008.0,per_si_allsi.cov_pop_tot,45.035075834541196,Coverage (%) - All Social Insurance ,2008
+LTU,Lithuania,2008.0,per_sa_sp.cov_pop_tot,5.106512515336237,Coverage (%) - Social Pensions ,2008
+POL,Poland,2005.0,per_sa_sp.cov_pop_tot,4.586480425396135,Coverage (%) - Social Pensions ,2005
+POL,Poland,2005.0,per_si_cp.cov_pop_tot,47.91448518394227,Coverage (%) - Contributory Pensions ,2005
+POL,Poland,2005.0,per_si_allsi.cov_pop_tot,48.39835358987899,Coverage (%) - All Social Insurance ,2005
+POL,Poland,2006.0,per_si_allsi.cov_pop_tot,47.92795130637298,Coverage (%) - All Social Insurance ,2006
+POL,Poland,2006.0,per_sa_sp.cov_pop_tot,4.960183319343351,Coverage (%) - Social Pensions ,2006
+POL,Poland,2006.0,per_si_cp.cov_pop_tot,47.45069499199643,Coverage (%) - Contributory Pensions ,2006
+POL,Poland,2007.0,per_si_cp.cov_pop_tot,46.510002835419755,Coverage (%) - Contributory Pensions ,2007
+POL,Poland,2007.0,per_si_allsi.cov_pop_tot,46.971331537370794,Coverage (%) - All Social Insurance ,2007
+POL,Poland,2007.0,per_sa_sp.cov_pop_tot,4.561155261140357,Coverage (%) - Social Pensions ,2007
+POL,Poland,2008.0,per_si_cp.cov_pop_tot,45.9157024059097,Coverage (%) - Contributory Pensions ,2008
+POL,Poland,2008.0,per_si_allsi.cov_pop_tot,46.43935172324929,Coverage (%) - All Social Insurance ,2008
+POL,Poland,2008.0,per_sa_sp.cov_pop_tot,4.501835795116136,Coverage (%) - Social Pensions ,2008
+POL,Poland,2009.0,per_si_allsi.cov_pop_tot,45.792250014351765,Coverage (%) - All Social Insurance ,2009
+POL,Poland,2009.0,per_si_cp.cov_pop_tot,45.14478567634527,Coverage (%) - Contributory Pensions ,2009
+POL,Poland,2009.0,per_sa_sp.cov_pop_tot,4.5369053691686245,Coverage (%) - Social Pensions ,2009
+POL,Poland,2010.0,per_sa_sp.cov_pop_tot,4.964089297768622,Coverage (%) - Social Pensions ,2010
+POL,Poland,2010.0,per_si_allsi.cov_pop_tot,45.36842103310042,Coverage (%) - All Social Insurance ,2010
+POL,Poland,2010.0,per_si_cp.cov_pop_tot,44.83763096266266,Coverage (%) - Contributory Pensions ,2010
+POL,Poland,2011.0,per_si_cp.cov_pop_tot,44.360469447865675,Coverage (%) - Contributory Pensions ,2011
+POL,Poland,2011.0,per_si_allsi.cov_pop_tot,44.95340018712374,Coverage (%) - All Social Insurance ,2011
+POL,Poland,2011.0,per_sa_sp.cov_pop_tot,5.1539111914160225,Coverage (%) - Social Pensions ,2011
+POL,Poland,2012.0,per_si_cp.cov_pop_tot,43.14728825269391,Coverage (%) - Contributory Pensions ,2012
+POL,Poland,2012.0,per_sa_sp.cov_pop_tot,5.214992555336402,Coverage (%) - Social Pensions ,2012
+POL,Poland,2012.0,per_si_allsi.cov_pop_tot,43.78842962307984,Coverage (%) - All Social Insurance ,2012
+POL,Poland,2015.0,per_si_allsi.cov_pop_tot,43.916501697473784,Coverage (%) - All Social Insurance ,2015
+POL,Poland,2015.0,per_si_cp.cov_pop_tot,42.56811891167466,Coverage (%) - Contributory Pensions ,2015
+POL,Poland,2015.0,per_sa_sp.cov_pop_tot,4.973030898473305,Coverage (%) - Social Pensions ,2015
+POL,Poland,2016.0,per_sa_sp.cov_pop_tot,4.970961777209597,Coverage (%) - Social Pensions ,2016
+POL,Poland,2016.0,per_si_allsi.cov_pop_tot,44.50217139033739,Coverage (%) - All Social Insurance ,2016
+POL,Poland,2016.0,per_si_cp.cov_pop_tot,42.92918137001533,Coverage (%) - Contributory Pensions ,2016
+POL,Poland,2017.0,per_sa_sp.cov_pop_tot,5.234838077463331,Coverage (%) - Social Pensions ,2017
+POL,Poland,2017.0,per_si_allsi.cov_pop_tot,41.78244139823017,Coverage (%) - All Social Insurance ,2017
+POL,Poland,2017.0,per_si_cp.cov_pop_tot,39.89750480353627,Coverage (%) - Contributory Pensions ,2017
+POL,Poland,2019.0,per_si_cp.cov_pop_tot,43.17278727861107,Coverage (%) - Contributory Pensions ,2019
+POL,Poland,2019.0,per_sa_sp.cov_pop_tot,4.5443269126515755,Coverage (%) - Social Pensions ,2019
+POL,Poland,2019.0,per_si_allsi.cov_pop_tot,44.969823602146356,Coverage (%) - All Social Insurance ,2019
+ROU,Romania,2008.0,per_sa_sp.cov_pop_tot,4.739842103059747,Coverage (%) - Social Pensions ,2008
+ROU,Romania,2008.0,per_si_allsi.cov_pop_tot,48.72030611092574,Coverage (%) - All Social Insurance ,2008
+ROU,Romania,2008.0,per_si_cp.cov_pop_tot,46.17034954074385,Coverage (%) - Contributory Pensions ,2008
+ROU,Romania,2011.0,per_si_cp.cov_pop_tot,44.523393651337564,Coverage (%) - Contributory Pensions ,2011
+ROU,Romania,2011.0,per_si_allsi.cov_pop_tot,47.221082359850755,Coverage (%) - All Social Insurance ,2011
+ROU,Romania,2011.0,per_sa_sp.cov_pop_tot,4.830421651136442,Coverage (%) - Social Pensions ,2011
+ROU,Romania,2012.0,per_si_allsi.cov_pop_tot,46.859933928594515,Coverage (%) - All Social Insurance ,2012
+ROU,Romania,2012.0,per_sa_sp.cov_pop_tot,4.82611396707796,Coverage (%) - Social Pensions ,2012
+ROU,Romania,2012.0,per_si_cp.cov_pop_tot,44.71165723095123,Coverage (%) - Contributory Pensions ,2012
+ROU,Romania,2016.0,per_sa_sp.cov_pop_tot,3.069100090745705,Coverage (%) - Social Pensions ,2016
+ROU,Romania,2016.0,per_si_allsi.cov_pop_tot,43.43829490907801,Coverage (%) - All Social Insurance ,2016
+ROU,Romania,2016.0,per_si_cp.cov_pop_tot,41.27483066645269,Coverage (%) - Contributory Pensions ,2016
+ROU,Romania,2019.0,per_si_cp.cov_pop_tot,39.39767979200253,Coverage (%) - Contributory Pensions ,2019
+ROU,Romania,2019.0,per_si_allsi.cov_pop_tot,39.699949078149785,Coverage (%) - All Social Insurance ,2019
+ROU,Romania,2019.0,per_sa_sp.cov_pop_tot,3.204658869008243,Coverage (%) - Social Pensions ,2019
+ROU,Romania,2020.0,per_si_cp.cov_pop_tot,39.73228574124143,Coverage (%) - Contributory Pensions ,2020
+ROU,Romania,2020.0,per_si_allsi.cov_pop_tot,39.93706972416864,Coverage (%) - All Social Insurance ,2020
+ROU,Romania,2020.0,per_sa_sp.cov_pop_tot,2.9500059631567215,Coverage (%) - Social Pensions ,2020
+ROU,Romania,2021.0,per_sa_sp.cov_pop_tot,3.6473155214802633,Coverage (%) - Social Pensions ,2021
+ROU,Romania,2021.0,per_si_cp.cov_pop_tot,38.868281967735264,Coverage (%) - Contributory Pensions ,2021
+ROU,Romania,2021.0,per_si_allsi.cov_pop_tot,39.2321648990704,Coverage (%) - All Social Insurance ,2021
+RUS,Russian Federation,2007.0,per_si_cp.cov_pop_tot,41.86500453161807,Coverage (%) - Contributory Pensions ,2007
+RUS,Russian Federation,2007.0,per_sa_sp.cov_pop_tot,2.097797469099741,Coverage (%) - Social Pensions ,2007
+RUS,Russian Federation,2007.0,per_si_allsi.cov_pop_tot,41.86500453161807,Coverage (%) - All Social Insurance ,2007
+RUS,Russian Federation,2014.0,per_si_cp.cov_pop_tot,46.80704389132144,Coverage (%) - Contributory Pensions ,2014
+RUS,Russian Federation,2014.0,per_sa_sp.cov_pop_tot,2.443953156312918,Coverage (%) - Social Pensions ,2014
+RUS,Russian Federation,2014.0,per_si_allsi.cov_pop_tot,54.671697742818836,Coverage (%) - All Social Insurance ,2014
+RUS,Russian Federation,2015.0,per_sa_sp.cov_pop_tot,2.403334611974271,Coverage (%) - Social Pensions ,2015
+RUS,Russian Federation,2015.0,per_si_cp.cov_pop_tot,47.26005471013313,Coverage (%) - Contributory Pensions ,2015
+RUS,Russian Federation,2015.0,per_si_allsi.cov_pop_tot,54.049757250459464,Coverage (%) - All Social Insurance ,2015
+RUS,Russian Federation,2016.0,per_si_allsi.cov_pop_tot,56.341199525572726,Coverage (%) - All Social Insurance ,2016
+RUS,Russian Federation,2016.0,per_sa_sp.cov_pop_tot,2.710384376867965,Coverage (%) - Social Pensions ,2016
+RUS,Russian Federation,2016.0,per_si_cp.cov_pop_tot,49.8511161676425,Coverage (%) - Contributory Pensions ,2016
+RUS,Russian Federation,2017.0,per_si_cp.cov_pop_tot,50.051976776580645,Coverage (%) - Contributory Pensions ,2017
+RUS,Russian Federation,2017.0,per_si_allsi.cov_pop_tot,56.38157407878519,Coverage (%) - All Social Insurance ,2017
+RUS,Russian Federation,2017.0,per_sa_sp.cov_pop_tot,2.158600235453449,Coverage (%) - Social Pensions ,2017
+SVK,Slovak Republic,2009.0,per_si_allsi.cov_pop_tot,49.7154774112668,Coverage (%) - All Social Insurance ,2009
+SVK,Slovak Republic,2009.0,per_sa_sp.cov_pop_tot,38.010469318856416,Coverage (%) - Social Pensions ,2009
+SVK,Slovak Republic,2009.0,per_si_cp.cov_pop_tot,43.22801507867133,Coverage (%) - Contributory Pensions ,2009
+KGZ,Kyrgyz Republic,2006.0,per_si_allsi.cov_pop_tot,30.46600079678664,Coverage (%) - All Social Insurance ,2006
+KGZ,Kyrgyz Republic,2006.0,per_si_cp.cov_pop_tot,29.70531501753421,Coverage (%) - Contributory Pensions ,2006
+KGZ,Kyrgyz Republic,2011.0,per_si_cp.cov_pop_tot,40.01050688936835,Coverage (%) - Contributory Pensions ,2011
+KGZ,Kyrgyz Republic,2011.0,per_si_allsi.cov_pop_tot,40.22305427805945,Coverage (%) - All Social Insurance ,2011
+KGZ,Kyrgyz Republic,2012.0,per_si_allsi.cov_pop_tot,41.640562016913414,Coverage (%) - All Social Insurance ,2012
+KGZ,Kyrgyz Republic,2012.0,per_si_cp.cov_pop_tot,41.38609104816228,Coverage (%) - Contributory Pensions ,2012
+KGZ,Kyrgyz Republic,2013.0,per_si_allsi.cov_pop_tot,39.34974754786381,Coverage (%) - All Social Insurance ,2013
+KGZ,Kyrgyz Republic,2013.0,per_si_cp.cov_pop_tot,38.95019535778325,Coverage (%) - Contributory Pensions ,2013
+KGZ,Kyrgyz Republic,2014.0,per_sa_sp.cov_pop_tot,0.6215665030635291,Coverage (%) - Social Pensions ,2014
+KGZ,Kyrgyz Republic,2014.0,per_si_allsi.cov_pop_tot,38.76856441005828,Coverage (%) - All Social Insurance ,2014
+KGZ,Kyrgyz Republic,2014.0,per_si_cp.cov_pop_tot,38.08492196553664,Coverage (%) - Contributory Pensions ,2014
+KGZ,Kyrgyz Republic,2015.0,per_si_allsi.cov_pop_tot,38.78706370486506,Coverage (%) - All Social Insurance ,2015
+KGZ,Kyrgyz Republic,2015.0,per_sa_sp.cov_pop_tot,0.4866264435546772,Coverage (%) - Social Pensions ,2015
+KGZ,Kyrgyz Republic,2015.0,per_si_cp.cov_pop_tot,38.41125551062039,Coverage (%) - Contributory Pensions ,2015
+KGZ,Kyrgyz Republic,2016.0,per_si_allsi.cov_pop_tot,40.00038814373259,Coverage (%) - All Social Insurance ,2016
+KGZ,Kyrgyz Republic,2016.0,per_sa_sp.cov_pop_tot,0.6143494271931939,Coverage (%) - Social Pensions ,2016
+KGZ,Kyrgyz Republic,2016.0,per_si_cp.cov_pop_tot,39.40495848718035,Coverage (%) - Contributory Pensions ,2016
+KGZ,Kyrgyz Republic,2017.0,per_sa_sp.cov_pop_tot,0.9075593442426364,Coverage (%) - Social Pensions ,2017
+KGZ,Kyrgyz Republic,2017.0,per_si_allsi.cov_pop_tot,43.285301301473986,Coverage (%) - All Social Insurance ,2017
+KGZ,Kyrgyz Republic,2017.0,per_si_cp.cov_pop_tot,42.5932634681592,Coverage (%) - Contributory Pensions ,2017
+KGZ,Kyrgyz Republic,2018.0,per_si_allsi.cov_pop_tot,45.2512186911591,Coverage (%) - All Social Insurance ,2018
+KGZ,Kyrgyz Republic,2018.0,per_sa_sp.cov_pop_tot,0.571828486556699,Coverage (%) - Social Pensions ,2018
+KGZ,Kyrgyz Republic,2018.0,per_si_cp.cov_pop_tot,45.041297785885355,Coverage (%) - Contributory Pensions ,2018
+KGZ,Kyrgyz Republic,2019.0,per_si_cp.cov_pop_tot,48.1584875426372,Coverage (%) - Contributory Pensions ,2019
+KGZ,Kyrgyz Republic,2019.0,per_si_allsi.cov_pop_tot,48.34167615129462,Coverage (%) - All Social Insurance ,2019
+KGZ,Kyrgyz Republic,2020.0,per_si_cp.cov_pop_tot,49.248065419964846,Coverage (%) - Contributory Pensions ,2020
+KGZ,Kyrgyz Republic,2020.0,per_si_allsi.cov_pop_tot,49.3739864016247,Coverage (%) - All Social Insurance ,2020
+TJK,Tajikistan,2011.0,per_si_allsi.cov_pop_tot,34.14921005287326,Coverage (%) - All Social Insurance ,2011
+TJK,Tajikistan,2011.0,per_si_cp.cov_pop_tot,33.45990311399851,Coverage (%) - Contributory Pensions ,2011
+UZB,Uzbekistan,2018.0,per_si_cp.cov_pop_tot,20.127842556532396,Coverage (%) - Contributory Pensions ,2018
+UZB,Uzbekistan,2018.0,per_si_allsi.cov_pop_tot,20.219339031339768,Coverage (%) - All Social Insurance ,2018
+ALB,Albania,2008.0,per_si_cp.cov_pop_tot,45.53274602023229,Coverage (%) - Contributory Pensions ,2008
+ALB,Albania,2008.0,per_si_allsi.cov_pop_tot,45.93880829611427,Coverage (%) - All Social Insurance ,2008
+ALB,Albania,2012.0,per_si_cp.cov_pop_tot,34.803341827338805,Coverage (%) - Contributory Pensions ,2012
+ALB,Albania,2012.0,per_si_allsi.cov_pop_tot,36.25506315494325,Coverage (%) - All Social Insurance ,2012
+ALB,Albania,2015.0,per_si_cp.cov_pop_tot,3.6904891986036845,Coverage (%) - Contributory Pensions ,2015
+ALB,Albania,2015.0,per_si_allsi.cov_pop_tot,3.6904891986036845,Coverage (%) - All Social Insurance ,2015
+ALB,Albania,2016.0,per_si_cp.cov_pop_tot,4.224274864513111,Coverage (%) - Contributory Pensions ,2016
+ALB,Albania,2016.0,per_si_allsi.cov_pop_tot,4.224274864513111,Coverage (%) - All Social Insurance ,2016
+ALB,Albania,2017.0,per_si_cp.cov_pop_tot,44.338918440296155,Coverage (%) - Contributory Pensions ,2017
+ALB,Albania,2017.0,per_si_allsi.cov_pop_tot,44.338918440296155,Coverage (%) - All Social Insurance ,2017
+ALB,Albania,2018.0,per_si_allsi.cov_pop_tot,44.45670779466667,Coverage (%) - All Social Insurance ,2018
+ALB,Albania,2018.0,per_si_cp.cov_pop_tot,44.45670779466667,Coverage (%) - Contributory Pensions ,2018
+ARM,Armenia,2008.0,per_si_allsi.cov_pop_tot,49.990861497393155,Coverage (%) - All Social Insurance ,2008
+ARM,Armenia,2008.0,per_si_cp.cov_pop_tot,49.990861497393155,Coverage (%) - Contributory Pensions ,2008
+ARM,Armenia,2009.0,per_si_allsi.cov_pop_tot,51.28400186025208,Coverage (%) - All Social Insurance ,2009
+ARM,Armenia,2009.0,per_si_cp.cov_pop_tot,51.28400186025208,Coverage (%) - Contributory Pensions ,2009
+ARM,Armenia,2010.0,per_si_allsi.cov_pop_tot,52.10611018931196,Coverage (%) - All Social Insurance ,2010
+ARM,Armenia,2010.0,per_si_cp.cov_pop_tot,52.10611018931196,Coverage (%) - Contributory Pensions ,2010
+ARM,Armenia,2011.0,per_si_cp.cov_pop_tot,52.87971092364209,Coverage (%) - Contributory Pensions ,2011
+ARM,Armenia,2011.0,per_si_allsi.cov_pop_tot,52.87971092364209,Coverage (%) - All Social Insurance ,2011
+ARM,Armenia,2012.0,per_si_allsi.cov_pop_tot,53.3627593750861,Coverage (%) - All Social Insurance ,2012
+ARM,Armenia,2012.0,per_si_cp.cov_pop_tot,53.3627593750861,Coverage (%) - Contributory Pensions ,2012
+ARM,Armenia,2013.0,per_si_cp.cov_pop_tot,53.0315119460687,Coverage (%) - Contributory Pensions ,2013
+ARM,Armenia,2013.0,per_si_allsi.cov_pop_tot,53.0315119460687,Coverage (%) - All Social Insurance ,2013
+ARM,Armenia,2014.0,per_si_cp.cov_pop_tot,54.75133381547843,Coverage (%) - Contributory Pensions ,2014
+ARM,Armenia,2014.0,per_si_allsi.cov_pop_tot,54.75133381547843,Coverage (%) - All Social Insurance ,2014
+ARM,Armenia,2015.0,per_si_cp.cov_pop_tot,53.41842881391011,Coverage (%) - Contributory Pensions ,2015
+ARM,Armenia,2015.0,per_si_allsi.cov_pop_tot,53.41842881391011,Coverage (%) - All Social Insurance ,2015
+ARM,Armenia,2016.0,per_si_allsi.cov_pop_tot,51.891755326252955,Coverage (%) - All Social Insurance ,2016
+ARM,Armenia,2016.0,per_si_cp.cov_pop_tot,51.891755326252955,Coverage (%) - Contributory Pensions ,2016
+ARM,Armenia,2017.0,per_si_cp.cov_pop_tot,55.05736895928855,Coverage (%) - Contributory Pensions ,2017
+ARM,Armenia,2017.0,per_si_allsi.cov_pop_tot,55.05736895928855,Coverage (%) - All Social Insurance ,2017
+ARM,Armenia,2018.0,per_si_allsi.cov_pop_tot,52.329984467215596,Coverage (%) - All Social Insurance ,2018
+ARM,Armenia,2018.0,per_si_cp.cov_pop_tot,52.329984467215596,Coverage (%) - Contributory Pensions ,2018
+ARM,Armenia,2019.0,per_si_allsi.cov_pop_tot,50.347584327631765,Coverage (%) - All Social Insurance ,2019
+ARM,Armenia,2019.0,per_sa_sp.cov_pop_tot,7.947007748769081,Coverage (%) - Social Pensions ,2019
+ARM,Armenia,2019.0,per_si_cp.cov_pop_tot,50.347584327631765,Coverage (%) - Contributory Pensions ,2019
+ARM,Armenia,2020.0,per_sa_sp.cov_pop_tot,9.531245485135267,Coverage (%) - Social Pensions ,2020
+ARM,Armenia,2020.0,per_si_allsi.cov_pop_tot,50.43667435418408,Coverage (%) - All Social Insurance ,2020
+ARM,Armenia,2020.0,per_si_cp.cov_pop_tot,50.43667435418408,Coverage (%) - Contributory Pensions ,2020
+ARM,Armenia,2021.0,per_si_allsi.cov_pop_tot,51.39955609411224,Coverage (%) - All Social Insurance ,2021
+ARM,Armenia,2021.0,per_sa_sp.cov_pop_tot,11.060960013295364,Coverage (%) - Social Pensions ,2021
+ARM,Armenia,2021.0,per_si_cp.cov_pop_tot,51.39955609411224,Coverage (%) - Contributory Pensions ,2021
+ARM,Armenia,2022.0,per_si_cp.cov_pop_tot,60.23312716779529,Coverage (%) - Contributory Pensions ,2022
+ARM,Armenia,2022.0,per_si_allsi.cov_pop_tot,60.23312716779529,Coverage (%) - All Social Insurance ,2022
+ARM,Armenia,2022.0,per_sa_sp.cov_pop_tot,12.528847179397532,Coverage (%) - Social Pensions ,2022
+AZE,Azerbaijan,2015.0,per_sa_sp.cov_pop_tot,6.761129711727901,Coverage (%) - Social Pensions ,2015
+AZE,Azerbaijan,2015.0,per_si_allsi.cov_pop_tot,50.6120971907671,Coverage (%) - All Social Insurance ,2015
+AZE,Azerbaijan,2015.0,per_si_cp.cov_pop_tot,50.6120971907671,Coverage (%) - Contributory Pensions ,2015
+BLR,Belarus,2008.0,per_si_allsi.cov_pop_tot,43.085328577589,Coverage (%) - All Social Insurance ,2008
+BLR,Belarus,2008.0,per_si_cp.cov_pop_tot,43.085328577589,Coverage (%) - Contributory Pensions ,2008
+BLR,Belarus,2009.0,per_si_cp.cov_pop_tot,40.88503691414585,Coverage (%) - Contributory Pensions ,2009
+BLR,Belarus,2009.0,per_si_allsi.cov_pop_tot,40.88503691414585,Coverage (%) - All Social Insurance ,2009
+BLR,Belarus,2010.0,per_si_cp.cov_pop_tot,42.38951350525473,Coverage (%) - Contributory Pensions ,2010
+BLR,Belarus,2010.0,per_si_allsi.cov_pop_tot,42.38951350525473,Coverage (%) - All Social Insurance ,2010
+BLR,Belarus,2012.0,per_si_allsi.cov_pop_tot,47.92547063720918,Coverage (%) - All Social Insurance ,2012
+BLR,Belarus,2012.0,per_si_cp.cov_pop_tot,47.92547063720918,Coverage (%) - Contributory Pensions ,2012
+BLR,Belarus,2013.0,per_si_cp.cov_pop_tot,48.687496151916946,Coverage (%) - Contributory Pensions ,2013
+BLR,Belarus,2013.0,per_si_allsi.cov_pop_tot,48.687496151916946,Coverage (%) - All Social Insurance ,2013
+BLR,Belarus,2014.0,per_si_cp.cov_pop_tot,47.14480303255608,Coverage (%) - Contributory Pensions ,2014
+BLR,Belarus,2014.0,per_si_allsi.cov_pop_tot,47.14480303255608,Coverage (%) - All Social Insurance ,2014
+BLR,Belarus,2015.0,per_si_allsi.cov_pop_tot,49.690612307865784,Coverage (%) - All Social Insurance ,2015
+BLR,Belarus,2015.0,per_si_cp.cov_pop_tot,49.690612307865784,Coverage (%) - Contributory Pensions ,2015
+BLR,Belarus,2016.0,per_si_cp.cov_pop_tot,49.98794947598971,Coverage (%) - Contributory Pensions ,2016
+BLR,Belarus,2016.0,per_si_allsi.cov_pop_tot,49.98794947598971,Coverage (%) - All Social Insurance ,2016
+BLR,Belarus,2017.0,per_si_cp.cov_pop_tot,50.82064884439773,Coverage (%) - Contributory Pensions ,2017
+BLR,Belarus,2017.0,per_si_allsi.cov_pop_tot,50.82064884439773,Coverage (%) - All Social Insurance ,2017
+BLR,Belarus,2018.0,per_si_cp.cov_pop_tot,49.10378695286123,Coverage (%) - Contributory Pensions ,2018
+BLR,Belarus,2018.0,per_si_allsi.cov_pop_tot,49.10378695286123,Coverage (%) - All Social Insurance ,2018
+BLR,Belarus,2019.0,per_si_cp.cov_pop_tot,47.66700500663044,Coverage (%) - Contributory Pensions ,2019
+BLR,Belarus,2019.0,per_si_allsi.cov_pop_tot,47.66700500663044,Coverage (%) - All Social Insurance ,2019
+BIH,Bosnia and Herzegovina,2007.0,per_si_allsi.cov_pop_tot,37.81049795836626,Coverage (%) - All Social Insurance ,2007
+BIH,Bosnia and Herzegovina,2007.0,per_sa_sp.cov_pop_tot,18.62574777797831,Coverage (%) - Social Pensions ,2007
+BIH,Bosnia and Herzegovina,2007.0,per_si_cp.cov_pop_tot,28.16085725741933,Coverage (%) - Contributory Pensions ,2007
+BIH,Bosnia and Herzegovina,2015.0,per_sa_sp.cov_pop_tot,11.52492185702014,Coverage (%) - Social Pensions ,2015
+BIH,Bosnia and Herzegovina,2015.0,per_si_allsi.cov_pop_tot,40.16295669976661,Coverage (%) - All Social Insurance ,2015
+BIH,Bosnia and Herzegovina,2015.0,per_si_cp.cov_pop_tot,40.16295669976661,Coverage (%) - Contributory Pensions ,2015
+GEO,Georgia,2011.0,per_sa_sp.cov_pop_tot,56.46405722800317,Coverage (%) - Social Pensions ,2011
+GEO,Georgia,2012.0,per_sa_sp.cov_pop_tot,53.80729550327307,Coverage (%) - Social Pensions ,2012
+GEO,Georgia,2013.0,per_sa_sp.cov_pop_tot,54.51054684747405,Coverage (%) - Social Pensions ,2013
+GEO,Georgia,2014.0,per_sa_sp.cov_pop_tot,56.35712954075676,Coverage (%) - Social Pensions ,2014
+GEO,Georgia,2015.0,per_sa_sp.cov_pop_tot,55.43200152655435,Coverage (%) - Social Pensions ,2015
+GEO,Georgia,2016.0,per_sa_sp.cov_pop_tot,61.24243813718174,Coverage (%) - Social Pensions ,2016
+GEO,Georgia,2017.0,per_sa_sp.cov_pop_tot,54.417595166837074,Coverage (%) - Social Pensions ,2017
+GEO,Georgia,2018.0,per_sa_sp.cov_pop_tot,56.85423357066776,Coverage (%) - Social Pensions ,2018
+GEO,Georgia,2019.0,per_sa_sp.cov_pop_tot,58.61355379550365,Coverage (%) - Social Pensions ,2019
+GEO,Georgia,2020.0,per_sa_sp.cov_pop_tot,58.71800698203178,Coverage (%) - Social Pensions ,2020
+GEO,Georgia,2021.0,per_sa_sp.cov_pop_tot,59.12619919781691,Coverage (%) - Social Pensions ,2021
+KAZ,Kazakhstan,2007.0,per_si_cp.cov_pop_tot,29.156541331940076,Coverage (%) - Contributory Pensions ,2007
+KAZ,Kazakhstan,2007.0,per_si_allsi.cov_pop_tot,29.156541331940076,Coverage (%) - All Social Insurance ,2007
+KAZ,Kazakhstan,2007.0,per_sa_sp.cov_pop_tot,21.680924857303804,Coverage (%) - Social Pensions ,2007
+KAZ,Kazakhstan,2010.0,per_si_cp.cov_pop_tot,28.949865050823686,Coverage (%) - Contributory Pensions ,2010
+KAZ,Kazakhstan,2010.0,per_sa_sp.cov_pop_tot,21.941627648245188,Coverage (%) - Social Pensions ,2010
+KAZ,Kazakhstan,2010.0,per_si_allsi.cov_pop_tot,28.949865050823686,Coverage (%) - All Social Insurance ,2010
+KAZ,Kazakhstan,2014.0,per_si_cp.cov_pop_tot,1.08672553333163,Coverage (%) - Contributory Pensions ,2014
+KAZ,Kazakhstan,2014.0,per_si_allsi.cov_pop_tot,1.08672553333163,Coverage (%) - All Social Insurance ,2014
+KAZ,Kazakhstan,2014.0,per_sa_sp.cov_pop_tot,0.8798389218011137,Coverage (%) - Social Pensions ,2014
+KAZ,Kazakhstan,2015.0,per_sa_sp.cov_pop_tot,17.904683487383668,Coverage (%) - Social Pensions ,2015
+KAZ,Kazakhstan,2015.0,per_si_cp.cov_pop_tot,28.676963303527465,Coverage (%) - Contributory Pensions ,2015
+KAZ,Kazakhstan,2015.0,per_si_allsi.cov_pop_tot,28.676963303527465,Coverage (%) - All Social Insurance ,2015
+KAZ,Kazakhstan,2017.0,per_sa_sp.cov_pop_tot,15.008761115674,Coverage (%) - Social Pensions ,2017
+KAZ,Kazakhstan,2017.0,per_si_allsi.cov_pop_tot,31.521407335390567,Coverage (%) - All Social Insurance ,2017
+KAZ,Kazakhstan,2017.0,per_si_cp.cov_pop_tot,31.521407335390567,Coverage (%) - Contributory Pensions ,2017
+KAZ,Kazakhstan,2018.0,per_si_allsi.cov_pop_tot,32.681975696421645,Coverage (%) - All Social Insurance ,2018
+KAZ,Kazakhstan,2018.0,per_sa_sp.cov_pop_tot,13.627142901863326,Coverage (%) - Social Pensions ,2018
+KAZ,Kazakhstan,2018.0,per_si_cp.cov_pop_tot,32.681975696421645,Coverage (%) - Contributory Pensions ,2018
+KAZ,Kazakhstan,2019.0,per_si_cp.cov_pop_tot,34.39703709773845,Coverage (%) - Contributory Pensions ,2019
+KAZ,Kazakhstan,2019.0,per_si_allsi.cov_pop_tot,34.39703709773845,Coverage (%) - All Social Insurance ,2019
+KAZ,Kazakhstan,2019.0,per_sa_sp.cov_pop_tot,13.814537952792936,Coverage (%) - Social Pensions ,2019
+KAZ,Kazakhstan,2020.0,per_si_cp.cov_pop_tot,40.29779617826322,Coverage (%) - Contributory Pensions ,2020
+KAZ,Kazakhstan,2020.0,per_si_allsi.cov_pop_tot,40.29779617826322,Coverage (%) - All Social Insurance ,2020
+KAZ,Kazakhstan,2020.0,per_sa_sp.cov_pop_tot,12.937604128084882,Coverage (%) - Social Pensions ,2020
+KAZ,Kazakhstan,2021.0,per_si_allsi.cov_pop_tot,38.53296404354544,Coverage (%) - All Social Insurance ,2021
+KAZ,Kazakhstan,2021.0,per_si_cp.cov_pop_tot,38.53296404354544,Coverage (%) - Contributory Pensions ,2021
+KAZ,Kazakhstan,2021.0,per_sa_sp.cov_pop_tot,12.803512690894598,Coverage (%) - Social Pensions ,2021
+XKX,Kosovo,2006.0,per_si_allsi.cov_pop_tot,20.58159735995504,Coverage (%) - All Social Insurance ,2006
+XKX,Kosovo,2006.0,per_si_cp.cov_pop_tot,20.58159735995504,Coverage (%) - Contributory Pensions ,2006
+XKX,Kosovo,2011.0,per_si_allsi.cov_pop_tot,35.56747502063217,Coverage (%) - All Social Insurance ,2011
+XKX,Kosovo,2011.0,per_si_cp.cov_pop_tot,35.56747502063217,Coverage (%) - Contributory Pensions ,2011
+XKX,Kosovo,2012.0,per_si_cp.cov_pop_tot,36.11497893236115,Coverage (%) - Contributory Pensions ,2012
+XKX,Kosovo,2012.0,per_si_allsi.cov_pop_tot,36.11497893236115,Coverage (%) - All Social Insurance ,2012
+XKX,Kosovo,2013.0,per_si_cp.cov_pop_tot,35.000263380795474,Coverage (%) - Contributory Pensions ,2013
+XKX,Kosovo,2013.0,per_si_allsi.cov_pop_tot,35.000263380795474,Coverage (%) - All Social Insurance ,2013
+XKX,Kosovo,2017.0,per_si_cp.cov_pop_tot,37.0436379444783,Coverage (%) - Contributory Pensions ,2017
+XKX,Kosovo,2017.0,per_si_allsi.cov_pop_tot,37.0436379444783,Coverage (%) - All Social Insurance ,2017
+MDA,Moldova,2010.0,per_si_allsi.cov_pop_tot,40.90167658551983,Coverage (%) - All Social Insurance ,2010
+MDA,Moldova,2010.0,per_sa_sp.cov_pop_tot,5.70090593375579,Coverage (%) - Social Pensions ,2010
+MDA,Moldova,2010.0,per_si_cp.cov_pop_tot,40.90167658551983,Coverage (%) - Contributory Pensions ,2010
+MDA,Moldova,2012.0,per_si_cp.cov_pop_tot,43.212258632772105,Coverage (%) - Contributory Pensions ,2012
+MDA,Moldova,2012.0,per_sa_sp.cov_pop_tot,5.033412378347131,Coverage (%) - Social Pensions ,2012
+MDA,Moldova,2012.0,per_si_allsi.cov_pop_tot,43.212258632772105,Coverage (%) - All Social Insurance ,2012
+MDA,Moldova,2013.0,per_si_cp.cov_pop_tot,43.89807654683999,Coverage (%) - Contributory Pensions ,2013
+MDA,Moldova,2013.0,per_si_allsi.cov_pop_tot,43.89807654683999,Coverage (%) - All Social Insurance ,2013
+MDA,Moldova,2013.0,per_sa_sp.cov_pop_tot,6.029664450668326,Coverage (%) - Social Pensions ,2013
+MDA,Moldova,2017.0,per_si_allsi.cov_pop_tot,48.40490453671857,Coverage (%) - All Social Insurance ,2017
+MDA,Moldova,2017.0,per_sa_sp.cov_pop_tot,5.989361185831641,Coverage (%) - Social Pensions ,2017
+MDA,Moldova,2017.0,per_si_cp.cov_pop_tot,48.36030772660528,Coverage (%) - Contributory Pensions ,2017
+MDA,Moldova,2018.0,per_si_cp.cov_pop_tot,47.828539894056036,Coverage (%) - Contributory Pensions ,2018
+MDA,Moldova,2018.0,per_si_allsi.cov_pop_tot,47.907395845866105,Coverage (%) - All Social Insurance ,2018
+MDA,Moldova,2018.0,per_sa_sp.cov_pop_tot,5.973590497558612,Coverage (%) - Social Pensions ,2018
+MNE,Montenegro,2011.0,per_si_allsi.cov_pop_tot,52.9448937159637,Coverage (%) - All Social Insurance ,2011
+MNE,Montenegro,2011.0,per_si_cp.cov_pop_tot,52.9448937159637,Coverage (%) - Contributory Pensions ,2011
+MNE,Montenegro,2012.0,per_si_allsi.cov_pop_tot,46.60047407272189,Coverage (%) - All Social Insurance ,2012
+MNE,Montenegro,2012.0,per_si_cp.cov_pop_tot,46.60047407272189,Coverage (%) - Contributory Pensions ,2012
+MNE,Montenegro,2013.0,per_si_allsi.cov_pop_tot,45.53041636655839,Coverage (%) - All Social Insurance ,2013
+MNE,Montenegro,2013.0,per_si_cp.cov_pop_tot,45.53041636655839,Coverage (%) - Contributory Pensions ,2013
+MNE,Montenegro,2014.0,per_si_allsi.cov_pop_tot,47.932544797433835,Coverage (%) - All Social Insurance ,2014
+MNE,Montenegro,2014.0,per_si_cp.cov_pop_tot,47.932544797433835,Coverage (%) - Contributory Pensions ,2014
+SRB,Serbia,2007.0,per_si_allsi.cov_pop_tot,55.1548617417008,Coverage (%) - All Social Insurance ,2007
+SRB,Serbia,2007.0,per_si_cp.cov_pop_tot,55.1548617417008,Coverage (%) - Contributory Pensions ,2007
+SRB,Serbia,2010.0,per_si_allsi.cov_pop_tot,58.62821440760383,Coverage (%) - All Social Insurance ,2010
+SRB,Serbia,2010.0,per_si_cp.cov_pop_tot,58.62821440760383,Coverage (%) - Contributory Pensions ,2010
+SRB,Serbia,2013.0,per_si_cp.cov_pop_tot,55.8632610999784,Coverage (%) - Contributory Pensions ,2013
+SRB,Serbia,2013.0,per_si_allsi.cov_pop_tot,56.39749137037157,Coverage (%) - All Social Insurance ,2013
+SRB,Serbia,2015.0,per_si_cp.cov_pop_tot,51.009867797332184,Coverage (%) - Contributory Pensions ,2015
+SRB,Serbia,2015.0,per_si_allsi.cov_pop_tot,52.09602963656316,Coverage (%) - All Social Insurance ,2015
+SRB,Serbia,2015.0,per_sa_sp.cov_pop_tot,2.1209675119643596,Coverage (%) - Social Pensions ,2015
+SRB,Serbia,2018.0,per_si_allsi.cov_pop_tot,53.435306168450225,Coverage (%) - All Social Insurance ,2018
+SRB,Serbia,2018.0,per_sa_sp.cov_pop_tot,1.618975052554117,Coverage (%) - Social Pensions ,2018
+SRB,Serbia,2018.0,per_si_cp.cov_pop_tot,52.834813142026995,Coverage (%) - Contributory Pensions ,2018
+SRB,Serbia,2019.0,per_si_cp.cov_pop_tot,53.9108432614384,Coverage (%) - Contributory Pensions ,2019
+SRB,Serbia,2019.0,per_sa_sp.cov_pop_tot,1.2334251604595114,Coverage (%) - Social Pensions ,2019
+SRB,Serbia,2019.0,per_si_allsi.cov_pop_tot,55.099439878979126,Coverage (%) - All Social Insurance ,2019
+SRB,Serbia,2021.0,per_si_allsi.cov_pop_tot,56.73546037342955,Coverage (%) - All Social Insurance ,2021
+SRB,Serbia,2021.0,per_sa_sp.cov_pop_tot,2.305361733678352,Coverage (%) - Social Pensions ,2021
+SRB,Serbia,2021.0,per_si_cp.cov_pop_tot,56.08307137261478,Coverage (%) - Contributory Pensions ,2021
+SRB,Serbia,2022.0,per_si_allsi.cov_pop_tot,57.1962154907384,Coverage (%) - All Social Insurance ,2022
+SRB,Serbia,2022.0,per_sa_sp.cov_pop_tot,1.9950619156075604,Coverage (%) - Social Pensions ,2022
+SRB,Serbia,2022.0,per_si_cp.cov_pop_tot,56.28289192454445,Coverage (%) - Contributory Pensions ,2022
+TUR,TÃ¼rkiye,2004.0,per_sa_sp.cov_pop_tot,1.7488479889979542,Coverage (%) - Social Pensions ,2004
+TUR,TÃ¼rkiye,2004.0,per_si_cp.cov_pop_tot,29.41038900695052,Coverage (%) - Contributory Pensions ,2004
+TUR,TÃ¼rkiye,2004.0,per_si_allsi.cov_pop_tot,29.41038900695052,Coverage (%) - All Social Insurance ,2004
+TUR,TÃ¼rkiye,2005.0,per_si_cp.cov_pop_tot,31.019735778017687,Coverage (%) - Contributory Pensions ,2005
+TUR,TÃ¼rkiye,2005.0,per_si_allsi.cov_pop_tot,31.019735778017687,Coverage (%) - All Social Insurance ,2005
+TUR,TÃ¼rkiye,2005.0,per_sa_sp.cov_pop_tot,2.4932162987155073,Coverage (%) - Social Pensions ,2005
+TUR,TÃ¼rkiye,2006.0,per_si_cp.cov_pop_tot,30.750104103720684,Coverage (%) - Contributory Pensions ,2006
+TUR,TÃ¼rkiye,2006.0,per_si_allsi.cov_pop_tot,30.750104103720684,Coverage (%) - All Social Insurance ,2006
+TUR,TÃ¼rkiye,2006.0,per_sa_sp.cov_pop_tot,2.9274689126424938,Coverage (%) - Social Pensions ,2006
+TUR,TÃ¼rkiye,2007.0,per_si_allsi.cov_pop_tot,32.379277165545076,Coverage (%) - All Social Insurance ,2007
+TUR,TÃ¼rkiye,2007.0,per_sa_sp.cov_pop_tot,3.600007502209695,Coverage (%) - Social Pensions ,2007
+TUR,TÃ¼rkiye,2007.0,per_si_cp.cov_pop_tot,32.379277165545076,Coverage (%) - Contributory Pensions ,2007
+TUR,TÃ¼rkiye,2008.0,per_si_allsi.cov_pop_tot,34.62112545769839,Coverage (%) - All Social Insurance ,2008
+TUR,TÃ¼rkiye,2008.0,per_si_cp.cov_pop_tot,34.62112545769839,Coverage (%) - Contributory Pensions ,2008
+TUR,TÃ¼rkiye,2008.0,per_sa_sp.cov_pop_tot,3.3586822298905763,Coverage (%) - Social Pensions ,2008
+TUR,TÃ¼rkiye,2009.0,per_sa_sp.cov_pop_tot,4.417150696156759,Coverage (%) - Social Pensions ,2009
+TUR,TÃ¼rkiye,2009.0,per_si_cp.cov_pop_tot,33.12108175433881,Coverage (%) - Contributory Pensions ,2009
+TUR,TÃ¼rkiye,2009.0,per_si_allsi.cov_pop_tot,33.12108175433881,Coverage (%) - All Social Insurance ,2009
+TUR,TÃ¼rkiye,2010.0,per_sa_sp.cov_pop_tot,4.711618118809761,Coverage (%) - Social Pensions ,2010
+TUR,TÃ¼rkiye,2010.0,per_si_allsi.cov_pop_tot,33.487190444901536,Coverage (%) - All Social Insurance ,2010
+TUR,TÃ¼rkiye,2010.0,per_si_cp.cov_pop_tot,33.487190444901536,Coverage (%) - Contributory Pensions ,2010
+TUR,TÃ¼rkiye,2011.0,per_si_cp.cov_pop_tot,34.195447352240826,Coverage (%) - Contributory Pensions ,2011
+TUR,TÃ¼rkiye,2011.0,per_sa_sp.cov_pop_tot,4.281705080449832,Coverage (%) - Social Pensions ,2011
+TUR,TÃ¼rkiye,2011.0,per_si_allsi.cov_pop_tot,34.195447352240826,Coverage (%) - All Social Insurance ,2011
+TUR,TÃ¼rkiye,2012.0,per_si_cp.cov_pop_tot,34.631600507519664,Coverage (%) - Contributory Pensions ,2012
+TUR,TÃ¼rkiye,2012.0,per_si_allsi.cov_pop_tot,35.420141593025775,Coverage (%) - All Social Insurance ,2012
+TUR,TÃ¼rkiye,2012.0,per_sa_sp.cov_pop_tot,3.971315219624036,Coverage (%) - Social Pensions ,2012
+TUR,TÃ¼rkiye,2013.0,per_sa_sp.cov_pop_tot,3.023059747802445,Coverage (%) - Social Pensions ,2013
+TUR,TÃ¼rkiye,2013.0,per_si_cp.cov_pop_tot,35.753149300876764,Coverage (%) - Contributory Pensions ,2013
+TUR,TÃ¼rkiye,2013.0,per_si_allsi.cov_pop_tot,36.529737392533065,Coverage (%) - All Social Insurance ,2013
+TUR,TÃ¼rkiye,2014.0,per_si_allsi.cov_pop_tot,37.10573065444547,Coverage (%) - All Social Insurance ,2014
+TUR,TÃ¼rkiye,2014.0,per_sa_sp.cov_pop_tot,3.603234014956381,Coverage (%) - Social Pensions ,2014
+TUR,TÃ¼rkiye,2014.0,per_si_cp.cov_pop_tot,36.10417075432753,Coverage (%) - Contributory Pensions ,2014
+TUR,TÃ¼rkiye,2015.0,per_si_cp.cov_pop_tot,35.573501986995915,Coverage (%) - Contributory Pensions ,2015
+TUR,TÃ¼rkiye,2015.0,per_si_allsi.cov_pop_tot,36.53475343854489,Coverage (%) - All Social Insurance ,2015
+TUR,TÃ¼rkiye,2015.0,per_sa_sp.cov_pop_tot,2.7834320413126634,Coverage (%) - Social Pensions ,2015
+TUR,TÃ¼rkiye,2016.0,per_sa_sp.cov_pop_tot,2.965418428414917,Coverage (%) - Social Pensions ,2016
+TUR,TÃ¼rkiye,2016.0,per_si_allsi.cov_pop_tot,36.060276856156506,Coverage (%) - All Social Insurance ,2016
+TUR,TÃ¼rkiye,2016.0,per_si_cp.cov_pop_tot,35.36361458679744,Coverage (%) - Contributory Pensions ,2016
+TUR,TÃ¼rkiye,2017.0,per_si_allsi.cov_pop_tot,36.296512340643886,Coverage (%) - All Social Insurance ,2017
+TUR,TÃ¼rkiye,2017.0,per_si_cp.cov_pop_tot,35.61923056067568,Coverage (%) - Contributory Pensions ,2017
+TUR,TÃ¼rkiye,2017.0,per_sa_sp.cov_pop_tot,2.8023370642492487,Coverage (%) - Social Pensions ,2017
+TUR,TÃ¼rkiye,2018.0,per_si_allsi.cov_pop_tot,37.82277845544635,Coverage (%) - All Social Insurance ,2018
+TUR,TÃ¼rkiye,2018.0,per_si_cp.cov_pop_tot,37.25181263467539,Coverage (%) - Contributory Pensions ,2018
+TUR,TÃ¼rkiye,2018.0,per_sa_sp.cov_pop_tot,2.607288444357301,Coverage (%) - Social Pensions ,2018
+TUR,TÃ¼rkiye,2019.0,per_si_allsi.cov_pop_tot,37.17264797445029,Coverage (%) - All Social Insurance ,2019
+TUR,TÃ¼rkiye,2019.0,per_sa_sp.cov_pop_tot,3.0306374514342904,Coverage (%) - Social Pensions ,2019
+TUR,TÃ¼rkiye,2019.0,per_si_cp.cov_pop_tot,36.33508899566719,Coverage (%) - Contributory Pensions ,2019
+UKR,Ukraine,2006.0,per_si_cp.cov_pop_tot,50.740093506288275,Coverage (%) - Contributory Pensions ,2006
+UKR,Ukraine,2006.0,per_si_allsi.cov_pop_tot,50.740093506288275,Coverage (%) - All Social Insurance ,2006
+UKR,Ukraine,2011.0,per_si_allsi.cov_pop_tot,51.869915171846074,Coverage (%) - All Social Insurance ,2011
+UKR,Ukraine,2011.0,per_si_cp.cov_pop_tot,51.869915171846074,Coverage (%) - Contributory Pensions ,2011
+UKR,Ukraine,2012.0,per_si_cp.cov_pop_tot,51.08606708242923,Coverage (%) - Contributory Pensions ,2012
+UKR,Ukraine,2012.0,per_si_allsi.cov_pop_tot,51.08606708242923,Coverage (%) - All Social Insurance ,2012
+UKR,Ukraine,2013.0,per_si_allsi.cov_pop_tot,51.05892008442594,Coverage (%) - All Social Insurance ,2013
+UKR,Ukraine,2013.0,per_si_cp.cov_pop_tot,51.05892008442594,Coverage (%) - Contributory Pensions ,2013
+UKR,Ukraine,2015.0,per_si_allsi.cov_pop_tot,51.42216306180308,Coverage (%) - All Social Insurance ,2015
+UKR,Ukraine,2015.0,per_si_cp.cov_pop_tot,51.42216306180308,Coverage (%) - Contributory Pensions ,2015
+UKR,Ukraine,2016.0,per_si_cp.cov_pop_tot,50.3163918785255,Coverage (%) - Contributory Pensions ,2016
+UKR,Ukraine,2016.0,per_si_allsi.cov_pop_tot,50.3163918785255,Coverage (%) - All Social Insurance ,2016
+UKR,Ukraine,2017.0,per_si_allsi.cov_pop_tot,50.37411826019401,Coverage (%) - All Social Insurance ,2017
+UKR,Ukraine,2017.0,per_si_cp.cov_pop_tot,50.22435312033793,Coverage (%) - Contributory Pensions ,2017
+UKR,Ukraine,2018.0,per_si_allsi.cov_pop_tot,49.777432826342924,Coverage (%) - All Social Insurance ,2018
+UKR,Ukraine,2018.0,per_si_cp.cov_pop_tot,49.764291352645714,Coverage (%) - Contributory Pensions ,2018
+UKR,Ukraine,2019.0,per_si_allsi.cov_pop_tot,55.13082518431661,Coverage (%) - All Social Insurance ,2019
+UKR,Ukraine,2019.0,per_si_cp.cov_pop_tot,55.13082518431661,Coverage (%) - Contributory Pensions ,2019
+UKR,Ukraine,2020.0,per_si_allsi.cov_pop_tot,54.56544994328411,Coverage (%) - All Social Insurance ,2020
+UKR,Ukraine,2020.0,per_si_cp.cov_pop_tot,54.56544994328411,Coverage (%) - Contributory Pensions ,2020
+VEN,"Venezuela, RB",2006.0,per_si_allsi.cov_pop_tot,10.241214594469488,Coverage (%) - All Social Insurance ,2006
+VEN,"Venezuela, RB",2006.0,per_si_cp.cov_pop_tot,10.241214594469488,Coverage (%) - Contributory Pensions ,2006
+CHL,Chile,2006.0,per_sa_sp.cov_pop_tot,8.125695065373232,Coverage (%) - Social Pensions ,2006
+CHL,Chile,2006.0,per_si_cp.cov_pop_tot,25.302367195894206,Coverage (%) - Contributory Pensions ,2006
+CHL,Chile,2006.0,per_si_allsi.cov_pop_tot,31.879755389310944,Coverage (%) - All Social Insurance ,2006
+CHL,Chile,2009.0,per_sa_sp.cov_pop_tot,11.562451788387506,Coverage (%) - Social Pensions ,2009
+CHL,Chile,2009.0,per_si_allsi.cov_pop_tot,41.25616161456958,Coverage (%) - All Social Insurance ,2009
+CHL,Chile,2009.0,per_si_cp.cov_pop_tot,23.870653301637308,Coverage (%) - Contributory Pensions ,2009
+CHL,Chile,2011.0,per_si_cp.cov_pop_tot,21.123625415635043,Coverage (%) - Contributory Pensions ,2011
+CHL,Chile,2011.0,per_sa_sp.cov_pop_tot,12.144457004922275,Coverage (%) - Social Pensions ,2011
+CHL,Chile,2011.0,per_si_allsi.cov_pop_tot,23.640442035134672,Coverage (%) - All Social Insurance ,2011
+CHL,Chile,2013.0,per_si_allsi.cov_pop_tot,44.39474766585903,Coverage (%) - All Social Insurance ,2013
+CHL,Chile,2013.0,per_sa_sp.cov_pop_tot,13.81728865119306,Coverage (%) - Social Pensions ,2013
+CHL,Chile,2013.0,per_si_cp.cov_pop_tot,19.72570945735235,Coverage (%) - Contributory Pensions ,2013
+CHL,Chile,2015.0,per_sa_sp.cov_pop_tot,3.4981824888712922,Coverage (%) - Social Pensions ,2015
+CHL,Chile,2015.0,per_si_allsi.cov_pop_tot,44.91270209128679,Coverage (%) - All Social Insurance ,2015
+CHL,Chile,2015.0,per_si_cp.cov_pop_tot,17.814624979310622,Coverage (%) - Contributory Pensions ,2015
+CHL,Chile,2017.0,per_sa_sp.cov_pop_tot,17.80643409754029,Coverage (%) - Social Pensions ,2017
+CHL,Chile,2017.0,per_si_cp.cov_pop_tot,23.807159738208366,Coverage (%) - Contributory Pensions ,2017
+CHL,Chile,2017.0,per_si_allsi.cov_pop_tot,46.26069861043917,Coverage (%) - All Social Insurance ,2017
+CHL,Chile,2020.0,per_si_allsi.cov_pop_tot,43.47488200952567,Coverage (%) - All Social Insurance ,2020
+CHL,Chile,2020.0,per_sa_sp.cov_pop_tot,14.980525289973631,Coverage (%) - Social Pensions ,2020
+CHL,Chile,2020.0,per_si_cp.cov_pop_tot,23.607176063712224,Coverage (%) - Contributory Pensions ,2020
+CHL,Chile,2022.0,per_sa_sp.cov_pop_tot,22.898788194831425,Coverage (%) - Social Pensions ,2022
+CHL,Chile,2022.0,per_si_allsi.cov_pop_tot,45.465492792954706,Coverage (%) - All Social Insurance ,2022
+CHL,Chile,2022.0,per_si_cp.cov_pop_tot,23.111422659925918,Coverage (%) - Contributory Pensions ,2022
+PAN,Panama,2008.0,per_si_allsi.cov_pop_tot,16.25889140852509,Coverage (%) - All Social Insurance ,2008
+PAN,Panama,2008.0,per_si_cp.cov_pop_tot,16.25889140852509,Coverage (%) - Contributory Pensions ,2008
+PAN,Panama,2009.0,per_si_cp.cov_pop_tot,12.922996183494085,Coverage (%) - Contributory Pensions ,2009
+PAN,Panama,2009.0,per_si_allsi.cov_pop_tot,18.712042388234885,Coverage (%) - All Social Insurance ,2009
+PAN,Panama,2010.0,per_si_cp.cov_pop_tot,12.646725415632085,Coverage (%) - Contributory Pensions ,2010
+PAN,Panama,2010.0,per_si_allsi.cov_pop_tot,18.37928904307289,Coverage (%) - All Social Insurance ,2010
+PAN,Panama,2011.0,per_si_cp.cov_pop_tot,12.617569826515357,Coverage (%) - Contributory Pensions ,2011
+PAN,Panama,2011.0,per_sa_sp.cov_pop_tot,6.96709681919932,Coverage (%) - Social Pensions ,2011
+PAN,Panama,2011.0,per_si_allsi.cov_pop_tot,17.462461690868967,Coverage (%) - All Social Insurance ,2011
+PAN,Panama,2012.0,per_si_allsi.cov_pop_tot,17.249120262558087,Coverage (%) - All Social Insurance ,2012
+PAN,Panama,2012.0,per_sa_sp.cov_pop_tot,6.283638933959387,Coverage (%) - Social Pensions ,2012
+PAN,Panama,2012.0,per_si_cp.cov_pop_tot,13.154871442902735,Coverage (%) - Contributory Pensions ,2012
+PAN,Panama,2013.0,per_si_cp.cov_pop_tot,13.512333813381161,Coverage (%) - Contributory Pensions ,2013
+PAN,Panama,2013.0,per_si_allsi.cov_pop_tot,17.185147070426137,Coverage (%) - All Social Insurance ,2013
+PAN,Panama,2013.0,per_sa_sp.cov_pop_tot,6.556292215885963,Coverage (%) - Social Pensions ,2013
+PAN,Panama,2014.0,per_si_cp.cov_pop_tot,13.830902001865331,Coverage (%) - Contributory Pensions ,2014
+PAN,Panama,2014.0,per_si_allsi.cov_pop_tot,17.882776965093523,Coverage (%) - All Social Insurance ,2014
+PAN,Panama,2014.0,per_sa_sp.cov_pop_tot,6.620610884106905,Coverage (%) - Social Pensions ,2014
+PAN,Panama,2015.0,per_sa_sp.cov_pop_tot,9.26584302063296,Coverage (%) - Social Pensions ,2015
+PAN,Panama,2015.0,per_si_cp.cov_pop_tot,14.136603638669834,Coverage (%) - Contributory Pensions ,2015
+PAN,Panama,2015.0,per_si_allsi.cov_pop_tot,18.00074478702723,Coverage (%) - All Social Insurance ,2015
+PAN,Panama,2016.0,per_si_allsi.cov_pop_tot,18.696810746751417,Coverage (%) - All Social Insurance ,2016
+PAN,Panama,2016.0,per_si_cp.cov_pop_tot,15.008244014779617,Coverage (%) - Contributory Pensions ,2016
+PAN,Panama,2016.0,per_sa_sp.cov_pop_tot,10.910365637554543,Coverage (%) - Social Pensions ,2016
+PAN,Panama,2017.0,per_si_allsi.cov_pop_tot,19.498942353371273,Coverage (%) - All Social Insurance ,2017
+PAN,Panama,2017.0,per_si_cp.cov_pop_tot,15.067041306868056,Coverage (%) - Contributory Pensions ,2017
+PAN,Panama,2017.0,per_sa_sp.cov_pop_tot,10.808596262460583,Coverage (%) - Social Pensions ,2017
+PAN,Panama,2018.0,per_si_cp.cov_pop_tot,15.858791263024438,Coverage (%) - Contributory Pensions ,2018
+PAN,Panama,2018.0,per_sa_sp.cov_pop_tot,10.920955919345982,Coverage (%) - Social Pensions ,2018
+PAN,Panama,2018.0,per_si_allsi.cov_pop_tot,20.802879487580007,Coverage (%) - All Social Insurance ,2018
+PAN,Panama,2019.0,per_sa_sp.cov_pop_tot,10.317929585218383,Coverage (%) - Social Pensions ,2019
+PAN,Panama,2019.0,per_si_allsi.cov_pop_tot,21.409877992762777,Coverage (%) - All Social Insurance ,2019
+PAN,Panama,2019.0,per_si_cp.cov_pop_tot,16.78256440124524,Coverage (%) - Contributory Pensions ,2019
+PAN,Panama,2021.0,per_si_cp.cov_pop_tot,17.24973696501714,Coverage (%) - Contributory Pensions ,2021
+PAN,Panama,2021.0,per_si_allsi.cov_pop_tot,21.867758625444967,Coverage (%) - All Social Insurance ,2021
+PAN,Panama,2021.0,per_sa_sp.cov_pop_tot,9.770862279992205,Coverage (%) - Social Pensions ,2021
+PAN,Panama,2023.0,per_sa_sp.cov_pop_tot,9.023695054566993,Coverage (%) - Social Pensions ,2023
+PAN,Panama,2023.0,per_si_allsi.cov_pop_tot,23.3988195958971,Coverage (%) - All Social Insurance ,2023
+PAN,Panama,2023.0,per_si_cp.cov_pop_tot,18.636359132608856,Coverage (%) - Contributory Pensions ,2023
+URY,Uruguay,2008.0,per_si_allsi.cov_pop_tot,37.42463912679271,Coverage (%) - All Social Insurance ,2008
+URY,Uruguay,2008.0,per_si_cp.cov_pop_tot,36.058854394869,Coverage (%) - Contributory Pensions ,2008
+URY,Uruguay,2009.0,per_si_cp.cov_pop_tot,34.41555797646203,Coverage (%) - Contributory Pensions ,2009
+URY,Uruguay,2009.0,per_si_allsi.cov_pop_tot,35.86389782936052,Coverage (%) - All Social Insurance ,2009
+URY,Uruguay,2010.0,per_si_cp.cov_pop_tot,34.90962317823152,Coverage (%) - Contributory Pensions ,2010
+URY,Uruguay,2010.0,per_si_allsi.cov_pop_tot,36.46874845021428,Coverage (%) - All Social Insurance ,2010
+URY,Uruguay,2011.0,per_si_cp.cov_pop_tot,34.46013725600829,Coverage (%) - Contributory Pensions ,2011
+URY,Uruguay,2011.0,per_si_allsi.cov_pop_tot,36.1943084191802,Coverage (%) - All Social Insurance ,2011
+URY,Uruguay,2012.0,per_si_allsi.cov_pop_tot,36.68031490866494,Coverage (%) - All Social Insurance ,2012
+URY,Uruguay,2012.0,per_si_cp.cov_pop_tot,34.98083838153298,Coverage (%) - Contributory Pensions ,2012
+URY,Uruguay,2015.0,per_si_cp.cov_pop_tot,33.301846999498565,Coverage (%) - Contributory Pensions ,2015
+URY,Uruguay,2015.0,per_si_allsi.cov_pop_tot,35.188228458067876,Coverage (%) - All Social Insurance ,2015
+URY,Uruguay,2016.0,per_si_cp.cov_pop_tot,33.778299881060505,Coverage (%) - Contributory Pensions ,2016
+URY,Uruguay,2016.0,per_si_allsi.cov_pop_tot,35.36502235757808,Coverage (%) - All Social Insurance ,2016
+URY,Uruguay,2017.0,per_si_allsi.cov_pop_tot,35.34675967583871,Coverage (%) - All Social Insurance ,2017
+URY,Uruguay,2017.0,per_si_cp.cov_pop_tot,33.81796770873367,Coverage (%) - Contributory Pensions ,2017
+URY,Uruguay,2018.0,per_si_allsi.cov_pop_tot,35.134000220229005,Coverage (%) - All Social Insurance ,2018
+URY,Uruguay,2018.0,per_si_cp.cov_pop_tot,33.779791535560996,Coverage (%) - Contributory Pensions ,2018
+URY,Uruguay,2019.0,per_si_cp.cov_pop_tot,33.845844538710054,Coverage (%) - Contributory Pensions ,2019
+URY,Uruguay,2019.0,per_si_allsi.cov_pop_tot,35.12639266824985,Coverage (%) - All Social Insurance ,2019
+URY,Uruguay,2020.0,per_si_cp.cov_pop_tot,34.264068987543915,Coverage (%) - Contributory Pensions ,2020
+URY,Uruguay,2020.0,per_si_allsi.cov_pop_tot,35.568813655559104,Coverage (%) - All Social Insurance ,2020
+URY,Uruguay,2021.0,per_si_allsi.cov_pop_tot,34.92901757637152,Coverage (%) - All Social Insurance ,2021
+URY,Uruguay,2021.0,per_si_cp.cov_pop_tot,33.50552832335531,Coverage (%) - Contributory Pensions ,2021
+URY,Uruguay,2022.0,per_si_cp.cov_pop_tot,33.26206943713154,Coverage (%) - Contributory Pensions ,2022
+URY,Uruguay,2022.0,per_si_allsi.cov_pop_tot,34.8979402886033,Coverage (%) - All Social Insurance ,2022
+BOL,Bolivia,2006.0,per_sa_sp.cov_pop_tot,11.665751152330278,Coverage (%) - Social Pensions ,2006
+BOL,Bolivia,2006.0,per_si_cp.cov_pop_tot,5.804795816382183,Coverage (%) - Contributory Pensions ,2006
+BOL,Bolivia,2006.0,per_si_allsi.cov_pop_tot,8.092374744156148,Coverage (%) - All Social Insurance ,2006
+BOL,Bolivia,2007.0,per_si_cp.cov_pop_tot,6.045491455750824,Coverage (%) - Contributory Pensions ,2007
+BOL,Bolivia,2007.0,per_sa_sp.cov_pop_tot,13.15365940607135,Coverage (%) - Social Pensions ,2007
+BOL,Bolivia,2007.0,per_si_allsi.cov_pop_tot,8.08623571169757,Coverage (%) - All Social Insurance ,2007
+BOL,Bolivia,2008.0,per_si_allsi.cov_pop_tot,8.217361327856464,Coverage (%) - All Social Insurance ,2008
+BOL,Bolivia,2008.0,per_si_cp.cov_pop_tot,5.788678215193595,Coverage (%) - Contributory Pensions ,2008
+BOL,Bolivia,2009.0,per_si_cp.cov_pop_tot,5.890852061757432,Coverage (%) - Contributory Pensions ,2009
+BOL,Bolivia,2009.0,per_si_allsi.cov_pop_tot,8.392910482272422,Coverage (%) - All Social Insurance ,2009
+BOL,Bolivia,2011.0,per_sa_sp.cov_pop_tot,19.41288123075225,Coverage (%) - Social Pensions ,2011
+BOL,Bolivia,2011.0,per_si_cp.cov_pop_tot,5.672968537138476,Coverage (%) - Contributory Pensions ,2011
+BOL,Bolivia,2011.0,per_si_allsi.cov_pop_tot,8.364060278958238,Coverage (%) - All Social Insurance ,2011
+BOL,Bolivia,2012.0,per_si_cp.cov_pop_tot,5.652865915859938,Coverage (%) - Contributory Pensions ,2012
+BOL,Bolivia,2012.0,per_si_allsi.cov_pop_tot,8.549842962239056,Coverage (%) - All Social Insurance ,2012
+BOL,Bolivia,2012.0,per_sa_sp.cov_pop_tot,19.987566214516598,Coverage (%) - Social Pensions ,2012
+BOL,Bolivia,2014.0,per_si_cp.cov_pop_tot,5.517418270470677,Coverage (%) - Contributory Pensions ,2014
+BOL,Bolivia,2014.0,per_si_allsi.cov_pop_tot,6.994403755699226,Coverage (%) - All Social Insurance ,2014
+BOL,Bolivia,2014.0,per_sa_sp.cov_pop_tot,21.02266654569928,Coverage (%) - Social Pensions ,2014
+BOL,Bolivia,2015.0,per_si_cp.cov_pop_tot,5.435604823775429,Coverage (%) - Contributory Pensions ,2015
+BOL,Bolivia,2015.0,per_si_allsi.cov_pop_tot,6.732845149280594,Coverage (%) - All Social Insurance ,2015
+BOL,Bolivia,2015.0,per_sa_sp.cov_pop_tot,21.04674355028259,Coverage (%) - Social Pensions ,2015
+BOL,Bolivia,2016.0,per_sa_sp.cov_pop_tot,21.278695644133823,Coverage (%) - Social Pensions ,2016
+BOL,Bolivia,2016.0,per_si_allsi.cov_pop_tot,7.0471135591615965,Coverage (%) - All Social Insurance ,2016
+BOL,Bolivia,2016.0,per_si_cp.cov_pop_tot,5.736290914230777,Coverage (%) - Contributory Pensions ,2016
+BOL,Bolivia,2017.0,per_si_allsi.cov_pop_tot,6.5368478107033,Coverage (%) - All Social Insurance ,2017
+BOL,Bolivia,2017.0,per_sa_sp.cov_pop_tot,22.543840208151853,Coverage (%) - Social Pensions ,2017
+BOL,Bolivia,2017.0,per_si_cp.cov_pop_tot,5.198269243001305,Coverage (%) - Contributory Pensions ,2017
+BOL,Bolivia,2018.0,per_si_cp.cov_pop_tot,5.477317258806409,Coverage (%) - Contributory Pensions ,2018
+BOL,Bolivia,2018.0,per_si_allsi.cov_pop_tot,6.823609493783563,Coverage (%) - All Social Insurance ,2018
+BOL,Bolivia,2018.0,per_sa_sp.cov_pop_tot,22.60245564678102,Coverage (%) - Social Pensions ,2018
+BOL,Bolivia,2019.0,per_sa_sp.cov_pop_tot,21.769964116239784,Coverage (%) - Social Pensions ,2019
+BOL,Bolivia,2019.0,per_si_cp.cov_pop_tot,6.780133334403899,Coverage (%) - Contributory Pensions ,2019
+BOL,Bolivia,2019.0,per_si_allsi.cov_pop_tot,7.9076231433671245,Coverage (%) - All Social Insurance ,2019
+BOL,Bolivia,2020.0,per_si_allsi.cov_pop_tot,8.14275345885746,Coverage (%) - All Social Insurance ,2020
+BOL,Bolivia,2020.0,per_sa_sp.cov_pop_tot,25.973751322508093,Coverage (%) - Social Pensions ,2020
+BOL,Bolivia,2020.0,per_si_cp.cov_pop_tot,7.302577376229393,Coverage (%) - Contributory Pensions ,2020
+BOL,Bolivia,2021.0,per_sa_sp.cov_pop_tot,21.90164356878394,Coverage (%) - Social Pensions ,2021
+BOL,Bolivia,2021.0,per_si_allsi.cov_pop_tot,6.805502395265808,Coverage (%) - All Social Insurance ,2021
+BOL,Bolivia,2021.0,per_si_cp.cov_pop_tot,5.767619846452029,Coverage (%) - Contributory Pensions ,2021
+HND,Honduras,2008.0,per_sa_sp.cov_pop_tot,0.8049053311389214,Coverage (%) - Social Pensions ,2008
+HND,Honduras,2008.0,per_si_allsi.cov_pop_tot,2.1248311416424452,Coverage (%) - All Social Insurance ,2008
+HND,Honduras,2008.0,per_si_cp.cov_pop_tot,2.1248311416424452,Coverage (%) - Contributory Pensions ,2008
+HND,Honduras,2009.0,per_si_allsi.cov_pop_tot,2.3483311859507845,Coverage (%) - All Social Insurance ,2009
+HND,Honduras,2009.0,per_si_cp.cov_pop_tot,2.3483311859507845,Coverage (%) - Contributory Pensions ,2009
+HND,Honduras,2009.0,per_sa_sp.cov_pop_tot,0.8945949414510059,Coverage (%) - Social Pensions ,2009
+HND,Honduras,2010.0,per_sa_sp.cov_pop_tot,1.6775338234081367,Coverage (%) - Social Pensions ,2010
+HND,Honduras,2010.0,per_si_cp.cov_pop_tot,2.7388723491386027,Coverage (%) - Contributory Pensions ,2010
+HND,Honduras,2010.0,per_si_allsi.cov_pop_tot,2.7388723491386027,Coverage (%) - All Social Insurance ,2010
+HND,Honduras,2011.0,per_sa_sp.cov_pop_tot,1.922153071463308,Coverage (%) - Social Pensions ,2011
+HND,Honduras,2011.0,per_si_allsi.cov_pop_tot,2.4940934581740506,Coverage (%) - All Social Insurance ,2011
+HND,Honduras,2011.0,per_si_cp.cov_pop_tot,2.4940934581740506,Coverage (%) - Contributory Pensions ,2011
+HND,Honduras,2013.0,per_sa_sp.cov_pop_tot,2.4824399476050205,Coverage (%) - Social Pensions ,2013
+HND,Honduras,2013.0,per_si_allsi.cov_pop_tot,2.7174333381951845,Coverage (%) - All Social Insurance ,2013
+HND,Honduras,2013.0,per_si_cp.cov_pop_tot,2.7174333381951845,Coverage (%) - Contributory Pensions ,2013
+HND,Honduras,2015.0,per_si_cp.cov_pop_tot,2.7414647941488672,Coverage (%) - Contributory Pensions ,2015
+HND,Honduras,2015.0,per_si_allsi.cov_pop_tot,2.7414647941488672,Coverage (%) - All Social Insurance ,2015
+HND,Honduras,2015.0,per_sa_sp.cov_pop_tot,1.4890939546007314,Coverage (%) - Social Pensions ,2015
+HND,Honduras,2016.0,per_si_allsi.cov_pop_tot,3.457086115434459,Coverage (%) - All Social Insurance ,2016
+HND,Honduras,2016.0,per_si_cp.cov_pop_tot,3.457086115434459,Coverage (%) - Contributory Pensions ,2016
+HND,Honduras,2016.0,per_sa_sp.cov_pop_tot,1.0571336385242187,Coverage (%) - Social Pensions ,2016
+HND,Honduras,2017.0,per_si_cp.cov_pop_tot,3.366460058216579,Coverage (%) - Contributory Pensions ,2017
+HND,Honduras,2017.0,per_sa_sp.cov_pop_tot,1.1723896924186308,Coverage (%) - Social Pensions ,2017
+HND,Honduras,2017.0,per_si_allsi.cov_pop_tot,3.366460058216579,Coverage (%) - All Social Insurance ,2017
+HND,Honduras,2018.0,per_si_allsi.cov_pop_tot,3.2964459891347464,Coverage (%) - All Social Insurance ,2018
+HND,Honduras,2018.0,per_si_cp.cov_pop_tot,3.2964459891347464,Coverage (%) - Contributory Pensions ,2018
+HND,Honduras,2019.0,per_si_cp.cov_pop_tot,3.344028182501873,Coverage (%) - Contributory Pensions ,2019
+HND,Honduras,2019.0,per_si_allsi.cov_pop_tot,3.344028182501873,Coverage (%) - All Social Insurance ,2019
+NIC,Nicaragua,2005.0,per_si_cp.cov_pop_tot,5.157311638346248,Coverage (%) - Contributory Pensions ,2005
+NIC,Nicaragua,2005.0,per_si_allsi.cov_pop_tot,25.429714295062887,Coverage (%) - All Social Insurance ,2005
+NIC,Nicaragua,2009.0,per_si_cp.cov_pop_tot,5.614199452664732,Coverage (%) - Contributory Pensions ,2009
+NIC,Nicaragua,2009.0,per_si_allsi.cov_pop_tot,5.614199452664732,Coverage (%) - All Social Insurance ,2009
+NIC,Nicaragua,2014.0,per_si_cp.cov_pop_tot,9.879248308419712,Coverage (%) - Contributory Pensions ,2014
+NIC,Nicaragua,2014.0,per_si_allsi.cov_pop_tot,13.708039170296907,Coverage (%) - All Social Insurance ,2014
+ARG,Argentina,2006.0,per_si_cp.cov_pop_tot,22.338095336172998,Coverage (%) - Contributory Pensions ,2006
+ARG,Argentina,2006.0,per_si_allsi.cov_pop_tot,22.338095336172998,Coverage (%) - All Social Insurance ,2006
+ARG,Argentina,2010.0,per_si_cp.cov_pop_tot,29.575281017289356,Coverage (%) - Contributory Pensions ,2010
+ARG,Argentina,2010.0,per_si_allsi.cov_pop_tot,29.575281017289356,Coverage (%) - All Social Insurance ,2010
+ARG,Argentina,2011.0,per_si_cp.cov_pop_tot,29.332118810038573,Coverage (%) - Contributory Pensions ,2011
+ARG,Argentina,2011.0,per_si_allsi.cov_pop_tot,29.332118810038573,Coverage (%) - All Social Insurance ,2011
+ARG,Argentina,2012.0,per_si_cp.cov_pop_tot,28.969560057171346,Coverage (%) - Contributory Pensions ,2012
+ARG,Argentina,2012.0,per_si_allsi.cov_pop_tot,28.969560057171346,Coverage (%) - All Social Insurance ,2012
+ARG,Argentina,2013.0,per_si_allsi.cov_pop_tot,30.590557801090263,Coverage (%) - All Social Insurance ,2013
+ARG,Argentina,2013.0,per_si_cp.cov_pop_tot,30.590557801090263,Coverage (%) - Contributory Pensions ,2013
+ARG,Argentina,2014.0,per_si_cp.cov_pop_tot,31.442356113325292,Coverage (%) - Contributory Pensions ,2014
+ARG,Argentina,2014.0,per_si_allsi.cov_pop_tot,31.442356113325292,Coverage (%) - All Social Insurance ,2014
+ARG,Argentina,2016.0,per_si_allsi.cov_pop_tot,34.678229198187076,Coverage (%) - All Social Insurance ,2016
+ARG,Argentina,2016.0,per_si_cp.cov_pop_tot,34.678229198187076,Coverage (%) - Contributory Pensions ,2016
+ARG,Argentina,2017.0,per_si_allsi.cov_pop_tot,35.36281278338323,Coverage (%) - All Social Insurance ,2017
+ARG,Argentina,2017.0,per_si_cp.cov_pop_tot,35.36281278338323,Coverage (%) - Contributory Pensions ,2017
+ARG,Argentina,2018.0,per_si_cp.cov_pop_tot,33.90985047200573,Coverage (%) - Contributory Pensions ,2018
+ARG,Argentina,2018.0,per_si_allsi.cov_pop_tot,33.90985047200573,Coverage (%) - All Social Insurance ,2018
+ARG,Argentina,2019.0,per_si_allsi.cov_pop_tot,34.30033784791172,Coverage (%) - All Social Insurance ,2019
+ARG,Argentina,2019.0,per_si_cp.cov_pop_tot,34.30033784791172,Coverage (%) - Contributory Pensions ,2019
+ARG,Argentina,2020.0,per_si_cp.cov_pop_tot,31.177824799535276,Coverage (%) - Contributory Pensions ,2020
+ARG,Argentina,2020.0,per_si_allsi.cov_pop_tot,31.177824799535276,Coverage (%) - All Social Insurance ,2020
+ARG,Argentina,2021.0,per_si_allsi.cov_pop_tot,31.759801197671457,Coverage (%) - All Social Insurance ,2021
+ARG,Argentina,2021.0,per_si_cp.cov_pop_tot,31.759801197671457,Coverage (%) - Contributory Pensions ,2021
+ARG,Argentina,2022.0,per_si_allsi.cov_pop_tot,31.5987423157459,Coverage (%) - All Social Insurance ,2022
+ARG,Argentina,2022.0,per_si_cp.cov_pop_tot,31.5987423157459,Coverage (%) - Contributory Pensions ,2022
+BLZ,Belize,2009.0,per_si_allsi.cov_pop_tot,28.21284175202297,Coverage (%) - All Social Insurance ,2009
+BLZ,Belize,2009.0,per_sa_sp.cov_pop_tot,3.8858666209032897,Coverage (%) - Social Pensions ,2009
+BLZ,Belize,2009.0,per_si_cp.cov_pop_tot,13.636344795779584,Coverage (%) - Contributory Pensions ,2009
+BRA,Brazil,2006.0,per_si_cp.cov_pop_tot,30.100939002158068,Coverage (%) - Contributory Pensions ,2006
+BRA,Brazil,2006.0,per_si_allsi.cov_pop_tot,30.100939002158068,Coverage (%) - All Social Insurance ,2006
+BRA,Brazil,2006.0,per_sa_sp.cov_pop_tot,2.6042717755086704,Coverage (%) - Social Pensions ,2006
+BRA,Brazil,2009.0,per_sa_sp.cov_pop_tot,2.548340356225253,Coverage (%) - Social Pensions ,2009
+BRA,Brazil,2009.0,per_si_cp.cov_pop_tot,27.946769641416918,Coverage (%) - Contributory Pensions ,2009
+BRA,Brazil,2009.0,per_si_allsi.cov_pop_tot,27.946769641416918,Coverage (%) - All Social Insurance ,2009
+BRA,Brazil,2011.0,per_si_cp.cov_pop_tot,28.31044962059961,Coverage (%) - Contributory Pensions ,2011
+BRA,Brazil,2011.0,per_si_allsi.cov_pop_tot,28.31044962059961,Coverage (%) - All Social Insurance ,2011
+BRA,Brazil,2011.0,per_sa_sp.cov_pop_tot,2.545336813897417,Coverage (%) - Social Pensions ,2011
+BRA,Brazil,2012.0,per_si_allsi.cov_pop_tot,28.34464751824548,Coverage (%) - All Social Insurance ,2012
+BRA,Brazil,2012.0,per_sa_sp.cov_pop_tot,2.9229892189851596,Coverage (%) - Social Pensions ,2012
+BRA,Brazil,2012.0,per_si_cp.cov_pop_tot,28.34464751824548,Coverage (%) - Contributory Pensions ,2012
+BRA,Brazil,2015.0,per_sa_sp.cov_pop_tot,3.999679205039642,Coverage (%) - Social Pensions ,2015
+BRA,Brazil,2015.0,per_si_allsi.cov_pop_tot,30.53531191828905,Coverage (%) - All Social Insurance ,2015
+BRA,Brazil,2015.0,per_si_cp.cov_pop_tot,30.53531191828905,Coverage (%) - Contributory Pensions ,2015
+BRA,Brazil,2016.0,per_si_allsi.cov_pop_tot,29.63191263823762,Coverage (%) - All Social Insurance ,2016
+BRA,Brazil,2016.0,per_si_cp.cov_pop_tot,29.63191263823762,Coverage (%) - Contributory Pensions ,2016
+BRA,Brazil,2016.0,per_sa_sp.cov_pop_tot,3.8491571037836305,Coverage (%) - Social Pensions ,2016
+BRA,Brazil,2017.0,per_si_allsi.cov_pop_tot,30.272028452089305,Coverage (%) - All Social Insurance ,2017
+BRA,Brazil,2017.0,per_sa_sp.cov_pop_tot,3.618744452855127,Coverage (%) - Social Pensions ,2017
+BRA,Brazil,2017.0,per_si_cp.cov_pop_tot,30.272028452089305,Coverage (%) - Contributory Pensions ,2017
+BRA,Brazil,2018.0,per_si_allsi.cov_pop_tot,30.85787855246217,Coverage (%) - All Social Insurance ,2018
+BRA,Brazil,2018.0,per_sa_sp.cov_pop_tot,3.955617569048965,Coverage (%) - Social Pensions ,2018
+BRA,Brazil,2018.0,per_si_cp.cov_pop_tot,30.85787855246217,Coverage (%) - Contributory Pensions ,2018
+BRA,Brazil,2019.0,per_si_cp.cov_pop_tot,30.50581512785591,Coverage (%) - Contributory Pensions ,2019
+BRA,Brazil,2019.0,per_si_allsi.cov_pop_tot,30.50581512785591,Coverage (%) - All Social Insurance ,2019
+BRA,Brazil,2019.0,per_sa_sp.cov_pop_tot,4.023993492665408,Coverage (%) - Social Pensions ,2019
+BRA,Brazil,2020.0,per_sa_sp.cov_pop_tot,3.3940206221604394,Coverage (%) - Social Pensions ,2020
+BRA,Brazil,2020.0,per_si_allsi.cov_pop_tot,26.03270163022109,Coverage (%) - All Social Insurance ,2020
+BRA,Brazil,2020.0,per_si_cp.cov_pop_tot,26.03270163022109,Coverage (%) - Contributory Pensions ,2020
+BRA,Brazil,2021.0,per_sa_sp.cov_pop_tot,3.3747690123190988,Coverage (%) - Social Pensions ,2021
+BRA,Brazil,2021.0,per_si_allsi.cov_pop_tot,26.583443916718874,Coverage (%) - All Social Insurance ,2021
+BRA,Brazil,2021.0,per_si_cp.cov_pop_tot,26.583443916718874,Coverage (%) - Contributory Pensions ,2021
+BRA,Brazil,2022.0,per_si_allsi.cov_pop_tot,28.279605030663813,Coverage (%) - All Social Insurance ,2022
+BRA,Brazil,2022.0,per_si_cp.cov_pop_tot,28.279605030663813,Coverage (%) - Contributory Pensions ,2022
+BRA,Brazil,2022.0,per_sa_sp.cov_pop_tot,4.461163299921623,Coverage (%) - Social Pensions ,2022
+COL,Colombia,2010.0,per_sa_sp.cov_pop_tot,2.4130868913498182,Coverage (%) - Social Pensions ,2010
+COL,Colombia,2010.0,per_si_cp.cov_pop_tot,9.9349438896222,Coverage (%) - Contributory Pensions ,2010
+COL,Colombia,2010.0,per_si_allsi.cov_pop_tot,9.9349438896222,Coverage (%) - All Social Insurance ,2010
+COL,Colombia,2011.0,per_sa_sp.cov_pop_tot,1.9701972228018343,Coverage (%) - Social Pensions ,2011
+COL,Colombia,2011.0,per_si_cp.cov_pop_tot,9.614408399140041,Coverage (%) - Contributory Pensions ,2011
+COL,Colombia,2011.0,per_si_allsi.cov_pop_tot,9.614408399140041,Coverage (%) - All Social Insurance ,2011
+COL,Colombia,2012.0,per_si_cp.cov_pop_tot,8.897964930364044,Coverage (%) - Contributory Pensions ,2012
+COL,Colombia,2012.0,per_sa_sp.cov_pop_tot,2.838729148024056,Coverage (%) - Social Pensions ,2012
+COL,Colombia,2012.0,per_si_allsi.cov_pop_tot,8.897964930364044,Coverage (%) - All Social Insurance ,2012
+COL,Colombia,2014.0,per_sa_sp.cov_pop_tot,3.7675086533972078,Coverage (%) - Social Pensions ,2014
+COL,Colombia,2014.0,per_si_allsi.cov_pop_tot,9.270317658343199,Coverage (%) - All Social Insurance ,2014
+COL,Colombia,2014.0,per_si_cp.cov_pop_tot,9.270317658343199,Coverage (%) - Contributory Pensions ,2014
+COL,Colombia,2015.0,per_si_allsi.cov_pop_tot,10.657357197630258,Coverage (%) - All Social Insurance ,2015
+COL,Colombia,2015.0,per_si_cp.cov_pop_tot,10.657357197630258,Coverage (%) - Contributory Pensions ,2015
+COL,Colombia,2016.0,per_si_allsi.cov_pop_tot,10.757199445122193,Coverage (%) - All Social Insurance ,2016
+COL,Colombia,2016.0,per_sa_sp.cov_pop_tot,7.19112952631601,Coverage (%) - Social Pensions ,2016
+COL,Colombia,2016.0,per_si_cp.cov_pop_tot,10.757199445122193,Coverage (%) - Contributory Pensions ,2016
+COL,Colombia,2017.0,per_si_cp.cov_pop_tot,10.450635556439302,Coverage (%) - Contributory Pensions ,2017
+COL,Colombia,2017.0,per_sa_sp.cov_pop_tot,7.3616092848663826,Coverage (%) - Social Pensions ,2017
+COL,Colombia,2017.0,per_si_allsi.cov_pop_tot,10.450635556439302,Coverage (%) - All Social Insurance ,2017
+COL,Colombia,2018.0,per_si_cp.cov_pop_tot,10.73055520510661,Coverage (%) - Contributory Pensions ,2018
+COL,Colombia,2018.0,per_si_allsi.cov_pop_tot,10.73055520510661,Coverage (%) - All Social Insurance ,2018
+COL,Colombia,2018.0,per_sa_sp.cov_pop_tot,6.9279154748745855,Coverage (%) - Social Pensions ,2018
+COL,Colombia,2019.0,per_si_cp.cov_pop_tot,10.813519453341604,Coverage (%) - Contributory Pensions ,2019
+COL,Colombia,2019.0,per_si_allsi.cov_pop_tot,10.813519453341604,Coverage (%) - All Social Insurance ,2019
+COL,Colombia,2019.0,per_sa_sp.cov_pop_tot,6.984528161168267,Coverage (%) - Social Pensions ,2019
+COL,Colombia,2020.0,per_sa_sp.cov_pop_tot,5.5832658668330755,Coverage (%) - Social Pensions ,2020
+COL,Colombia,2020.0,per_si_cp.cov_pop_tot,11.71756935240745,Coverage (%) - Contributory Pensions ,2020
+COL,Colombia,2020.0,per_si_allsi.cov_pop_tot,11.71756935240745,Coverage (%) - All Social Insurance ,2020
+COL,Colombia,2021.0,per_si_allsi.cov_pop_tot,10.382066169899003,Coverage (%) - All Social Insurance ,2021
+COL,Colombia,2021.0,per_sa_sp.cov_pop_tot,7.820434248941694,Coverage (%) - Social Pensions ,2021
+COL,Colombia,2021.0,per_si_cp.cov_pop_tot,10.382066169899003,Coverage (%) - Contributory Pensions ,2021
+COL,Colombia,2022.0,per_sa_sp.cov_pop_tot,7.047052489369383,Coverage (%) - Social Pensions ,2022
+COL,Colombia,2022.0,per_si_cp.cov_pop_tot,10.56511281001622,Coverage (%) - Contributory Pensions ,2022
+COL,Colombia,2022.0,per_si_allsi.cov_pop_tot,10.56511281001622,Coverage (%) - All Social Insurance ,2022
+CRI,Costa Rica,2008.0,per_si_cp.cov_pop_tot,12.944535254641451,Coverage (%) - Contributory Pensions ,2008
+CRI,Costa Rica,2008.0,per_sa_sp.cov_pop_tot,5.219433433187945,Coverage (%) - Social Pensions ,2008
+CRI,Costa Rica,2008.0,per_si_allsi.cov_pop_tot,12.944535254641451,Coverage (%) - All Social Insurance ,2008
+CRI,Costa Rica,2009.0,per_si_cp.cov_pop_tot,18.836019883676094,Coverage (%) - Contributory Pensions ,2009
+CRI,Costa Rica,2009.0,per_si_allsi.cov_pop_tot,18.836019883676094,Coverage (%) - All Social Insurance ,2009
+CRI,Costa Rica,2010.0,per_si_allsi.cov_pop_tot,14.051701587294579,Coverage (%) - All Social Insurance ,2010
+CRI,Costa Rica,2010.0,per_sa_sp.cov_pop_tot,5.616976469276727,Coverage (%) - Social Pensions ,2010
+CRI,Costa Rica,2010.0,per_si_cp.cov_pop_tot,14.051701587294579,Coverage (%) - Contributory Pensions ,2010
+CRI,Costa Rica,2011.0,per_si_cp.cov_pop_tot,14.403398230273872,Coverage (%) - Contributory Pensions ,2011
+CRI,Costa Rica,2011.0,per_sa_sp.cov_pop_tot,5.360107321722524,Coverage (%) - Social Pensions ,2011
+CRI,Costa Rica,2011.0,per_si_allsi.cov_pop_tot,14.403398230273872,Coverage (%) - All Social Insurance ,2011
+CRI,Costa Rica,2012.0,per_sa_sp.cov_pop_tot,6.220577232346339,Coverage (%) - Social Pensions ,2012
+CRI,Costa Rica,2012.0,per_si_allsi.cov_pop_tot,15.028444517066712,Coverage (%) - All Social Insurance ,2012
+CRI,Costa Rica,2012.0,per_si_cp.cov_pop_tot,15.028444517066712,Coverage (%) - Contributory Pensions ,2012
+CRI,Costa Rica,2014.0,per_sa_sp.cov_pop_tot,6.292870806715649,Coverage (%) - Social Pensions ,2014
+CRI,Costa Rica,2014.0,per_si_allsi.cov_pop_tot,15.56913756176677,Coverage (%) - All Social Insurance ,2014
+CRI,Costa Rica,2014.0,per_si_cp.cov_pop_tot,15.56913756176677,Coverage (%) - Contributory Pensions ,2014
+CRI,Costa Rica,2015.0,per_sa_sp.cov_pop_tot,6.571539893969433,Coverage (%) - Social Pensions ,2015
+CRI,Costa Rica,2015.0,per_si_cp.cov_pop_tot,15.66320611409979,Coverage (%) - Contributory Pensions ,2015
+CRI,Costa Rica,2015.0,per_si_allsi.cov_pop_tot,15.66320611409979,Coverage (%) - All Social Insurance ,2015
+CRI,Costa Rica,2016.0,per_sa_sp.cov_pop_tot,6.934954912728715,Coverage (%) - Social Pensions ,2016
+CRI,Costa Rica,2016.0,per_si_cp.cov_pop_tot,16.531643453272345,Coverage (%) - Contributory Pensions ,2016
+CRI,Costa Rica,2016.0,per_si_allsi.cov_pop_tot,16.531643453272345,Coverage (%) - All Social Insurance ,2016
+CRI,Costa Rica,2017.0,per_si_cp.cov_pop_tot,18.280100981293796,Coverage (%) - Contributory Pensions ,2017
+CRI,Costa Rica,2017.0,per_si_allsi.cov_pop_tot,18.280100981293796,Coverage (%) - All Social Insurance ,2017
+CRI,Costa Rica,2017.0,per_sa_sp.cov_pop_tot,6.432019978815511,Coverage (%) - Social Pensions ,2017
+CRI,Costa Rica,2018.0,per_si_cp.cov_pop_tot,18.235028597382534,Coverage (%) - Contributory Pensions ,2018
+CRI,Costa Rica,2018.0,per_sa_sp.cov_pop_tot,6.775623794643959,Coverage (%) - Social Pensions ,2018
+CRI,Costa Rica,2018.0,per_si_allsi.cov_pop_tot,18.235028597382534,Coverage (%) - All Social Insurance ,2018
+CRI,Costa Rica,2019.0,per_sa_sp.cov_pop_tot,7.139712529998063,Coverage (%) - Social Pensions ,2019
+CRI,Costa Rica,2019.0,per_si_allsi.cov_pop_tot,18.354503520281533,Coverage (%) - All Social Insurance ,2019
+CRI,Costa Rica,2019.0,per_si_cp.cov_pop_tot,18.354503520281533,Coverage (%) - Contributory Pensions ,2019
+CRI,Costa Rica,2020.0,per_si_cp.cov_pop_tot,20.07287720263993,Coverage (%) - Contributory Pensions ,2020
+CRI,Costa Rica,2020.0,per_si_allsi.cov_pop_tot,20.07287720263993,Coverage (%) - All Social Insurance ,2020
+CRI,Costa Rica,2020.0,per_sa_sp.cov_pop_tot,7.672955258713873,Coverage (%) - Social Pensions ,2020
+CRI,Costa Rica,2021.0,per_sa_sp.cov_pop_tot,7.194980471954465,Coverage (%) - Social Pensions ,2021
+CRI,Costa Rica,2021.0,per_si_cp.cov_pop_tot,21.077027776132777,Coverage (%) - Contributory Pensions ,2021
+CRI,Costa Rica,2021.0,per_si_allsi.cov_pop_tot,21.077027776132777,Coverage (%) - All Social Insurance ,2021
+CRI,Costa Rica,2022.0,per_si_allsi.cov_pop_tot,21.674335685866314,Coverage (%) - All Social Insurance ,2022
+CRI,Costa Rica,2022.0,per_sa_sp.cov_pop_tot,7.994063637163845,Coverage (%) - Social Pensions ,2022
+CRI,Costa Rica,2022.0,per_si_cp.cov_pop_tot,21.674335685866314,Coverage (%) - Contributory Pensions ,2022
+DMA,Dominica,2002.0,per_si_allsi.cov_pop_tot,13.370101454843217,Coverage (%) - All Social Insurance ,2002
+DMA,Dominica,2002.0,per_si_cp.cov_pop_tot,13.370101454843217,Coverage (%) - Contributory Pensions ,2002
+DOM,Dominican Republic,2007.0,per_si_cp.cov_pop_tot,5.428589637918777,Coverage (%) - Contributory Pensions ,2007
+DOM,Dominican Republic,2007.0,per_si_allsi.cov_pop_tot,5.428589637918777,Coverage (%) - All Social Insurance ,2007
+DOM,Dominican Republic,2008.0,per_si_allsi.cov_pop_tot,4.7910530776203775,Coverage (%) - All Social Insurance ,2008
+DOM,Dominican Republic,2008.0,per_si_cp.cov_pop_tot,4.7910530776203775,Coverage (%) - Contributory Pensions ,2008
+DOM,Dominican Republic,2009.0,per_si_allsi.cov_pop_tot,5.115791305150175,Coverage (%) - All Social Insurance ,2009
+DOM,Dominican Republic,2009.0,per_si_cp.cov_pop_tot,5.115791305150175,Coverage (%) - Contributory Pensions ,2009
+DOM,Dominican Republic,2010.0,per_si_cp.cov_pop_tot,5.784786387110053,Coverage (%) - Contributory Pensions ,2010
+DOM,Dominican Republic,2010.0,per_si_allsi.cov_pop_tot,5.784786387110053,Coverage (%) - All Social Insurance ,2010
+DOM,Dominican Republic,2011.0,per_si_allsi.cov_pop_tot,6.130299302166109,Coverage (%) - All Social Insurance ,2011
+DOM,Dominican Republic,2011.0,per_si_cp.cov_pop_tot,6.130299302166109,Coverage (%) - Contributory Pensions ,2011
+DOM,Dominican Republic,2012.0,per_si_cp.cov_pop_tot,5.682549669867858,Coverage (%) - Contributory Pensions ,2012
+DOM,Dominican Republic,2012.0,per_si_allsi.cov_pop_tot,5.682549669867858,Coverage (%) - All Social Insurance ,2012
+DOM,Dominican Republic,2013.0,per_si_cp.cov_pop_tot,6.210104930466769,Coverage (%) - Contributory Pensions ,2013
+DOM,Dominican Republic,2013.0,per_si_allsi.cov_pop_tot,6.210104930466769,Coverage (%) - All Social Insurance ,2013
+DOM,Dominican Republic,2014.0,per_si_allsi.cov_pop_tot,6.485660222510384,Coverage (%) - All Social Insurance ,2014
+DOM,Dominican Republic,2014.0,per_si_cp.cov_pop_tot,6.485660222510384,Coverage (%) - Contributory Pensions ,2014
+DOM,Dominican Republic,2015.0,per_si_cp.cov_pop_tot,6.60105381746426,Coverage (%) - Contributory Pensions ,2015
+DOM,Dominican Republic,2015.0,per_si_allsi.cov_pop_tot,6.60105381746426,Coverage (%) - All Social Insurance ,2015
+DOM,Dominican Republic,2016.0,per_sa_sp.cov_pop_tot,1.2066941708137726,Coverage (%) - Social Pensions ,2016
+DOM,Dominican Republic,2016.0,per_si_allsi.cov_pop_tot,6.722656520536807,Coverage (%) - All Social Insurance ,2016
+DOM,Dominican Republic,2016.0,per_si_cp.cov_pop_tot,6.722656520536807,Coverage (%) - Contributory Pensions ,2016
+DOM,Dominican Republic,2017.0,per_si_allsi.cov_pop_tot,4.718850164956886,Coverage (%) - All Social Insurance ,2017
+DOM,Dominican Republic,2017.0,per_si_cp.cov_pop_tot,4.718850164956886,Coverage (%) - Contributory Pensions ,2017
+DOM,Dominican Republic,2017.0,per_sa_sp.cov_pop_tot,1.3548178203613457,Coverage (%) - Social Pensions ,2017
+DOM,Dominican Republic,2018.0,per_sa_sp.cov_pop_tot,1.3566232031771694,Coverage (%) - Social Pensions ,2018
+DOM,Dominican Republic,2018.0,per_si_allsi.cov_pop_tot,5.521921606054326,Coverage (%) - All Social Insurance ,2018
+DOM,Dominican Republic,2018.0,per_si_cp.cov_pop_tot,5.521921606054326,Coverage (%) - Contributory Pensions ,2018
+DOM,Dominican Republic,2019.0,per_si_allsi.cov_pop_tot,6.3096928213073955,Coverage (%) - All Social Insurance ,2019
+DOM,Dominican Republic,2019.0,per_si_cp.cov_pop_tot,6.3096928213073955,Coverage (%) - Contributory Pensions ,2019
+DOM,Dominican Republic,2019.0,per_sa_sp.cov_pop_tot,1.577970951041957,Coverage (%) - Social Pensions ,2019
+DOM,Dominican Republic,2021.0,per_si_cp.cov_pop_tot,5.82906246563092,Coverage (%) - Contributory Pensions ,2021
+DOM,Dominican Republic,2021.0,per_si_allsi.cov_pop_tot,5.82906246563092,Coverage (%) - All Social Insurance ,2021
+ECU,Ecuador,2008.0,per_si_allsi.cov_pop_tot,7.255304777238419,Coverage (%) - All Social Insurance ,2008
+ECU,Ecuador,2008.0,per_si_cp.cov_pop_tot,7.255304777238419,Coverage (%) - Contributory Pensions ,2008
+ECU,Ecuador,2010.0,per_si_allsi.cov_pop_tot,9.354925590459864,Coverage (%) - All Social Insurance ,2010
+ECU,Ecuador,2010.0,per_si_cp.cov_pop_tot,9.354925590459864,Coverage (%) - Contributory Pensions ,2010
+ECU,Ecuador,2011.0,per_si_allsi.cov_pop_tot,9.572659314906135,Coverage (%) - All Social Insurance ,2011
+ECU,Ecuador,2011.0,per_si_cp.cov_pop_tot,9.572659314906135,Coverage (%) - Contributory Pensions ,2011
+ECU,Ecuador,2011.0,per_sa_sp.cov_pop_tot,0.5564301205602095,Coverage (%) - Social Pensions ,2011
+ECU,Ecuador,2012.0,per_sa_sp.cov_pop_tot,0.5081590173489948,Coverage (%) - Social Pensions ,2012
+ECU,Ecuador,2012.0,per_si_allsi.cov_pop_tot,10.674940452682678,Coverage (%) - All Social Insurance ,2012
+ECU,Ecuador,2012.0,per_si_cp.cov_pop_tot,10.674940452682678,Coverage (%) - Contributory Pensions ,2012
+ECU,Ecuador,2014.0,per_si_allsi.cov_pop_tot,9.93210128999342,Coverage (%) - All Social Insurance ,2014
+ECU,Ecuador,2014.0,per_sa_sp.cov_pop_tot,0.5286012311148786,Coverage (%) - Social Pensions ,2014
+ECU,Ecuador,2014.0,per_si_cp.cov_pop_tot,9.93210128999342,Coverage (%) - Contributory Pensions ,2014
+ECU,Ecuador,2015.0,per_si_allsi.cov_pop_tot,10.748475277817704,Coverage (%) - All Social Insurance ,2015
+ECU,Ecuador,2015.0,per_si_cp.cov_pop_tot,10.748475277817704,Coverage (%) - Contributory Pensions ,2015
+ECU,Ecuador,2015.0,per_sa_sp.cov_pop_tot,0.5617892565473943,Coverage (%) - Social Pensions ,2015
+ECU,Ecuador,2016.0,per_si_allsi.cov_pop_tot,10.930421439918948,Coverage (%) - All Social Insurance ,2016
+ECU,Ecuador,2016.0,per_si_cp.cov_pop_tot,10.930421439918948,Coverage (%) - Contributory Pensions ,2016
+ECU,Ecuador,2017.0,per_si_cp.cov_pop_tot,11.55877711441362,Coverage (%) - Contributory Pensions ,2017
+ECU,Ecuador,2017.0,per_sa_sp.cov_pop_tot,0.6790911137023301,Coverage (%) - Social Pensions ,2017
+ECU,Ecuador,2017.0,per_si_allsi.cov_pop_tot,11.55877711441362,Coverage (%) - All Social Insurance ,2017
+ECU,Ecuador,2018.0,per_si_allsi.cov_pop_tot,12.48880800177753,Coverage (%) - All Social Insurance ,2018
+ECU,Ecuador,2018.0,per_sa_sp.cov_pop_tot,0.6768981223356537,Coverage (%) - Social Pensions ,2018
+ECU,Ecuador,2018.0,per_si_cp.cov_pop_tot,12.48880800177753,Coverage (%) - Contributory Pensions ,2018
+ECU,Ecuador,2019.0,per_si_allsi.cov_pop_tot,13.21197080241464,Coverage (%) - All Social Insurance ,2019
+ECU,Ecuador,2019.0,per_sa_sp.cov_pop_tot,0.7549648177053752,Coverage (%) - Social Pensions ,2019
+ECU,Ecuador,2019.0,per_si_cp.cov_pop_tot,13.21197080241464,Coverage (%) - Contributory Pensions ,2019
+ECU,Ecuador,2020.0,per_si_cp.cov_pop_tot,13.000077268008505,Coverage (%) - Contributory Pensions ,2020
+ECU,Ecuador,2020.0,per_sa_sp.cov_pop_tot,1.534713722028482,Coverage (%) - Social Pensions ,2020
+ECU,Ecuador,2020.0,per_si_allsi.cov_pop_tot,13.000077268008505,Coverage (%) - All Social Insurance ,2020
+ECU,Ecuador,2021.0,per_si_cp.cov_pop_tot,13.109034507045573,Coverage (%) - Contributory Pensions ,2021
+ECU,Ecuador,2021.0,per_sa_sp.cov_pop_tot,1.0771934691565266,Coverage (%) - Social Pensions ,2021
+ECU,Ecuador,2021.0,per_si_allsi.cov_pop_tot,13.109034507045573,Coverage (%) - All Social Insurance ,2021
+ECU,Ecuador,2022.0,per_si_allsi.cov_pop_tot,14.863442452965842,Coverage (%) - All Social Insurance ,2022
+ECU,Ecuador,2022.0,per_si_cp.cov_pop_tot,14.863442452965842,Coverage (%) - Contributory Pensions ,2022
+ECU,Ecuador,2022.0,per_sa_sp.cov_pop_tot,1.0725722696425413,Coverage (%) - Social Pensions ,2022
+SLV,El Salvador,2007.0,per_si_allsi.cov_pop_tot,5.408411306099201,Coverage (%) - All Social Insurance ,2007
+SLV,El Salvador,2007.0,per_si_cp.cov_pop_tot,5.408411306099201,Coverage (%) - Contributory Pensions ,2007
+SLV,El Salvador,2008.0,per_si_cp.cov_pop_tot,5.671620275336518,Coverage (%) - Contributory Pensions ,2008
+SLV,El Salvador,2008.0,per_si_allsi.cov_pop_tot,8.634767546375697,Coverage (%) - All Social Insurance ,2008
+SLV,El Salvador,2009.0,per_si_cp.cov_pop_tot,6.346946780100817,Coverage (%) - Contributory Pensions ,2009
+SLV,El Salvador,2009.0,per_si_allsi.cov_pop_tot,6.346946780100817,Coverage (%) - All Social Insurance ,2009
+SLV,El Salvador,2010.0,per_si_allsi.cov_pop_tot,5.652572589330911,Coverage (%) - All Social Insurance ,2010
+SLV,El Salvador,2010.0,per_si_cp.cov_pop_tot,5.652572589330911,Coverage (%) - Contributory Pensions ,2010
+SLV,El Salvador,2011.0,per_si_cp.cov_pop_tot,5.57171846257545,Coverage (%) - Contributory Pensions ,2011
+SLV,El Salvador,2011.0,per_si_allsi.cov_pop_tot,5.57171846257545,Coverage (%) - All Social Insurance ,2011
+SLV,El Salvador,2012.0,per_si_cp.cov_pop_tot,5.459365561887911,Coverage (%) - Contributory Pensions ,2012
+SLV,El Salvador,2012.0,per_sa_sp.cov_pop_tot,0.703682095838811,Coverage (%) - Social Pensions ,2012
+SLV,El Salvador,2012.0,per_si_allsi.cov_pop_tot,5.459365561887911,Coverage (%) - All Social Insurance ,2012
+SLV,El Salvador,2014.0,per_si_allsi.cov_pop_tot,6.156111356960813,Coverage (%) - All Social Insurance ,2014
+SLV,El Salvador,2014.0,per_si_cp.cov_pop_tot,6.156111356960813,Coverage (%) - Contributory Pensions ,2014
+SLV,El Salvador,2015.0,per_sa_sp.cov_pop_tot,1.2791741785132393,Coverage (%) - Social Pensions ,2015
+SLV,El Salvador,2015.0,per_si_allsi.cov_pop_tot,5.251456723628866,Coverage (%) - All Social Insurance ,2015
+SLV,El Salvador,2015.0,per_si_cp.cov_pop_tot,5.251456723628866,Coverage (%) - Contributory Pensions ,2015
+SLV,El Salvador,2016.0,per_si_cp.cov_pop_tot,5.241404288494239,Coverage (%) - Contributory Pensions ,2016
+SLV,El Salvador,2016.0,per_sa_sp.cov_pop_tot,1.1078200870467338,Coverage (%) - Social Pensions ,2016
+SLV,El Salvador,2016.0,per_si_allsi.cov_pop_tot,5.241404288494239,Coverage (%) - All Social Insurance ,2016
+SLV,El Salvador,2017.0,per_si_allsi.cov_pop_tot,5.51681221260428,Coverage (%) - All Social Insurance ,2017
+SLV,El Salvador,2017.0,per_si_cp.cov_pop_tot,5.51681221260428,Coverage (%) - Contributory Pensions ,2017
+SLV,El Salvador,2017.0,per_sa_sp.cov_pop_tot,0.8072160303807258,Coverage (%) - Social Pensions ,2017
+SLV,El Salvador,2018.0,per_sa_sp.cov_pop_tot,0.8779165800020874,Coverage (%) - Social Pensions ,2018
+SLV,El Salvador,2018.0,per_si_cp.cov_pop_tot,5.819461854758047,Coverage (%) - Contributory Pensions ,2018
+SLV,El Salvador,2018.0,per_si_allsi.cov_pop_tot,5.819461854758047,Coverage (%) - All Social Insurance ,2018
+SLV,El Salvador,2019.0,per_sa_sp.cov_pop_tot,1.1351522986421316,Coverage (%) - Social Pensions ,2019
+SLV,El Salvador,2019.0,per_si_cp.cov_pop_tot,6.7144774739148705,Coverage (%) - Contributory Pensions ,2019
+SLV,El Salvador,2019.0,per_si_allsi.cov_pop_tot,6.7144774739148705,Coverage (%) - All Social Insurance ,2019
+SLV,El Salvador,2021.0,per_si_cp.cov_pop_tot,7.432747082445972,Coverage (%) - Contributory Pensions ,2021
+SLV,El Salvador,2021.0,per_sa_sp.cov_pop_tot,0.8097455553317426,Coverage (%) - Social Pensions ,2021
+SLV,El Salvador,2021.0,per_si_allsi.cov_pop_tot,7.432747082445972,Coverage (%) - All Social Insurance ,2021
+SLV,El Salvador,2022.0,per_si_cp.cov_pop_tot,6.702549279262603,Coverage (%) - Contributory Pensions ,2022
+SLV,El Salvador,2022.0,per_sa_sp.cov_pop_tot,0.5249176899065122,Coverage (%) - Social Pensions ,2022
+SLV,El Salvador,2022.0,per_si_allsi.cov_pop_tot,6.702549279262603,Coverage (%) - All Social Insurance ,2022
+GTM,Guatemala,2006.0,per_si_cp.cov_pop_tot,4.698410833111896,Coverage (%) - Contributory Pensions ,2006
+GTM,Guatemala,2006.0,per_si_allsi.cov_pop_tot,4.698410833111896,Coverage (%) - All Social Insurance ,2006
+GTM,Guatemala,2011.0,per_si_allsi.cov_pop_tot,3.852682565941834,Coverage (%) - All Social Insurance ,2011
+GTM,Guatemala,2011.0,per_si_cp.cov_pop_tot,3.852682565941834,Coverage (%) - Contributory Pensions ,2011
+GTM,Guatemala,2011.0,per_sa_sp.cov_pop_tot,1.5891759809834385,Coverage (%) - Social Pensions ,2011
+GTM,Guatemala,2014.0,per_sa_sp.cov_pop_tot,1.6609602622369202,Coverage (%) - Social Pensions ,2014
+GTM,Guatemala,2014.0,per_si_allsi.cov_pop_tot,3.9866814209892145,Coverage (%) - All Social Insurance ,2014
+GTM,Guatemala,2014.0,per_si_cp.cov_pop_tot,3.9866814209892145,Coverage (%) - Contributory Pensions ,2014
+JAM,Jamaica,2002.0,per_si_allsi.cov_pop_tot,5.568635144856452,Coverage (%) - All Social Insurance ,2002
+JAM,Jamaica,2002.0,per_si_cp.cov_pop_tot,5.568635144856452,Coverage (%) - Contributory Pensions ,2002
+JAM,Jamaica,2010.0,per_si_cp.cov_pop_tot,4.342288096340899,Coverage (%) - Contributory Pensions ,2010
+JAM,Jamaica,2010.0,per_si_allsi.cov_pop_tot,4.342288096340899,Coverage (%) - All Social Insurance ,2010
+JAM,Jamaica,2017.0,per_si_allsi.cov_pop_tot,7.001909279929489,Coverage (%) - All Social Insurance ,2017
+JAM,Jamaica,2017.0,per_si_cp.cov_pop_tot,5.230243403117925,Coverage (%) - Contributory Pensions ,2017
+MEX,Mexico,2008.0,per_sa_sp.cov_pop_tot,3.2654443135828486,Coverage (%) - Social Pensions ,2008
+MEX,Mexico,2008.0,per_si_allsi.cov_pop_tot,10.657373498677904,Coverage (%) - All Social Insurance ,2008
+MEX,Mexico,2008.0,per_si_cp.cov_pop_tot,10.657373498677904,Coverage (%) - Contributory Pensions ,2008
+MEX,Mexico,2010.0,per_si_allsi.cov_pop_tot,11.182832190107558,Coverage (%) - All Social Insurance ,2010
+MEX,Mexico,2010.0,per_sa_sp.cov_pop_tot,3.9801223593672552,Coverage (%) - Social Pensions ,2010
+MEX,Mexico,2010.0,per_si_cp.cov_pop_tot,11.182832190107558,Coverage (%) - Contributory Pensions ,2010
+MEX,Mexico,2012.0,per_si_cp.cov_pop_tot,13.129616143238069,Coverage (%) - Contributory Pensions ,2012
+MEX,Mexico,2012.0,per_sa_sp.cov_pop_tot,8.133241830045428,Coverage (%) - Social Pensions ,2012
+MEX,Mexico,2012.0,per_si_allsi.cov_pop_tot,13.129616143238069,Coverage (%) - All Social Insurance ,2012
+MEX,Mexico,2014.0,per_sa_sp.cov_pop_tot,6.454324845220881,Coverage (%) - Social Pensions ,2014
+MEX,Mexico,2014.0,per_si_cp.cov_pop_tot,11.338848124768369,Coverage (%) - Contributory Pensions ,2014
+MEX,Mexico,2014.0,per_si_allsi.cov_pop_tot,11.338848124768369,Coverage (%) - All Social Insurance ,2014
+MEX,Mexico,2016.0,per_sa_sp.cov_pop_tot,10.164903843282257,Coverage (%) - Social Pensions ,2016
+MEX,Mexico,2016.0,per_si_cp.cov_pop_tot,13.67316235703702,Coverage (%) - Contributory Pensions ,2016
+MEX,Mexico,2016.0,per_si_allsi.cov_pop_tot,13.89146111541779,Coverage (%) - All Social Insurance ,2016
+MEX,Mexico,2018.0,per_si_allsi.cov_pop_tot,14.1585499577566,Coverage (%) - All Social Insurance ,2018
+MEX,Mexico,2018.0,per_sa_sp.cov_pop_tot,9.672942212750693,Coverage (%) - Social Pensions ,2018
+MEX,Mexico,2018.0,per_si_cp.cov_pop_tot,13.973722575524189,Coverage (%) - Contributory Pensions ,2018
+MEX,Mexico,2020.0,per_sa_sp.cov_pop_tot,14.572204317928575,Coverage (%) - Social Pensions ,2020
+MEX,Mexico,2020.0,per_si_cp.cov_pop_tot,15.810169840930365,Coverage (%) - Contributory Pensions ,2020
+MEX,Mexico,2020.0,per_si_allsi.cov_pop_tot,15.95913819352764,Coverage (%) - All Social Insurance ,2020
+MEX,Mexico,2022.0,per_sa_sp.cov_pop_tot,19.594632806057877,Coverage (%) - Social Pensions ,2022
+MEX,Mexico,2022.0,per_si_cp.cov_pop_tot,16.03853815833554,Coverage (%) - Contributory Pensions ,2022
+MEX,Mexico,2022.0,per_si_allsi.cov_pop_tot,16.20522637422842,Coverage (%) - All Social Insurance ,2022
+PRY,Paraguay,2007.0,per_si_allsi.cov_pop_tot,5.079526530913342,Coverage (%) - All Social Insurance ,2007
+PRY,Paraguay,2007.0,per_si_cp.cov_pop_tot,5.079526530913342,Coverage (%) - Contributory Pensions ,2007
+PRY,Paraguay,2008.0,per_si_allsi.cov_pop_tot,5.697737600022325,Coverage (%) - All Social Insurance ,2008
+PRY,Paraguay,2008.0,per_si_cp.cov_pop_tot,5.697737600022325,Coverage (%) - Contributory Pensions ,2008
+PRY,Paraguay,2009.0,per_si_cp.cov_pop_tot,6.6824792408047475,Coverage (%) - Contributory Pensions ,2009
+PRY,Paraguay,2009.0,per_si_allsi.cov_pop_tot,6.6824792408047475,Coverage (%) - All Social Insurance ,2009
+PRY,Paraguay,2010.0,per_si_allsi.cov_pop_tot,5.904833866707568,Coverage (%) - All Social Insurance ,2010
+PRY,Paraguay,2010.0,per_si_cp.cov_pop_tot,5.904833866707568,Coverage (%) - Contributory Pensions ,2010
+PRY,Paraguay,2011.0,per_si_allsi.cov_pop_tot,6.311012997864135,Coverage (%) - All Social Insurance ,2011
+PRY,Paraguay,2011.0,per_si_cp.cov_pop_tot,6.311012997864135,Coverage (%) - Contributory Pensions ,2011
+PRY,Paraguay,2012.0,per_si_cp.cov_pop_tot,5.216317084852825,Coverage (%) - Contributory Pensions ,2012
+PRY,Paraguay,2012.0,per_sa_sp.cov_pop_tot,1.7706243785695204,Coverage (%) - Social Pensions ,2012
+PRY,Paraguay,2012.0,per_si_allsi.cov_pop_tot,5.216317084852825,Coverage (%) - All Social Insurance ,2012
+PRY,Paraguay,2013.0,per_si_allsi.cov_pop_tot,5.0485886344134885,Coverage (%) - All Social Insurance ,2013
+PRY,Paraguay,2013.0,per_si_cp.cov_pop_tot,5.0485886344134885,Coverage (%) - Contributory Pensions ,2013
+PRY,Paraguay,2013.0,per_sa_sp.cov_pop_tot,2.7136532153292094,Coverage (%) - Social Pensions ,2013
+PRY,Paraguay,2014.0,per_sa_sp.cov_pop_tot,3.8006633110211263,Coverage (%) - Social Pensions ,2014
+PRY,Paraguay,2014.0,per_si_allsi.cov_pop_tot,5.483161603688911,Coverage (%) - All Social Insurance ,2014
+PRY,Paraguay,2014.0,per_si_cp.cov_pop_tot,5.483161603688911,Coverage (%) - Contributory Pensions ,2014
+PRY,Paraguay,2015.0,per_si_cp.cov_pop_tot,5.294666615062316,Coverage (%) - Contributory Pensions ,2015
+PRY,Paraguay,2015.0,per_sa_sp.cov_pop_tot,5.649652340786899,Coverage (%) - Social Pensions ,2015
+PRY,Paraguay,2015.0,per_si_allsi.cov_pop_tot,5.294666615062316,Coverage (%) - All Social Insurance ,2015
+PRY,Paraguay,2016.0,per_si_cp.cov_pop_tot,5.434365935482339,Coverage (%) - Contributory Pensions ,2016
+PRY,Paraguay,2016.0,per_sa_sp.cov_pop_tot,4.708974489307534,Coverage (%) - Social Pensions ,2016
+PRY,Paraguay,2016.0,per_si_allsi.cov_pop_tot,5.434365935482339,Coverage (%) - All Social Insurance ,2016
+PRY,Paraguay,2017.0,per_sa_sp.cov_pop_tot,6.565370746377402,Coverage (%) - Social Pensions ,2017
+PRY,Paraguay,2017.0,per_si_allsi.cov_pop_tot,5.395910513135471,Coverage (%) - All Social Insurance ,2017
+PRY,Paraguay,2017.0,per_si_cp.cov_pop_tot,5.395910513135471,Coverage (%) - Contributory Pensions ,2017
+PRY,Paraguay,2018.0,per_si_allsi.cov_pop_tot,5.331131817774975,Coverage (%) - All Social Insurance ,2018
+PRY,Paraguay,2018.0,per_si_cp.cov_pop_tot,5.331131817774975,Coverage (%) - Contributory Pensions ,2018
+PRY,Paraguay,2018.0,per_sa_sp.cov_pop_tot,7.658810929184341,Coverage (%) - Social Pensions ,2018
+PRY,Paraguay,2019.0,per_sa_sp.cov_pop_tot,7.810069496556587,Coverage (%) - Social Pensions ,2019
+PRY,Paraguay,2019.0,per_si_cp.cov_pop_tot,5.653687036015487,Coverage (%) - Contributory Pensions ,2019
+PRY,Paraguay,2019.0,per_si_allsi.cov_pop_tot,5.653687036015487,Coverage (%) - All Social Insurance ,2019
+PRY,Paraguay,2020.0,per_si_allsi.cov_pop_tot,6.356893962985874,Coverage (%) - All Social Insurance ,2020
+PRY,Paraguay,2020.0,per_si_cp.cov_pop_tot,6.356893962985874,Coverage (%) - Contributory Pensions ,2020
+PRY,Paraguay,2020.0,per_sa_sp.cov_pop_tot,8.959106543587648,Coverage (%) - Social Pensions ,2020
+PRY,Paraguay,2021.0,per_sa_sp.cov_pop_tot,10.47467784945389,Coverage (%) - Social Pensions ,2021
+PRY,Paraguay,2021.0,per_si_cp.cov_pop_tot,6.003967939580981,Coverage (%) - Contributory Pensions ,2021
+PRY,Paraguay,2021.0,per_si_allsi.cov_pop_tot,6.003967939580981,Coverage (%) - All Social Insurance ,2021
+PRY,Paraguay,2022.0,per_si_allsi.cov_pop_tot,5.6805399786074044,Coverage (%) - All Social Insurance ,2022
+PRY,Paraguay,2022.0,per_sa_sp.cov_pop_tot,10.191030683210638,Coverage (%) - Social Pensions ,2022
+PRY,Paraguay,2022.0,per_si_cp.cov_pop_tot,5.6805399786074044,Coverage (%) - Contributory Pensions ,2022
+PER,Peru,2008.0,per_si_allsi.cov_pop_tot,10.475365944605711,Coverage (%) - All Social Insurance ,2008
+PER,Peru,2008.0,per_si_cp.cov_pop_tot,10.475365944605711,Coverage (%) - Contributory Pensions ,2008
+PER,Peru,2009.0,per_si_cp.cov_pop_tot,9.720193986400735,Coverage (%) - Contributory Pensions ,2009
+PER,Peru,2009.0,per_si_allsi.cov_pop_tot,9.720193986400735,Coverage (%) - All Social Insurance ,2009
+PER,Peru,2010.0,per_si_cp.cov_pop_tot,11.31996036322531,Coverage (%) - Contributory Pensions ,2010
+PER,Peru,2010.0,per_si_allsi.cov_pop_tot,11.31996036322531,Coverage (%) - All Social Insurance ,2010
+PER,Peru,2011.0,per_si_cp.cov_pop_tot,11.089525245380884,Coverage (%) - Contributory Pensions ,2011
+PER,Peru,2011.0,per_si_allsi.cov_pop_tot,11.089525245380884,Coverage (%) - All Social Insurance ,2011
+PER,Peru,2012.0,per_si_cp.cov_pop_tot,12.22506487156295,Coverage (%) - Contributory Pensions ,2012
+PER,Peru,2012.0,per_si_allsi.cov_pop_tot,12.22506487156295,Coverage (%) - All Social Insurance ,2012
+PER,Peru,2013.0,per_si_cp.cov_pop_tot,11.49308319143784,Coverage (%) - Contributory Pensions ,2013
+PER,Peru,2013.0,per_si_allsi.cov_pop_tot,11.49308319143784,Coverage (%) - All Social Insurance ,2013
+PER,Peru,2014.0,per_si_cp.cov_pop_tot,11.51586485099643,Coverage (%) - Contributory Pensions ,2014
+PER,Peru,2014.0,per_si_allsi.cov_pop_tot,11.51586485099643,Coverage (%) - All Social Insurance ,2014
+PER,Peru,2015.0,per_sa_sp.cov_pop_tot,4.546852795158387,Coverage (%) - Social Pensions ,2015
+PER,Peru,2015.0,per_si_cp.cov_pop_tot,10.376314764267274,Coverage (%) - Contributory Pensions ,2015
+PER,Peru,2015.0,per_si_allsi.cov_pop_tot,10.376314764267274,Coverage (%) - All Social Insurance ,2015
+PER,Peru,2016.0,per_si_allsi.cov_pop_tot,10.495248307373782,Coverage (%) - All Social Insurance ,2016
+PER,Peru,2016.0,per_si_cp.cov_pop_tot,10.495248307373782,Coverage (%) - Contributory Pensions ,2016
+PER,Peru,2016.0,per_sa_sp.cov_pop_tot,4.827068742630615,Coverage (%) - Social Pensions ,2016
+PER,Peru,2017.0,per_sa_sp.cov_pop_tot,4.758804767737856,Coverage (%) - Social Pensions ,2017
+PER,Peru,2017.0,per_si_allsi.cov_pop_tot,10.423316078826064,Coverage (%) - All Social Insurance ,2017
+PER,Peru,2017.0,per_si_cp.cov_pop_tot,10.423316078826064,Coverage (%) - Contributory Pensions ,2017
+PER,Peru,2018.0,per_si_allsi.cov_pop_tot,10.120611804311565,Coverage (%) - All Social Insurance ,2018
+PER,Peru,2018.0,per_si_cp.cov_pop_tot,10.120611804311565,Coverage (%) - Contributory Pensions ,2018
+PER,Peru,2018.0,per_sa_sp.cov_pop_tot,5.037957511146131,Coverage (%) - Social Pensions ,2018
+PER,Peru,2019.0,per_sa_sp.cov_pop_tot,4.8082216674248075,Coverage (%) - Social Pensions ,2019
+PER,Peru,2019.0,per_si_allsi.cov_pop_tot,10.041071370511538,Coverage (%) - All Social Insurance ,2019
+PER,Peru,2019.0,per_si_cp.cov_pop_tot,10.041071370511538,Coverage (%) - Contributory Pensions ,2019
+PER,Peru,2020.0,per_si_cp.cov_pop_tot,9.316769754826952,Coverage (%) - Contributory Pensions ,2020
+PER,Peru,2020.0,per_si_allsi.cov_pop_tot,9.316769754826952,Coverage (%) - All Social Insurance ,2020
+PER,Peru,2020.0,per_sa_sp.cov_pop_tot,4.51492341991454,Coverage (%) - Social Pensions ,2020
+PER,Peru,2021.0,per_si_cp.cov_pop_tot,10.238451884054195,Coverage (%) - Contributory Pensions ,2021
+PER,Peru,2021.0,per_si_allsi.cov_pop_tot,10.238451884054195,Coverage (%) - All Social Insurance ,2021
+PER,Peru,2021.0,per_sa_sp.cov_pop_tot,4.759201310677643,Coverage (%) - Social Pensions ,2021
+PER,Peru,2022.0,per_sa_sp.cov_pop_tot,5.60357046508035,Coverage (%) - Social Pensions ,2022
+PER,Peru,2022.0,per_si_allsi.cov_pop_tot,8.052049340462515,Coverage (%) - All Social Insurance ,2022
+PER,Peru,2022.0,per_si_cp.cov_pop_tot,8.052049340462515,Coverage (%) - Contributory Pensions ,2022
+SYR,Syrian Arab Republic,2003.0,per_si_cp.cov_pop_tot,8.193798539067819,Coverage (%) - Contributory Pensions ,2003
+SYR,Syrian Arab Republic,2003.0,per_si_allsi.cov_pop_tot,8.193798539067819,Coverage (%) - All Social Insurance ,2003
+YEM,"Yemen, Rep.",2005.0,per_sa_sp.cov_pop_tot,2.5103912616996906,Coverage (%) - Social Pensions ,2005
+YEM,"Yemen, Rep.",2005.0,per_si_cp.cov_pop_tot,5.605901339059125,Coverage (%) - Contributory Pensions ,2005
+YEM,"Yemen, Rep.",2005.0,per_si_allsi.cov_pop_tot,10.274197329721524,Coverage (%) - All Social Insurance ,2005
+YEM,"Yemen, Rep.",2014.0,per_sa_sp.cov_pop_tot,5.368452605699753,Coverage (%) - Social Pensions ,2014
+YEM,"Yemen, Rep.",2014.0,per_si_allsi.cov_pop_tot,8.22732630512051,Coverage (%) - All Social Insurance ,2014
+YEM,"Yemen, Rep.",2014.0,per_si_cp.cov_pop_tot,8.22732630512051,Coverage (%) - Contributory Pensions ,2014
+DJI,Djibouti,2012.0,per_si_cp.cov_pop_tot,8.501923789817335,Coverage (%) - Contributory Pensions ,2012
+DJI,Djibouti,2012.0,per_si_allsi.cov_pop_tot,8.501923789817335,Coverage (%) - All Social Insurance ,2012
+EGY,"Egypt, Arab Rep.",2008.0,per_si_cp.cov_pop_tot,21.30408660649564,Coverage (%) - Contributory Pensions ,2008
+EGY,"Egypt, Arab Rep.",2008.0,per_si_allsi.cov_pop_tot,21.30408660649564,Coverage (%) - All Social Insurance ,2008
+JOR,Jordan,2006.0,per_si_allsi.cov_pop_tot,24.895738523432573,Coverage (%) - All Social Insurance ,2006
+JOR,Jordan,2006.0,per_si_cp.cov_pop_tot,24.80808184045808,Coverage (%) - Contributory Pensions ,2006
+JOR,Jordan,2010.0,per_si_allsi.cov_pop_tot,28.234611765927998,Coverage (%) - All Social Insurance ,2010
+JOR,Jordan,2010.0,per_si_cp.cov_pop_tot,28.16971664653482,Coverage (%) - Contributory Pensions ,2010
+LBN,Lebanon,2004.0,per_si_allsi.cov_pop_tot,53.660882869324524,Coverage (%) - All Social Insurance ,2004
+PSE,West Bank and Gaza,2016.0,per_si_allsi.cov_pop_tot,3.627677225110506,Coverage (%) - All Social Insurance ,2016
+PSE,West Bank and Gaza,2016.0,per_si_cp.cov_pop_tot,3.627677225110506,Coverage (%) - Contributory Pensions ,2016
+IRQ,Iraq,2006.0,per_si_allsi.cov_pop_tot,28.185387961635033,Coverage (%) - All Social Insurance ,2006
+IRQ,Iraq,2006.0,per_si_cp.cov_pop_tot,27.618490103904186,Coverage (%) - Contributory Pensions ,2006
+IRQ,Iraq,2012.0,per_si_cp.cov_pop_tot,26.364465545708587,Coverage (%) - Contributory Pensions ,2012
+IRQ,Iraq,2012.0,per_si_allsi.cov_pop_tot,26.364465545708587,Coverage (%) - All Social Insurance ,2012
+AFG,Afghanistan,2007.0,per_si_allsi.cov_pop_tot,0.5390368796500445,Coverage (%) - All Social Insurance ,2007
+AFG,Afghanistan,2007.0,per_si_cp.cov_pop_tot,0.5390368796500445,Coverage (%) - Contributory Pensions ,2007
+BGD,Bangladesh,2005.0,per_sa_sp.cov_pop_tot,3.159237770570486,Coverage (%) - Social Pensions ,2005
+BGD,Bangladesh,2005.0,per_si_allsi.cov_pop_tot,1.6476463533295287,Coverage (%) - All Social Insurance ,2005
+BGD,Bangladesh,2005.0,per_si_cp.cov_pop_tot,1.6476463533295287,Coverage (%) - Contributory Pensions ,2005
+BGD,Bangladesh,2010.0,per_si_cp.cov_pop_tot,1.4986919121607467,Coverage (%) - Contributory Pensions ,2010
+BGD,Bangladesh,2010.0,per_si_allsi.cov_pop_tot,1.4986919121607467,Coverage (%) - All Social Insurance ,2010
+BGD,Bangladesh,2010.0,per_sa_sp.cov_pop_tot,5.520180036754044,Coverage (%) - Social Pensions ,2010
+BGD,Bangladesh,2016.0,per_sa_sp.cov_pop_tot,5.2940639775846,Coverage (%) - Social Pensions ,2016
+BGD,Bangladesh,2016.0,per_si_allsi.cov_pop_tot,0.9855416641812982,Coverage (%) - All Social Insurance ,2016
+BGD,Bangladesh,2016.0,per_si_cp.cov_pop_tot,0.9855416641812982,Coverage (%) - Contributory Pensions ,2016
+BGD,Bangladesh,2022.0,per_si_allsi.cov_pop_tot,1.1852264462785085,Coverage (%) - All Social Insurance ,2022
+BGD,Bangladesh,2022.0,per_si_cp.cov_pop_tot,1.1852264462785085,Coverage (%) - Contributory Pensions ,2022
+BGD,Bangladesh,2022.0,per_sa_sp.cov_pop_tot,15.96141035999141,Coverage (%) - Social Pensions ,2022
+BTN,Bhutan,2007.0,per_si_allsi.cov_pop_tot,1.4301490401657688,Coverage (%) - All Social Insurance ,2007
+BTN,Bhutan,2007.0,per_si_cp.cov_pop_tot,1.4301490401657688,Coverage (%) - Contributory Pensions ,2007
+BTN,Bhutan,2012.0,per_si_cp.cov_pop_tot,0.7122409162402761,Coverage (%) - Contributory Pensions ,2012
+BTN,Bhutan,2012.0,per_si_allsi.cov_pop_tot,0.7122409162402761,Coverage (%) - All Social Insurance ,2012
+BTN,Bhutan,2017.0,per_si_allsi.cov_pop_tot,0.8928466648063422,Coverage (%) - All Social Insurance ,2017
+BTN,Bhutan,2017.0,per_si_cp.cov_pop_tot,0.8928466648063422,Coverage (%) - Contributory Pensions ,2017
+BTN,Bhutan,2022.0,per_si_allsi.cov_pop_tot,1.8298659903638472,Coverage (%) - All Social Insurance ,2022
+BTN,Bhutan,2022.0,per_si_cp.cov_pop_tot,1.8298659903638472,Coverage (%) - Contributory Pensions ,2022
+IND,India,2011.0,per_si_cp.cov_pop_tot,14.290665101929195,Coverage (%) - Contributory Pensions ,2011
+IND,India,2011.0,per_si_allsi.cov_pop_tot,17.673356669998523,Coverage (%) - All Social Insurance ,2011
+NPL,Nepal,2010.0,per_sa_sp.cov_pop_tot,15.729769344409641,Coverage (%) - Social Pensions ,2010
+NPL,Nepal,2010.0,per_si_cp.cov_pop_tot,5.25896121599293,Coverage (%) - Contributory Pensions ,2010
+NPL,Nepal,2010.0,per_si_allsi.cov_pop_tot,5.25896121599293,Coverage (%) - All Social Insurance ,2010
+PAK,Pakistan,2007.0,per_si_allsi.cov_pop_tot,6.81569268330496,Coverage (%) - All Social Insurance ,2007
+PAK,Pakistan,2007.0,per_si_cp.cov_pop_tot,6.81569268330496,Coverage (%) - Contributory Pensions ,2007
+PAK,Pakistan,2009.0,per_si_allsi.cov_pop_tot,7.722063407272782,Coverage (%) - All Social Insurance ,2009
+PAK,Pakistan,2009.0,per_si_cp.cov_pop_tot,7.722063407272782,Coverage (%) - Contributory Pensions ,2009
+PAK,Pakistan,2013.0,per_si_cp.cov_pop_tot,6.008007701692844,Coverage (%) - Contributory Pensions ,2013
+PAK,Pakistan,2013.0,per_si_allsi.cov_pop_tot,6.008007701692844,Coverage (%) - All Social Insurance ,2013
+PAK,Pakistan,2015.0,per_si_cp.cov_pop_tot,5.935106520717864,Coverage (%) - Contributory Pensions ,2015
+PAK,Pakistan,2015.0,per_si_allsi.cov_pop_tot,5.935106520717864,Coverage (%) - All Social Insurance ,2015
+PAK,Pakistan,2018.0,per_si_cp.cov_pop_tot,6.4479741732720575,Coverage (%) - Contributory Pensions ,2018
+PAK,Pakistan,2018.0,per_si_allsi.cov_pop_tot,6.4479741732720575,Coverage (%) - All Social Insurance ,2018
+LKA,Sri Lanka,2006.0,per_si_cp.cov_pop_tot,6.293173309647618,Coverage (%) - Contributory Pensions ,2006
+LKA,Sri Lanka,2006.0,per_si_allsi.cov_pop_tot,6.293173309647618,Coverage (%) - All Social Insurance ,2006
+LKA,Sri Lanka,2006.0,per_sa_sp.cov_pop_tot,2.2731473335000474,Coverage (%) - Social Pensions ,2006
+LKA,Sri Lanka,2009.0,per_si_allsi.cov_pop_tot,6.62762751796656,Coverage (%) - All Social Insurance ,2009
+LKA,Sri Lanka,2009.0,per_si_cp.cov_pop_tot,6.62762751796656,Coverage (%) - Contributory Pensions ,2009
+LKA,Sri Lanka,2009.0,per_sa_sp.cov_pop_tot,2.0918422848709746,Coverage (%) - Social Pensions ,2009
+LKA,Sri Lanka,2012.0,per_sa_sp.cov_pop_tot,2.9203738248332143,Coverage (%) - Social Pensions ,2012
+LKA,Sri Lanka,2012.0,per_si_cp.cov_pop_tot,7.400605704663669,Coverage (%) - Contributory Pensions ,2012
+LKA,Sri Lanka,2012.0,per_si_allsi.cov_pop_tot,7.400605704663669,Coverage (%) - All Social Insurance ,2012
+LKA,Sri Lanka,2016.0,per_sa_sp.cov_pop_tot,6.301920266077104,Coverage (%) - Social Pensions ,2016
+LKA,Sri Lanka,2016.0,per_si_cp.cov_pop_tot,7.8385107317496,Coverage (%) - Contributory Pensions ,2016
+LKA,Sri Lanka,2016.0,per_si_allsi.cov_pop_tot,7.8385107317496,Coverage (%) - All Social Insurance ,2016
+LKA,Sri Lanka,2019.0,per_si_cp.cov_pop_tot,8.480434100290536,Coverage (%) - Contributory Pensions ,2019
+LKA,Sri Lanka,2019.0,per_si_allsi.cov_pop_tot,8.480434100290536,Coverage (%) - All Social Insurance ,2019
+LKA,Sri Lanka,2019.0,per_sa_sp.cov_pop_tot,6.368897059580308,Coverage (%) - Social Pensions ,2019
+MDV,Maldives,2004.0,per_si_allsi.cov_pop_tot,4.762286577294562,Coverage (%) - All Social Insurance ,2004
+MDV,Maldives,2004.0,per_si_cp.cov_pop_tot,4.762286577294562,Coverage (%) - Contributory Pensions ,2004
+MDV,Maldives,2009.0,per_si_cp.cov_pop_tot,4.504690274663619,Coverage (%) - Contributory Pensions ,2009
+MDV,Maldives,2009.0,per_si_allsi.cov_pop_tot,4.504690274663619,Coverage (%) - All Social Insurance ,2009
+MDV,Maldives,2009.0,per_sa_sp.cov_pop_tot,17.35366764451199,Coverage (%) - Social Pensions ,2009
+MDV,Maldives,2016.0,per_si_allsi.cov_pop_tot,4.662412259225079,Coverage (%) - All Social Insurance ,2016
+MDV,Maldives,2016.0,per_si_cp.cov_pop_tot,4.662412259225079,Coverage (%) - Contributory Pensions ,2016
+MDV,Maldives,2016.0,per_sa_sp.cov_pop_tot,22.9346431406734,Coverage (%) - Social Pensions ,2016
+MDV,Maldives,2019.0,per_si_cp.cov_pop_tot,4.871834124219147,Coverage (%) - Contributory Pensions ,2019
+MDV,Maldives,2019.0,per_si_allsi.cov_pop_tot,4.871834124219147,Coverage (%) - All Social Insurance ,2019
+MDV,Maldives,2019.0,per_sa_sp.cov_pop_tot,21.35944945185109,Coverage (%) - Social Pensions ,2019
+BFA,Burkina Faso,2014.0,per_si_cp.cov_pop_tot,2.1861735709593386,Coverage (%) - Contributory Pensions ,2014
+BFA,Burkina Faso,2014.0,per_si_allsi.cov_pop_tot,2.1861735709593386,Coverage (%) - All Social Insurance ,2014
+BFA,Burkina Faso,2018.0,per_si_allsi.cov_pop_tot,2.755251236041149,Coverage (%) - All Social Insurance ,2018
+BFA,Burkina Faso,2018.0,per_si_cp.cov_pop_tot,2.755251236041149,Coverage (%) - Contributory Pensions ,2018
+BFA,Burkina Faso,2021.0,per_si_allsi.cov_pop_tot,1.813585142259239,Coverage (%) - All Social Insurance ,2021
+BFA,Burkina Faso,2021.0,per_si_cp.cov_pop_tot,1.813585142259239,Coverage (%) - Contributory Pensions ,2021
+BDI,Burundi,2019.0,per_si_cp.cov_pop_tot,1.4234505924777894,Coverage (%) - Contributory Pensions ,2019
+BDI,Burundi,2019.0,per_si_allsi.cov_pop_tot,1.4234505924777894,Coverage (%) - All Social Insurance ,2019
+TCD,Chad,2011.0,per_si_cp.cov_pop_tot,2.477971792034327,Coverage (%) - Contributory Pensions ,2011
+TCD,Chad,2011.0,per_si_allsi.cov_pop_tot,2.477971792034327,Coverage (%) - All Social Insurance ,2011
+TCD,Chad,2018.0,per_si_allsi.cov_pop_tot,1.4773949041831074,Coverage (%) - All Social Insurance ,2018
+TCD,Chad,2018.0,per_si_cp.cov_pop_tot,1.4773949041831074,Coverage (%) - Contributory Pensions ,2018
+TCD,Chad,2022.0,per_si_allsi.cov_pop_tot,1.5511457667012045,Coverage (%) - All Social Insurance ,2022
+TCD,Chad,2022.0,per_si_cp.cov_pop_tot,1.5511457667012045,Coverage (%) - Contributory Pensions ,2022
+COD,"Congo, Dem. Rep.",2004.0,per_si_cp.cov_pop_tot,1.5123560550334352,Coverage (%) - Contributory Pensions ,2004
+COD,"Congo, Dem. Rep.",2004.0,per_si_allsi.cov_pop_tot,1.5123560550334352,Coverage (%) - All Social Insurance ,2004
+COD,"Congo, Dem. Rep.",2012.0,per_si_allsi.cov_pop_tot,1.5996211169019208,Coverage (%) - All Social Insurance ,2012
+COD,"Congo, Dem. Rep.",2012.0,per_si_cp.cov_pop_tot,1.5996211169019208,Coverage (%) - Contributory Pensions ,2012
+ETH,Ethiopia,2015.0,per_si_cp.cov_pop_tot,2.368349017802392,Coverage (%) - Contributory Pensions ,2015
+ETH,Ethiopia,2015.0,per_si_allsi.cov_pop_tot,2.368349017802392,Coverage (%) - All Social Insurance ,2015
+ETH,Ethiopia,2018.0,per_si_allsi.cov_pop_tot,1.208008039210915,Coverage (%) - All Social Insurance ,2018
+ETH,Ethiopia,2018.0,per_si_cp.cov_pop_tot,1.208008039210915,Coverage (%) - Contributory Pensions ,2018
+GMB,"Gambia, The",2010.0,per_si_cp.cov_pop_tot,1.7579995901557475,Coverage (%) - Contributory Pensions ,2010
+GMB,"Gambia, The",2010.0,per_si_allsi.cov_pop_tot,1.7579995901557475,Coverage (%) - All Social Insurance ,2010
+GMB,"Gambia, The",2015.0,per_si_allsi.cov_pop_tot,1.4695772790990582,Coverage (%) - All Social Insurance ,2015
+GMB,"Gambia, The",2015.0,per_si_cp.cov_pop_tot,1.4695772790990582,Coverage (%) - Contributory Pensions ,2015
+GNB,Guinea-Bissau,2018.0,per_si_cp.cov_pop_tot,3.259230643507719,Coverage (%) - Contributory Pensions ,2018
+GNB,Guinea-Bissau,2018.0,per_si_allsi.cov_pop_tot,3.259230643507719,Coverage (%) - All Social Insurance ,2018
+GNB,Guinea-Bissau,2021.0,per_si_cp.cov_pop_tot,2.7893451906064257,Coverage (%) - Contributory Pensions ,2021
+GNB,Guinea-Bissau,2021.0,per_si_allsi.cov_pop_tot,2.7893451906064257,Coverage (%) - All Social Insurance ,2021
+MWI,Malawi,2004.0,per_si_allsi.cov_pop_tot,0.9739795895232723,Coverage (%) - All Social Insurance ,2004
+MWI,Malawi,2004.0,per_si_cp.cov_pop_tot,0.9739795895232723,Coverage (%) - Contributory Pensions ,2004
+MWI,Malawi,2010.0,per_si_cp.cov_pop_tot,0.6619918200882541,Coverage (%) - Contributory Pensions ,2010
+MWI,Malawi,2010.0,per_si_allsi.cov_pop_tot,0.6619918200882541,Coverage (%) - All Social Insurance ,2010
+MWI,Malawi,2016.0,per_si_allsi.cov_pop_tot,0.5660483553486207,Coverage (%) - All Social Insurance ,2016
+MWI,Malawi,2016.0,per_si_cp.cov_pop_tot,0.5660483553486207,Coverage (%) - Contributory Pensions ,2016
+MWI,Malawi,2019.0,per_si_allsi.cov_pop_tot,1.1695809960389238,Coverage (%) - All Social Insurance ,2019
+MWI,Malawi,2019.0,per_si_cp.cov_pop_tot,1.1695809960389238,Coverage (%) - Contributory Pensions ,2019
+MLI,Mali,2009.0,per_si_cp.cov_pop_tot,1.3057991337302657,Coverage (%) - Contributory Pensions ,2009
+MLI,Mali,2009.0,per_si_allsi.cov_pop_tot,1.3057991337302657,Coverage (%) - All Social Insurance ,2009
+MLI,Mali,2018.0,per_si_allsi.cov_pop_tot,4.339308364097171,Coverage (%) - All Social Insurance ,2018
+MLI,Mali,2018.0,per_si_cp.cov_pop_tot,4.339308364097171,Coverage (%) - Contributory Pensions ,2018
+MLI,Mali,2021.0,per_si_cp.cov_pop_tot,4.540898134291702,Coverage (%) - Contributory Pensions ,2021
+MLI,Mali,2021.0,per_si_allsi.cov_pop_tot,4.540898134291702,Coverage (%) - All Social Insurance ,2021
+MOZ,Mozambique,2008.0,per_si_allsi.cov_pop_tot,1.6977839383743496,Coverage (%) - All Social Insurance ,2008
+MOZ,Mozambique,2008.0,per_si_cp.cov_pop_tot,1.6977839383743496,Coverage (%) - Contributory Pensions ,2008
+MOZ,Mozambique,2014.0,per_si_cp.cov_pop_tot,3.8087272125001452,Coverage (%) - Contributory Pensions ,2014
+MOZ,Mozambique,2014.0,per_si_allsi.cov_pop_tot,3.8087272125001452,Coverage (%) - All Social Insurance ,2014
+MOZ,Mozambique,2019.0,per_si_allsi.cov_pop_tot,2.4767535470586406,Coverage (%) - All Social Insurance ,2019
+MOZ,Mozambique,2019.0,per_si_cp.cov_pop_tot,2.4767535470586406,Coverage (%) - Contributory Pensions ,2019
+NER,Niger,2011.0,per_si_allsi.cov_pop_tot,1.4179318470688451,Coverage (%) - All Social Insurance ,2011
+NER,Niger,2011.0,per_si_cp.cov_pop_tot,1.4179318470688451,Coverage (%) - Contributory Pensions ,2011
+NER,Niger,2014.0,per_si_allsi.cov_pop_tot,1.3730994574391018,Coverage (%) - All Social Insurance ,2014
+NER,Niger,2014.0,per_si_cp.cov_pop_tot,1.3730994574391018,Coverage (%) - Contributory Pensions ,2014
+NER,Niger,2018.0,per_si_cp.cov_pop_tot,1.2292131408931015,Coverage (%) - Contributory Pensions ,2018
+NER,Niger,2018.0,per_si_allsi.cov_pop_tot,1.2292131408931015,Coverage (%) - All Social Insurance ,2018
+NER,Niger,2021.0,per_si_allsi.cov_pop_tot,1.4020217833215252,Coverage (%) - All Social Insurance ,2021
+NER,Niger,2021.0,per_si_cp.cov_pop_tot,1.4020217833215252,Coverage (%) - Contributory Pensions ,2021
+RWA,Rwanda,2010.0,per_si_allsi.cov_pop_tot,0.9178858865499087,Coverage (%) - All Social Insurance ,2010
+RWA,Rwanda,2010.0,per_sa_sp.cov_pop_tot,2.1874802020974284,Coverage (%) - Social Pensions ,2010
+RWA,Rwanda,2010.0,per_si_cp.cov_pop_tot,0.9178858865499087,Coverage (%) - Contributory Pensions ,2010
+RWA,Rwanda,2013.0,per_si_allsi.cov_pop_tot,10.784430643497208,Coverage (%) - All Social Insurance ,2013
+RWA,Rwanda,2013.0,per_si_cp.cov_pop_tot,0.8460221615670399,Coverage (%) - Contributory Pensions ,2013
+RWA,Rwanda,2013.0,per_sa_sp.cov_pop_tot,0.4469280177235957,Coverage (%) - Social Pensions ,2013
+SLE,Sierra Leone,2011.0,per_sa_sp.cov_pop_tot,2.5026749629275327,Coverage (%) - Social Pensions ,2011
+SLE,Sierra Leone,2018.0,per_si_cp.cov_pop_tot,0.9280706150491659,Coverage (%) - Contributory Pensions ,2018
+SLE,Sierra Leone,2018.0,per_si_allsi.cov_pop_tot,0.9280706150491659,Coverage (%) - All Social Insurance ,2018
+TGO,Togo,2011.0,per_si_cp.cov_pop_tot,3.0095753781672165,Coverage (%) - Contributory Pensions ,2011
+TGO,Togo,2011.0,per_si_allsi.cov_pop_tot,3.0095753781672165,Coverage (%) - All Social Insurance ,2011
+TGO,Togo,2018.0,per_si_allsi.cov_pop_tot,2.4316635172828405,Coverage (%) - All Social Insurance ,2018
+TGO,Togo,2018.0,per_si_cp.cov_pop_tot,2.4316635172828405,Coverage (%) - Contributory Pensions ,2018
+TGO,Togo,2021.0,per_si_allsi.cov_pop_tot,3.6644332396323116,Coverage (%) - All Social Insurance ,2021
+TGO,Togo,2021.0,per_si_cp.cov_pop_tot,3.6644332396323116,Coverage (%) - Contributory Pensions ,2021
+UGA,Uganda,2016.0,per_si_allsi.cov_pop_tot,0.6530557703113518,Coverage (%) - All Social Insurance ,2016
+UGA,Uganda,2016.0,per_si_cp.cov_pop_tot,0.5696012704386658,Coverage (%) - Contributory Pensions ,2016
+AGO,Angola,2018.0,per_si_allsi.cov_pop_tot,3.4005826853113277,Coverage (%) - All Social Insurance ,2018
+AGO,Angola,2018.0,per_si_cp.cov_pop_tot,3.4005826853113277,Coverage (%) - Contributory Pensions ,2018
+BEN,Benin,2003.0,per_si_cp.cov_pop_tot,6.626980907214376,Coverage (%) - Contributory Pensions ,2003
+BEN,Benin,2003.0,per_si_allsi.cov_pop_tot,6.626980907214376,Coverage (%) - All Social Insurance ,2003
+BEN,Benin,2018.0,per_si_cp.cov_pop_tot,2.023652844338119,Coverage (%) - Contributory Pensions ,2018
+BEN,Benin,2018.0,per_si_allsi.cov_pop_tot,2.023652844338119,Coverage (%) - All Social Insurance ,2018
+BEN,Benin,2021.0,per_si_cp.cov_pop_tot,2.1083189370053996,Coverage (%) - Contributory Pensions ,2021
+BEN,Benin,2021.0,per_si_allsi.cov_pop_tot,2.1083189370053996,Coverage (%) - All Social Insurance ,2021
+CPV,Cabo Verde,2007.0,per_sa_sp.cov_pop_tot,13.143899134717977,Coverage (%) - Social Pensions ,2007
+CPV,Cabo Verde,2007.0,per_si_cp.cov_pop_tot,6.0006455180693665,Coverage (%) - Contributory Pensions ,2007
+CPV,Cabo Verde,2007.0,per_si_allsi.cov_pop_tot,6.0006455180693665,Coverage (%) - All Social Insurance ,2007
+CMR,Cameroon,2007.0,per_si_cp.cov_pop_tot,2.804667869471924,Coverage (%) - Contributory Pensions ,2007
+CMR,Cameroon,2007.0,per_sa_sp.cov_pop_tot,1.1596290983019566,Coverage (%) - Social Pensions ,2007
+CMR,Cameroon,2007.0,per_si_allsi.cov_pop_tot,2.804667869471924,Coverage (%) - All Social Insurance ,2007
+CMR,Cameroon,2014.0,per_si_allsi.cov_pop_tot,3.408110252101177,Coverage (%) - All Social Insurance ,2014
+CMR,Cameroon,2014.0,per_si_cp.cov_pop_tot,3.408110252101177,Coverage (%) - Contributory Pensions ,2014
+CMR,Cameroon,2021.0,per_si_allsi.cov_pop_tot,3.7014016561101606,Coverage (%) - All Social Insurance ,2021
+CMR,Cameroon,2021.0,per_si_cp.cov_pop_tot,3.7014016561101606,Coverage (%) - Contributory Pensions ,2021
+COM,Comoros,2004.0,per_si_allsi.cov_pop_tot,1.8803121284515014,Coverage (%) - All Social Insurance ,2004
+COM,Comoros,2004.0,per_si_cp.cov_pop_tot,1.8803121284515014,Coverage (%) - Contributory Pensions ,2004
+COM,Comoros,2020.0,per_si_cp.cov_pop_tot,2.9421008647939315,Coverage (%) - Contributory Pensions ,2020
+COM,Comoros,2020.0,per_si_allsi.cov_pop_tot,2.9421008647939315,Coverage (%) - All Social Insurance ,2020
+COG,"Congo, Rep.",2005.0,per_si_allsi.cov_pop_tot,8.914796809655186,Coverage (%) - All Social Insurance ,2005
+COG,"Congo, Rep.",2005.0,per_si_cp.cov_pop_tot,8.914796809655186,Coverage (%) - Contributory Pensions ,2005
+CIV,CÃ´te dâIvoire,2002.0,per_si_cp.cov_pop_tot,20.615242472415474,Coverage (%) - Contributory Pensions ,2002
+CIV,CÃ´te dâIvoire,2002.0,per_si_allsi.cov_pop_tot,20.615242472415474,Coverage (%) - All Social Insurance ,2002
+CIV,CÃ´te dâIvoire,2008.0,per_si_cp.cov_pop_tot,5.799174824360671,Coverage (%) - Contributory Pensions ,2008
+CIV,CÃ´te dâIvoire,2008.0,per_si_allsi.cov_pop_tot,8.070793824779347,Coverage (%) - All Social Insurance ,2008
+CIV,CÃ´te dâIvoire,2015.0,per_si_cp.cov_pop_tot,6.408484860400368,Coverage (%) - Contributory Pensions ,2015
+CIV,CÃ´te dâIvoire,2015.0,per_si_allsi.cov_pop_tot,7.922548506336653,Coverage (%) - All Social Insurance ,2015
+CIV,CÃ´te dâIvoire,2018.0,per_si_cp.cov_pop_tot,3.073696678573749,Coverage (%) - Contributory Pensions ,2018
+CIV,CÃ´te dâIvoire,2018.0,per_si_allsi.cov_pop_tot,3.073696678573749,Coverage (%) - All Social Insurance ,2018
+CIV,CÃ´te dâIvoire,2021.0,per_si_allsi.cov_pop_tot,3.8145316806141985,Coverage (%) - All Social Insurance ,2021
+CIV,CÃ´te dâIvoire,2021.0,per_si_cp.cov_pop_tot,3.8145316806141985,Coverage (%) - Contributory Pensions ,2021
+SWZ,Eswatini,2000.0,per_sa_sp.cov_pop_tot,38.78215703523723,Coverage (%) - Social Pensions ,2000
+SWZ,Eswatini,2009.0,per_sa_sp.cov_pop_tot,28.766837693443055,Coverage (%) - Social Pensions ,2009
+SWZ,Eswatini,2016.0,per_si_cp.cov_pop_tot,5.714110618546576,Coverage (%) - Contributory Pensions ,2016
+SWZ,Eswatini,2016.0,per_sa_sp.cov_pop_tot,32.384716551333995,Coverage (%) - Social Pensions ,2016
+SWZ,Eswatini,2016.0,per_si_allsi.cov_pop_tot,5.714110618546576,Coverage (%) - All Social Insurance ,2016
+GHA,Ghana,2005.0,per_si_allsi.cov_pop_tot,3.6612182874263626,Coverage (%) - All Social Insurance ,2005
+GHA,Ghana,2012.0,per_si_allsi.cov_pop_tot,59.520413782887005,Coverage (%) - All Social Insurance ,2012
+GHA,Ghana,2012.0,per_si_cp.cov_pop_tot,0.7788565494985654,Coverage (%) - Contributory Pensions ,2012
+GHA,Ghana,2016.0,per_si_allsi.cov_pop_tot,1.3188955468157955,Coverage (%) - All Social Insurance ,2016
+GIN,Guinea,2012.0,per_si_cp.cov_pop_tot,2.284316127427549,Coverage (%) - Contributory Pensions ,2012
+GIN,Guinea,2012.0,per_si_allsi.cov_pop_tot,2.284316127427549,Coverage (%) - All Social Insurance ,2012
+GIN,Guinea,2018.0,per_si_allsi.cov_pop_tot,2.612373421503061,Coverage (%) - All Social Insurance ,2018
+GIN,Guinea,2018.0,per_si_cp.cov_pop_tot,2.612373421503061,Coverage (%) - Contributory Pensions ,2018
+KEN,Kenya,2005.0,per_si_cp.cov_pop_tot,1.9071670900740851,Coverage (%) - Contributory Pensions ,2005
+KEN,Kenya,2005.0,per_si_allsi.cov_pop_tot,1.9071670900740851,Coverage (%) - All Social Insurance ,2005
+KEN,Kenya,2015.0,per_si_cp.cov_pop_tot,1.1882572902298585,Coverage (%) - Contributory Pensions ,2015
+KEN,Kenya,2015.0,per_si_allsi.cov_pop_tot,1.1882572902298585,Coverage (%) - All Social Insurance ,2015
+KEN,Kenya,2015.0,per_sa_sp.cov_pop_tot,0.9798489148751102,Coverage (%) - Social Pensions ,2015
+LSO,Lesotho,2010.0,per_sa_sp.cov_pop_tot,2.2041835372787553,Coverage (%) - Social Pensions ,2010
+LSO,Lesotho,2017.0,per_si_allsi.cov_pop_tot,1.710565634725044,Coverage (%) - All Social Insurance ,2017
+LSO,Lesotho,2017.0,per_sa_sp.cov_pop_tot,15.724832841486583,Coverage (%) - Social Pensions ,2017
+MRT,Mauritania,2008.0,per_si_allsi.cov_pop_tot,9.227043549887544,Coverage (%) - All Social Insurance ,2008
+MRT,Mauritania,2008.0,per_si_cp.cov_pop_tot,9.227043549887544,Coverage (%) - Contributory Pensions ,2008
+NGA,Nigeria,2015.0,per_si_cp.cov_pop_tot,2.707068899396285,Coverage (%) - Contributory Pensions ,2015
+NGA,Nigeria,2015.0,per_si_allsi.cov_pop_tot,2.707068899396285,Coverage (%) - All Social Insurance ,2015
+NGA,Nigeria,2018.0,per_si_cp.cov_pop_tot,3.305229043027446,Coverage (%) - Contributory Pensions ,2018
+NGA,Nigeria,2018.0,per_si_allsi.cov_pop_tot,3.305229043027446,Coverage (%) - All Social Insurance ,2018
+SEN,Senegal,2011.0,per_si_cp.cov_pop_tot,8.317440845211653,Coverage (%) - Contributory Pensions ,2011
+SEN,Senegal,2011.0,per_si_allsi.cov_pop_tot,8.317440845211653,Coverage (%) - All Social Insurance ,2011
+SEN,Senegal,2018.0,per_si_allsi.cov_pop_tot,9.124937660971657,Coverage (%) - All Social Insurance ,2018
+SEN,Senegal,2018.0,per_si_cp.cov_pop_tot,9.124937660971657,Coverage (%) - Contributory Pensions ,2018
+SEN,Senegal,2021.0,per_si_cp.cov_pop_tot,8.872629827659594,Coverage (%) - Contributory Pensions ,2021
+SEN,Senegal,2021.0,per_si_allsi.cov_pop_tot,8.872629827659594,Coverage (%) - All Social Insurance ,2021
+STP,SÃ£o TomÃ© and PrÃ­ncipe,2017.0,per_si_cp.cov_pop_tot,8.702528184539913,Coverage (%) - Contributory Pensions ,2017
+STP,SÃ£o TomÃ© and PrÃ­ncipe,2017.0,per_si_allsi.cov_pop_tot,8.702528184539913,Coverage (%) - All Social Insurance ,2017
+TZA,Tanzania,2012.0,per_si_allsi.cov_pop_tot,1.3351821471059777,Coverage (%) - All Social Insurance ,2012
+TZA,Tanzania,2012.0,per_si_cp.cov_pop_tot,1.3351821471059777,Coverage (%) - Contributory Pensions ,2012
+ZMB,Zambia,2010.0,per_si_allsi.cov_pop_tot,1.0525730690613275,Coverage (%) - All Social Insurance ,2010
+ZMB,Zambia,2010.0,per_si_cp.cov_pop_tot,1.0525730690613275,Coverage (%) - Contributory Pensions ,2010
+ZMB,Zambia,2015.0,per_si_cp.cov_pop_tot,0.9236530165587975,Coverage (%) - Contributory Pensions ,2015
+ZMB,Zambia,2015.0,per_si_allsi.cov_pop_tot,0.9236530165587975,Coverage (%) - All Social Insurance ,2015
+ZWE,Zimbabwe,2007.0,per_si_cp.cov_pop_tot,1.209278119453516,Coverage (%) - Contributory Pensions ,2007
+ZWE,Zimbabwe,2007.0,per_si_allsi.cov_pop_tot,1.209278119453516,Coverage (%) - All Social Insurance ,2007
+ZWE,Zimbabwe,2011.0,per_si_cp.cov_pop_tot,2.6550400257110596,Coverage (%) - Contributory Pensions ,2011
+ZWE,Zimbabwe,2011.0,per_si_allsi.cov_pop_tot,2.6550400257110596,Coverage (%) - All Social Insurance ,2011
+ZWE,Zimbabwe,2017.0,per_si_allsi.cov_pop_tot,3.4074811091860226,Coverage (%) - All Social Insurance ,2017
+ZWE,Zimbabwe,2017.0,per_si_cp.cov_pop_tot,1.574932383904357,Coverage (%) - Contributory Pensions ,2017
+ZWE,Zimbabwe,2019.0,per_si_cp.cov_pop_tot,3.3072774410247803,Coverage (%) - Contributory Pensions ,2019
+ZWE,Zimbabwe,2019.0,per_si_allsi.cov_pop_tot,4.807447910308838,Coverage (%) - All Social Insurance ,2019
+BWA,Botswana,2009.0,per_sa_sp.cov_pop_tot,14.129627852488301,Coverage (%) - Social Pensions ,2009
+BWA,Botswana,2015.0,per_sa_sp.cov_pop_tot,19.991106501628746,Coverage (%) - Social Pensions ,2015
+BWA,Botswana,2015.0,per_si_allsi.cov_pop_tot,3.7678166127738657,Coverage (%) - All Social Insurance ,2015
+BWA,Botswana,2015.0,per_si_cp.cov_pop_tot,3.7678166127738657,Coverage (%) - Contributory Pensions ,2015
+GAB,Gabon,2005.0,per_si_cp.cov_pop_tot,13.42396359876875,Coverage (%) - Contributory Pensions ,2005
+GAB,Gabon,2005.0,per_si_allsi.cov_pop_tot,13.42396359876875,Coverage (%) - All Social Insurance ,2005
+MUS,Mauritius,2006.0,per_sa_sp.cov_pop_tot,37.26329765600843,Coverage (%) - Social Pensions ,2006
+MUS,Mauritius,2006.0,per_si_allsi.cov_pop_tot,3.286746256510071,Coverage (%) - All Social Insurance ,2006
+MUS,Mauritius,2006.0,per_si_cp.cov_pop_tot,3.286746256510071,Coverage (%) - Contributory Pensions ,2006
+MUS,Mauritius,2012.0,per_si_cp.cov_pop_tot,18.791511662189382,Coverage (%) - Contributory Pensions ,2012
+MUS,Mauritius,2012.0,per_sa_sp.cov_pop_tot,42.131568529206035,Coverage (%) - Social Pensions ,2012
+MUS,Mauritius,2012.0,per_si_allsi.cov_pop_tot,18.791511662189382,Coverage (%) - All Social Insurance ,2012
+MUS,Mauritius,2017.0,per_sa_sp.cov_pop_tot,48.22932008135844,Coverage (%) - Social Pensions ,2017
+MUS,Mauritius,2017.0,per_si_allsi.cov_pop_tot,19.076260240407432,Coverage (%) - All Social Insurance ,2017
+MUS,Mauritius,2017.0,per_si_cp.cov_pop_tot,19.076260240407432,Coverage (%) - Contributory Pensions ,2017
+NAM,Namibia,2003.0,per_sa_sp.cov_pop_tot,9.840997257368896,Coverage (%) - Social Pensions ,2003
+NAM,Namibia,2009.0,per_si_cp.cov_pop_tot,0.9677691052956102,Coverage (%) - Contributory Pensions ,2009
+NAM,Namibia,2009.0,per_sa_sp.cov_pop_tot,12.855363013057136,Coverage (%) - Social Pensions ,2009
+NAM,Namibia,2009.0,per_si_allsi.cov_pop_tot,0.9677691052956102,Coverage (%) - All Social Insurance ,2009
+NAM,Namibia,2015.0,per_si_allsi.cov_pop_tot,3.8515570648392417,Coverage (%) - All Social Insurance ,2015
+NAM,Namibia,2015.0,per_sa_sp.cov_pop_tot,28.527402393750044,Coverage (%) - Social Pensions ,2015
+NAM,Namibia,2015.0,per_si_cp.cov_pop_tot,3.8515570648392417,Coverage (%) - Contributory Pensions ,2015
+ZAF,South Africa,2005.0,per_sa_sp.cov_pop_tot,30.52087535565797,Coverage (%) - Social Pensions ,2005
+ZAF,South Africa,2005.0,per_si_cp.cov_pop_tot,2.808162950115883,Coverage (%) - Contributory Pensions ,2005
+ZAF,South Africa,2005.0,per_si_allsi.cov_pop_tot,2.808162950115883,Coverage (%) - All Social Insurance ,2005
+ZAF,South Africa,2010.0,per_si_cp.cov_pop_tot,3.4132036363105946,Coverage (%) - Contributory Pensions ,2010
+ZAF,South Africa,2010.0,per_sa_sp.cov_pop_tot,30.052081527955387,Coverage (%) - Social Pensions ,2010
+ZAF,South Africa,2010.0,per_si_allsi.cov_pop_tot,3.4132036363105946,Coverage (%) - All Social Insurance ,2010
+ZAF,South Africa,2014.0,per_sa_sp.cov_pop_tot,30.239691476570364,Coverage (%) - Social Pensions ,2014
+ZAF,South Africa,2014.0,per_si_allsi.cov_pop_tot,3.352747731189596,Coverage (%) - All Social Insurance ,2014
+ZAF,South Africa,2014.0,per_si_cp.cov_pop_tot,3.352747731189596,Coverage (%) - Contributory Pensions ,2014
+ZAF,South Africa,2016.0,per_si_allsi.cov_pop_tot,4.41980904939973,Coverage (%) - All Social Insurance ,2016
+ZAF,South Africa,2016.0,per_si_cp.cov_pop_tot,4.41980904939973,Coverage (%) - Contributory Pensions ,2016
+ZAF,South Africa,2016.0,per_sa_sp.cov_pop_tot,26.796042354320864,Coverage (%) - Social Pensions ,2016
+ZAF,South Africa,2018.0,per_si_cp.cov_pop_tot,3.1564149157715895,Coverage (%) - Contributory Pensions ,2018
+ZAF,South Africa,2018.0,per_si_allsi.cov_pop_tot,3.1564149157715895,Coverage (%) - All Social Insurance ,2018
+ZAF,South Africa,2018.0,per_sa_sp.cov_pop_tot,25.825241917798795,Coverage (%) - Social Pensions ,2018
+ZAF,South Africa,2019.0,per_si_cp.cov_pop_tot,3.7342737573519607,Coverage (%) - Contributory Pensions ,2019
+ZAF,South Africa,2019.0,per_sa_sp.cov_pop_tot,27.773973517231703,Coverage (%) - Social Pensions ,2019
+ZAF,South Africa,2019.0,per_si_allsi.cov_pop_tot,3.7342737573519607,Coverage (%) - All Social Insurance ,2019
+ZAF,South Africa,2020.0,per_sa_sp.cov_pop_tot,25.28667105001795,Coverage (%) - Social Pensions ,2020
+ZAF,South Africa,2020.0,per_si_cp.cov_pop_tot,2.2061729401735253,Coverage (%) - Contributory Pensions ,2020
+ZAF,South Africa,2020.0,per_si_allsi.cov_pop_tot,2.2061729401735253,Coverage (%) - All Social Insurance ,2020
+ZAF,South Africa,2021.0,per_sa_sp.cov_pop_tot,25.669314205640898,Coverage (%) - Social Pensions ,2021
+ZAF,South Africa,2021.0,per_si_allsi.cov_pop_tot,3.3926910975136018,Coverage (%) - All Social Insurance ,2021
+ZAF,South Africa,2021.0,per_si_cp.cov_pop_tot,3.3926910975136018,Coverage (%) - Contributory Pensions ,2021

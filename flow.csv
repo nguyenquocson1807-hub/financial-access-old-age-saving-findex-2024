@@ -1,0 +1,8 @@
+﻿Selection step,All incomes,LMIC,High income
+"Published rows, including 12 aggregates",153,—,—
+↓ Exclude 12 aggregates,141,93,48
+↓ Match v03 codes (exclude ARE),140,93,47
+↓ Require both focal rates (M1–M2),98,92,6
+↓ Require transfer/pension data (M3–M4),90,86,4
+↓ Require all WDI controls (M8),76,72,4
+↓ Add ASPIRE insurance coverage (M9),50,47,3

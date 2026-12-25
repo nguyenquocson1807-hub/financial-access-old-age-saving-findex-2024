@@ -1,0 +1,11 @@
+model,n,k,reason
+All social insurance recent M8,27,17,unit leverage or nonfinite HC3
+All social insurance recent M9,27,18,unit leverage or nonfinite HC3
+Contributory pensions recent M8,27,17,unit leverage or nonfinite HC3
+Contributory pensions recent M9,27,18,unit leverage or nonfinite HC3
+Social pensions common M8,24,16,unit leverage or nonfinite HC3
+Social pensions common M9,24,17,unit leverage or nonfinite HC3
+Social pensions recent M8,17,16,insufficient degrees of freedom or rank deficiency
+Social pensions recent M9,17,17,insufficient degrees of freedom or rank deficiency
+Social pensions lag-adjusted M8,24,18,unit leverage or nonfinite HC3
+Social pensions lag-adjusted M9,24,19,unit leverage or nonfinite HC3

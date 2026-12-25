@@ -1,0 +1,142 @@
+﻿Code,Economy,Income,Region,L,S,I
+ALB,Albania,UM,ECA,1–9,1–9,Yes
+ARE,United Arab Emirates,H,HI,—,—,—
+ARG,Argentina,UM,LAC,1–9,1–9,Yes
+ARM,Armenia,UM,ECA,1–9,1–9,Yes
+AUS,Australia,H,HI,—,—,—
+AUT,Austria,H,HI,—,—,—
+AZE,Azerbaijan,UM,ECA,1–6,1–6,Yes
+BEL,Belgium,H,HI,—,—,—
+BEN,Benin,LM,SSA,1–9,1–9,Yes
+BFA,Burkina Faso,L,SSA,1–9,1–9,Yes
+BGD,Bangladesh,LM,SAS,1–9,1–9,Yes
+BGR,Bulgaria,UM,ECA,1–8,1–8,Yes
+BHR,Bahrain,H,HI,—,—,—
+BIH,Bosnia and Herzegovina,UM,ECA,1–8,1–8,Yes
+BLZ,Belize,UM,LAC,1–8,1–8,Yes
+BOL,Bolivia,LM,LAC,1–9,1–9,Yes
+BRA,Brazil,UM,LAC,1–9,1–9,Yes
+BWA,Botswana,UM,SSA,1–6,1–6,Yes
+CAN,Canada,H,HI,—,—,—
+CHE,Switzerland,H,HI,—,—,—
+CHL,Chile,H,HI,—,—,—
+CHN,China,UM,EAP,1–2,1–2,—
+CIV,Cote d'Ivoire,LM,SSA,1–9,1–9,Yes
+CMR,Cameroon,LM,SSA,1–9,1–9,Yes
+COD,"Congo, Dem. Rep.",L,SSA,1–8,1–8,Yes
+COG,"Congo, Rep.",LM,SSA,1–6,1–6,Yes
+COL,Colombia,UM,LAC,1–9,1–9,Yes
+COM,Comoros,LM,SSA,1–9,1–9,Yes
+CRI,Costa Rica,UM,LAC,1–9,1–9,Yes
+CYP,Cyprus,H,HI,—,—,—
+CZE,Czechia,H,HI,—,—,—
+DEU,Germany,H,HI,—,—,—
+DNK,Denmark,H,HI,—,—,—
+DOM,Dominican Republic,UM,LAC,1–9,1–9,Yes
+DZA,Algeria,LM,MNA,1–2,1–2,Yes
+ECU,Ecuador,UM,LAC,1–9,1–9,Yes
+EGY,"Egypt, Arab Rep.",LM,MNA,1–8,1–8,Yes
+ESP,Spain,H,HI,—,—,—
+EST,Estonia,H,HI,—,—,—
+ETH,Ethiopia,L,SSA,1–9,1–9,Yes
+FIN,Finland,H,HI,—,—,—
+FRA,France,H,HI,—,—,—
+GAB,Gabon,UM,SSA,1–6,1–6,Yes
+GBR,United Kingdom,H,HI,—,—,—
+GEO,Georgia,UM,ECA,1–8,1–8,Yes
+GHA,Ghana,LM,SSA,1–6,1–6,Yes
+GIN,Guinea,L,SSA,1–9,1–9,Yes
+GMB,"Gambia, The",L,SSA,1–8,1–8,Yes
+GRC,Greece,H,HI,—,—,—
+GTM,Guatemala,UM,LAC,1–8,1–8,Yes
+HKG,"Hong Kong SAR, China",H,HI,—,—,—
+HND,Honduras,LM,LAC,1–9,1–9,Yes
+HRV,Croatia,H,HI,—,1–8,—
+HUN,Hungary,H,HI,—,—,—
+IDN,Indonesia,LM,EAP,1–9,1–9,Yes
+IND,India,LM,SAS,1–8,1–8,Yes
+IRL,Ireland,H,HI,—,—,—
+IRN,"Iran, Islamic Rep.",LM,MNA,1–2,1–2,Yes
+IRQ,Iraq,UM,MNA,1–8,1–8,Yes
+ISL,Iceland,H,HI,—,—,—
+ISR,Israel,H,HI,—,—,—
+ITA,Italy,H,HI,—,—,—
+JOR,Jordan,UM,MNA,1–6,1–6,Yes
+JPN,Japan,H,HI,—,—,—
+KAZ,Kazakhstan,UM,ECA,1–9,1–9,Yes
+KEN,Kenya,LM,SSA,1–8,1–8,Yes
+KGZ,Kyrgyz Republic,LM,ECA,1–9,1–9,Yes
+KHM,Cambodia,LM,EAP,1–6,1–6,Yes
+KOR,"Korea, Rep.",H,HI,—,—,—
+KWT,Kuwait,H,HI,—,—,—
+LAO,Lao PDR,LM,EAP,1–9,1–9,Yes
+LBN,Lebanon,LM,MNA,1–8,1–8,Yes
+LBR,Liberia,L,SSA,1–6,1–6,Yes
+LBY,Libya,UM,MNA,1–2,1–2,Yes
+LKA,Sri Lanka,LM,SAS,1–9,1–9,Yes
+LSO,Lesotho,LM,SSA,1–6,1–6,—
+LTU,Lithuania,H,HI,—,—,—
+LVA,Latvia,H,HI,—,—,—
+MAR,Morocco,LM,MNA,1–6,1–6,Yes
+MDA,Moldova,UM,ECA,1–9,1–9,Yes
+MDG,Madagascar,L,SSA,1–8,1–8,Yes
+MEX,Mexico,UM,LAC,1–9,1–9,Yes
+MKD,North Macedonia,UM,ECA,1–8,1–8,Yes
+MLI,Mali,L,SSA,1–9,1–9,Yes
+MLT,Malta,H,HI,—,—,—
+MNE,Montenegro,UM,ECA,1–8,1–8,Yes
+MNG,Mongolia,LM,EAP,1–9,1–9,Yes
+MOZ,Mozambique,L,SSA,1–9,1–9,Yes
+MRT,Mauritania,LM,SSA,1–8,1–8,Yes
+MUS,Mauritius,UM,SSA,1–2,1–2,Yes
+MWI,Malawi,L,SSA,1–9,1–9,Yes
+MYS,Malaysia,UM,EAP,1–8,1–8,Yes
+NAM,Namibia,UM,SSA,1–6,1–6,Yes
+NER,Niger,L,SSA,1–9,1–9,Yes
+NGA,Nigeria,LM,SSA,1–9,1–9,Yes
+NIC,Nicaragua,LM,LAC,1–6,1–6,Yes
+NLD,Netherlands,H,HI,—,—,—
+NOR,Norway,H,HI,—,—,—
+NPL,Nepal,LM,SAS,1–8,1–8,Yes
+NZL,New Zealand,H,HI,—,—,—
+OMN,Oman,H,HI,—,1–2,—
+PAK,Pakistan,LM,SAS,1–9,1–9,Yes
+PAN,Panama,H,HI,—,1–9,—
+PER,Peru,UM,LAC,1–9,1–9,Yes
+PHL,Philippines,LM,EAP,1–9,1–9,Yes
+POL,Poland,H,HI,—,1–9,—
+PRT,Portugal,H,HI,—,—,—
+PRY,Paraguay,UM,LAC,1–9,1–9,Yes
+PSE,West Bank and Gaza,LM,MNA,1–8,1–8,Yes
+ROU,Romania,H,HI,—,1–9,—
+RUS,Russian Federation,UM,ECA,—,—,—
+SAU,Saudi Arabia,H,HI,—,1–2,—
+SEN,Senegal,LM,SSA,1–9,1–9,Yes
+SGP,Singapore,H,HI,—,—,—
+SLE,Sierra Leone,L,SSA,1–9,1–9,Yes
+SLV,El Salvador,LM,LAC,1–9,1–9,Yes
+SRB,Serbia,UM,ECA,1–9,1–9,Yes
+SVK,Slovak Republic,H,HI,—,—,—
+SVN,Slovenia,H,HI,—,—,—
+SWE,Sweden,H,HI,—,—,—
+SWZ,Eswatini,LM,SSA,1–6,1–6,Yes
+TCD,Chad,L,SSA,1–9,1–9,Yes
+TGO,Togo,L,SSA,1–9,1–9,Yes
+THA,Thailand,UM,EAP,1–9,1–9,Yes
+TJK,Tajikistan,LM,ECA,1–8,1–8,Yes
+TTO,Trinidad and Tobago,H,HI,—,—,—
+TUN,Tunisia,LM,MNA,1–8,1–8,Yes
+TUR,Turkiye,UM,ECA,1–9,1–9,Yes
+TWN,"Taiwan, China",H,HI,—,—,—
+TZA,Tanzania,LM,SSA,1–8,1–8,Yes
+UGA,Uganda,L,SSA,1–8,1–8,Yes
+UKR,Ukraine,LM,ECA,1–2,1–2,Yes
+URY,Uruguay,H,HI,—,—,—
+USA,United States,H,HI,—,—,—
+UZB,Uzbekistan,LM,ECA,1–9,1–9,Yes
+VEN,"Venezuela, RB",UM,LAC,1–6,1–6,Yes
+VNM,Viet Nam,LM,EAP,1–9,1–9,Yes
+XKX,Kosovo,UM,ECA,1–8,1–8,Yes
+ZAF,South Africa,UM,SSA,1–9,1–9,Yes
+ZMB,Zambia,L,SSA,1–8,1–8,Yes
+ZWE,Zimbabwe,LM,SSA,1–9,1–9,Yes

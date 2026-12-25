@@ -1,0 +1,39 @@
+L1            92
+L2            92
+L3            86
+L4            86
+L5            86
+L6            86
+L7            72
+L8            72
+L9            47
+S1            98
+S2            98
+S3            90
+S4            90
+S5            90
+S6            90
+S7            76
+S8            76
+S9            50
+individual    90
+dtype: int64
+incomegroupwb24
+High income            47
+Lower middle income    40
+Upper middle income    37
+Low income             16
+Name: count, dtype: int64
+['DZA', 'CHN', 'IRN', 'LBY', 'MUS', 'UKR']
+S4                   False  True 
+incomegroupwb24                  
+High income              2      4
+Low income               0     16
+Lower middle income      3     37
+Upper middle income      3     33
+[['L', 1, 92, 7, np.int64(7)], ['S', 1, 98, 8, np.int64(8)], ['L', 2, 92, 10, np.int64(10)], ['S', 2, 98, 11, np.int64(11)], ['L', 3, 86, 13, np.int64(13)], ['S', 3, 90, 15, np.int64(14)], ['L', 4, 86, 14, np.int64(14)], ['S', 4, 90, 16, np.int64(15)]]
+    model   n   k    term         b        se         p        r2     adjr2
+1       1  92   7  fin17f  0.285106  0.085203  0.001222  0.451629  0.412920
+8       2  92  10  fin17f  0.283547  0.128497  0.030136  0.480716  0.423721
+18      3  86  13  fin17f  0.374569  0.106669  0.000768  0.587786  0.520025
+31      4  86  14  fin17f  0.362027  0.129684  0.006711  0.588278  0.513939
