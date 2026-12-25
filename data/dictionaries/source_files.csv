@@ -1,0 +1,5 @@
+dataset,filename,bytes,sha256,source_url
+Global Findex 2024 v03 microdata,Findex_Microdata_2025_labelled_update120426.dta,34904922,a55451823b52725908bf4e670976ef85670bc53fb60150c21f981061a2777b86,https://doi.org/10.48529/bk9n-8r43
+Global Findex 2025 aggregate CSV,aggregate.csv,17643094,dce89f60a9aceaf60a7be62b56b6a52e4d47405ee48fe2e2227da60f2a9d51cd,https://www.worldbank.org/en/publication/globalfindex/download-data
+WDI source export,P_Data_Extract_From_World_Development_Indicators.zip,733369,3570e8bd6b41e5cbadbb365a385ee80cd498e76532da3e594c9979846590df8a,https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators
+ASPIRE source archive,ASPIRE_performance_indicators.zip,40687901,26a5d18383fa4d7ee693549a77ac219560185c002d57fbc081ae9af65d493748,https://datacatalog.worldbank.org/search/dataset/0037942/the-atlas-of-social-protection-indicators-of-resilience-and-equity

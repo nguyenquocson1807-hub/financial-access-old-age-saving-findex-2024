@@ -1,0 +1,4 @@
+﻿Term,N,β,HC3 SE,95% CI,p
+Reference slope,86,0.4344,0.1650,"[0.1052, 0.7636]",0.010
+Low minus reference,86,0.5916,0.6090,"[-0.6230, 1.8062]",0.335
+Upper-middle minus reference,86,-0.0842,0.1741,"[-0.4314, 0.2630]",0.630

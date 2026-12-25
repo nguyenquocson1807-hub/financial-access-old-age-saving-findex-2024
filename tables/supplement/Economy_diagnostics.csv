@@ -1,0 +1,5 @@
+model,n,k,df,rank,focal_vif,cook_flags,leverage_flags
+Regional M1,92,7,85,7,1.3407555415106749,5,10
+Regional M2,92,10,82,10,1.9343555714728105,7,8
+Regional M3,86,13,73,13,2.0187006638038856,8,4
+Regional M4,86,14,72,14,2.4320255005349356,9,5

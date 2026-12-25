@@ -1,0 +1,36 @@
+﻿manuscript_exhibit,description,formatted_exhibit,full_precision_data
+Table 1,Variable definitions,tables/main/Table_01.csv,data/dictionaries/Findex_variables.csv
+Table 2 A1,"Baseline descriptive statistics, N=98",tables/main/Table_02_panel_A1.csv,data/derived/desc_98.csv
+Table 2 A2,"Complete financial controls, N=90",tables/main/Table_02_panel_A2.csv,data/derived/desc_90.csv
+Table 2 B,Viet Nam subgroup rates,tables/main/Table_02_panel_B.csv,tables/supplement/VN_subgroup_full_precision.csv
+Table 2a A,Weighted age-specific unconditional rates,tables/main/Table_02a_panel_A.csv,data/derived/age_detail.csv
+Table 2a B,Age contribution and national reconciliation,tables/main/Table_02a_panel_B.csv,data/derived/check.csv
+Table 2a C,Conditional rates,tables/main/Table_02a_panel_C.csv,data/derived/age_detail.csv; data/derived/routing.csv
+Table 3 A,"Baseline Pearson correlations, N=98",tables/main/Table_03_panel_A.csv,data/derived/corr_98.csv
+Table 3 B,"Complete-panel Pearson correlations, N=90",tables/main/Table_03_panel_B.csv,data/derived/corr_90.csv
+Table 4,Bivariate OLS across samples,tables/main/Table_04.csv,data/derived/cross_reg.csv; data/derived/identities.csv
+Table 5 A,Sequential all-income sensitivity regressions,tables/main/Table_05_panel_A.csv,data/derived/cross_reg.csv
+Table 5 B,Sequential LMIC comparisons,tables/main/Table_05_panel_B.csv,data/derived/cross_reg.csv
+Table 5 C,Main regional LMIC regressions,tables/main/Table_05_panel_C.csv,data/samples/regional.csv; data/samples/selection.csv
+Table 6,Cross-economy robustness,tables/main/Table_06.csv,data/derived/cross_reg.csv; tables/supplement/Economy_robustness_coefficients.csv
+Table 7,Diagnostics,tables/main/Table_07.csv,data/derived/cross_diag.csv; data/derived/extra.json; tables/supplement/Economy_diagnostics.csv
+Table 8,Contextual sensitivity,tables/main/Table_08.csv,data/derived/context_models.csv; data/derived/context_model_membership.csv
+Table 9,Pooled income interactions,tables/main/Table_09.csv,data/derived/cross_reg.csv; tables/supplement/Income_interaction_joint_Wald.csv
+Table 10,Auxiliary models,tables/main/Table_10.csv,data/derived/auxiliary_models.csv; data/derived/auxiliary_model_membership.csv
+Table 11,Weighted logit associations,tables/main/Table_11.csv,data/derived/logit.csv; data/derived/individual_model_membership.csv
+Table 12,Multinomial competing concerns,tables/main/Table_12.csv,data/derived/multinomial.csv; data/derived/multinomial_coefficients.csv
+Table 13,Within-between logit coefficients,tables/main/Table_13.csv,data/derived/logit.csv
+Sample flow,Economy inclusion and exclusion,tables/main/Sample_flow.csv,data/samples/selection.csv
+Table A1,Full WDI regressions,tables/appendix/Table_A01.csv,data/derived/context_models.csv
+Table A2,Full ASPIRE common sample,tables/appendix/Table_A02.csv,data/derived/context_models.csv
+Table A3,Age estimates and effective sample sizes,tables/appendix/Table_A03.csv,data/derived/vn_rates.csv; data/derived/age_detail.csv
+Table A4,Viet Nam group contrasts,tables/appendix/Table_A04.csv,data/derived/vn_contrasts.csv
+Table A5,Contextual indicator codes and units,tables/appendix/Table_A05.csv,data/dictionaries/WDI_ASPIRE_indicators.csv; data/derived/context_years_full.csv
+Table A6,All income coefficients,tables/appendix/Table_A06.csv,data/derived/cross_reg.csv
+Table A7,Analytical sample flow,tables/appendix/Table_A07.csv,data/samples/selection.csv; data/derived/individual_model_membership.csv
+Table A8,All 141 published economy codes/membership,tables/appendix/Table_A08.csv,data/samples/selection.csv
+Table A9,Figure 2 source row audit,tables/appendix/Table_A09.csv,data/samples/figure_audit.csv
+Figure 1,National rates with confidence intervals,figures/Figure_01.png,figures/Figure_01_data.csv
+Figure 2,92 LMIC points and two fitted lines,figures/Figure_02.png,figures/Figure_02_points.csv; figures/Figure_02_fitted_lines.csv
+Figure A1,Standardized ridge paths,figures/Figure_A01.png,figures/Figure_A01_data.csv
+Figure A2,Age-specific estimates and confidence intervals,figures/Figure_A02.png,figures/Figure_A02_data.csv

@@ -1,58 +1,66 @@
-# Financial Access, Old-Age Saving and Financial Concerns — Global Findex 2024
+# Saving for Old Age and Financial Worry in Low- and Middle-Income Economies, with Evidence from Viet Nam
 
-Public replication materials for the manuscript revised in response to Comments 2, 3 and 4 (25 December 2026). The Global Findex Database 2025 reports survey data collected in 2024.
+Replication package for the submitted manuscript. The study uses the **Global Findex Database 2025 (2024 survey)**, public-use Global Findex microdata v03, World Development Indicators (WDI) and the Atlas of Social Protection Indicators of Resilience and Equity (ASPIRE).
 
-## Contents
+## Read the paper's results
 
-| Path | Contents |
+Start with the [exhibit index](EXHIBIT_INDEX.csv). The paths below follow the **numbering in the manuscript**, not its revision history.
+
+| Directory | Contents |
 | --- | --- |
-| `Vietnam/` | Table 2a panels A–C, weighted age-specific counts and rates, denominator routing, and national reconciliation |
-| `comment3/` | Revised statistics, correlation matrices, OLS tables, model identities, and economy list |
-| `selection.csv`, `TableA8.csv`, `TableA9.csv`, `flow.csv` | Economy selection, model membership and sample flow |
-| `Table5C.csv`, `regional.csv`, `rank.csv`, `figure_audit.csv` | Regional models and diagnostic results |
-| `results/` | Full-precision estimates, regression coefficients and model membership, contextual observations and year of each observation |
-| `results/indicator_dictionary.csv` | Exact WDI and ASPIRE indicator codes, units and source-year rule |
-| `results/context_years_full.csv` | Contextual variable values and reference years by economy |
-| `inputs/` | Selected WDI/ASPIRE extracts and derivations, source archive hashes, and metadata for the five WDI indicators used |
-| `exhibits/figure_data/Figure_2_points.csv` | Data for revised Figure 2; original plotting coordinates were unavailable |
-| `*.py`, `requirements.txt` | Estimation, table construction and verification code; pinned dependencies |
+| [tables/main](tables/main) | Tables 1–13, including every panel of Tables 2, 2a, 3 and 5, plus the sample-selection flow. Formatted CSVs reproduce the printed cells. |
+| [tables/appendix](tables/appendix) | Tables A1–A9, including the 141 published economies and the Figure 2 audit. |
+| [figures](figures) | Figures 1, 2, A1 and A2 as PNGs, with exact plotting coordinates, estimates, confidence intervals and fitted lines in CSVs. |
+| [tables/supplement](tables/supplement) | Additional full-precision Viet Nam counts and adjusted marginal effects, regional-model robustness and influence checks, common-sample estimates, exploratory robust MM, fractional logit, pension interactions and wild bootstrap, pooled income-interaction Wald test, and cross-wave series availability. |
+| [data/derived](data/derived) | Full-precision statistical output, country-level estimates, coefficients, covariance-derived standard errors/intervals, model counts and membership, and descriptive/OLS identities. |
+| [data/samples](data/samples) | All published economy and aggregate rows, matching/exclusion reasons and model participation; regional estimates, rank checks and Figure 2 audit. |
+| [data/context](data/context) | Selected archived WDI and ASPIRE series, latest nonmissing values, raw reference years and machine-readable extracts. |
+| [data/dictionaries](data/dictionaries) | Findex variable definitions, exact indicator codes and units, source locations and SHA-256 for original files. |
+| [code](code) | Complete Python estimation and exhibit-construction code. |
+| [verification](verification) | Reproduction check results and file checksums. |
 
-## Reproduce and check results
+**Principal sample:** 92 low- and middle-income economies with both focal country-level rates, 86 with complete financial covariates, 72 with all WDI covariates, and 47 with the social-insurance indicator. The individual FE model uses 91,525 adults across 90 LMICs; Viet Nam has 1,000 survey respondents (998 with complete regression covariates). All-income analyses are sensitivity analyses; regional and income-group aggregates are excluded from every fitted model. The detailed [economy membership](data/samples/selection.csv) and [model-level membership](data/derived/cross_model_membership.csv) can be filtered by economy code and model.
 
-Run commands from the repository root. Create a Python environment and install the pinned dependencies:
+## Reproduction
+
+### 1. Check the public package without accessing respondent records
+
+Use Python 3.12 and the pinned dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
-python verify_vn.py
-python tables3.py
+python code/verify_public.py
 ```
 
-These two checks run **without individual survey records**. They validate weighted age-group reconstructions, four OLS identities and nine model columns using the included aggregate outputs. See [vn.md](vn.md) for the Viet Nam denominators, weighting and calculation details, and [Usage.txt](Usage.txt) for Comment 4.
+This checks hashes and statistical identities, model sample counts, age-weighted reconciliation, multinomial AMEs, Figure 2 and matched contextual data.
 
-For estimation from source, obtain the official individual file, Global Findex 2024 v03 (WLD_2024_FINDEX_v03_M), under the World Bank's access terms: https://doi.org/10.48529/bk9n-8r43. Extract the v03 Stata file to `inputs/` (exactly one .dta file). Download the official 2025 Global Findex aggregate CSV from https://www.worldbank.org/en/publication/globalfindex/download-data, extract it and name it `inputs/aggregate.csv`. These original files are not bundled; do not commit respondent-level data. The selected context inputs are included. The original WDI and ASPIRE source archives are identified by SHA-256 in [inputs/source_hashes.txt](inputs/source_hashes.txt). If those identical source archives are available, optionally regenerate the selected extracts:
+### 2. Reproduce from the source files
+
+Obtain the official v03 Stata file from the [World Bank Microdata Library](https://doi.org/10.48529/bk9n-8r43) and the 2025 aggregate CSV from the [Global Findex downloads page](https://www.worldbank.org/en/publication/globalfindex/download-data). Extract the files locally. Exact filenames, byte lengths, and SHA-256 checksums appear in [source_files.csv](data/dictionaries/source_files.csv). The source file hashes identify the exact archived versions used; live releases can change. No respondent records are distributed here.
+
+The selected WDI/ASPIRE input data are already included. To run the entire pipeline, supply paths to the downloaded Findex files:
 
 ```bash
-python prepare_attached.py P_Data_Extract_From_World_Development_Indicators.zip ASPIRE_performance_indicators.zip inputs
+python code/run_all.py --microdata /path/to/Findex_Microdata_2025_labelled_update120426.dta --aggregate /path/to/aggregate.csv --output reproduction_run
 ```
 
-Then run:
+To re-extract the context data from the exact original source ZIP files as well, add `--wdi /path/to/P_Data_Extract_From_World_Development_Indicators.zip --aspire /path/to/ASPIRE_performance_indicators.zip`. The output directory must not exist. Source hashes are checked before estimation. A source-version difference requires explicit opt-in and may prevent replication of the published figures.
 
-```bash
-python analyze.py inputs results
-python supplement.py inputs results
-python context_models.py inputs results
-python tables3.py
-python vietnam.py inputs
-python verify_vn.py
-python region.py
-```
+The pipeline estimates all primary and supplementary models, builds the printed tables and plot datasets/images, and compares the regenerated tables and numerical datasets with the published snapshots. The working directory contains the survey files supplied by the reader: **do not publish it**. Image appearance may vary slightly with installed fonts; plotting data are tested numerically.
 
-`region.py` creates outputs in `c4/`; the corresponding snapshots are also included in the repository root. The general analysis scripts create intermediate pairwise summaries; use `comment3/` for the revised complete-panel publication tables. Unavailable or unidentified specifications are recorded in `results/context_skipped.csv`. WDI and ASPIRE values are selected from the authors' archived exports (latest nonmissing observation in 2018–2024; pooled multi-year ASPIRE rows excluded), rather than replacing them with later API revisions. Updated live source exports may differ.
+## Data conventions and limitations
 
-## Source attribution and terms
+- Rates in `data/derived` and regression inputs are proportions unless a column name specifies percent or percentage points. Printed table units are indicated by headers. The age audit provides the raw denominator and numerator counts, sum of denominator and numerator weights, squared weights, Kish effective n and approximate 95% intervals.
+- The formal-saving filter is `fin17a == 1 or fin17b == 1`, not any saving. The unconditional `fin17f` indicator is one for a positive formal old-age saving response and zero otherwise. It cannot identify informal-only saving for old age. The unconditional `fin45a` outcome is selecting old age as the top concern, not worry intensity. Conditional estimates are labeled separately.
+- Country-level coefficients use HC3 standard errors and two-sided t inference. Individual international results use survey weights normalized within economy, with economy-clustered sandwich covariance. The Viet Nam HC1 weighted estimates and subgroup intervals are approximations: detailed primary-sampling-unit/stratum information is unavailable, so design-exact variance and causal conclusions are not claimed.
+- Findex data are matched to the latest nonmissing WDI/ASPIRE observation during 2018–2024, excluding pooled multi-year ASPIRE rows. Coverage is a population-based indicator, not adequacy or the share of older persons receiving a pension. Contextual common-sample, lag-adjusted and restricted-residual wild-bootstrap analyses are provided; unidentified/rank-deficient or unit-leverage models are flagged rather than assigned results.
+- MM results are exploratory point estimates using approximate S-initialization with deterministic random elemental starts and Tukey bisquare reweighting; no inferential claim is based on them. Pension interactions are exploratory, not causal tests. The exact focal codes have no paired observations before 2024 in the bundled source release; a harmonized panel using differently worded questions and worry-intensity outcomes would require separate validation. ILO pension coverage is not used; no values are imputed for missing survey/design or macro data.
+- The observational cross-section does not identify causality, question-order priming or reverse causation. The aggregate data and individual survey analyses estimate different quantities.
 
-- World Bank: Global Financial Inclusion (Global Findex) Database, 2025 edition (survey year 2024), based on Gallup World Poll surveys. [Aggregate data catalog](https://datacatalog.worldbank.org/search/dataset/0039935/global-financial-inclusion-global-findex-database); [v03 microdata access](https://doi.org/10.48529/bk9n-8r43).
-- World Bank: World Development Indicators (WDI), including underlying providers identified in [inputs/wdi_metadata.csv](inputs/wdi_metadata.csv). [WDI catalog](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators). Author-supplied extract, database update 16 December 2026.
-- World Bank: Atlas of Social Protection Indicators of Resilience and Equity (ASPIRE), Social Protection and Jobs Global Practice, based on household surveys and administrative programme data. [ASPIRE catalog](https://datacatalog.worldbank.org/search/dataset/0037942/the-atlas-of-social-protection-indicators-of-resilience-and-equity). Author-supplied April 2025 Stata archive.
+## Sources and attribution
 
-The published aggregate data and selected indicators are provided with attribution under their source terms (CC BY 4.0 where identified by the providers). See the [World Bank dataset terms](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets) and [data licensing page](https://datacatalog.worldbank.org/public-licenses). The extracts were filtered, reshaped, merged and/or used to calculate author-derived statistics. WDI metadata was reduced to the five relevant series, omitting unrelated series from the original export. No individual survey records, manuscript, private correspondence or personal contact information are distributed. The analysis is the authors' work; the World Bank does not endorse it.
+- World Bank: Global Financial Inclusion (Global Findex) Database, 2025 edition (survey year 2024), based on Gallup World Poll surveys. [Data catalog](https://datacatalog.worldbank.org/search/dataset/0039935/global-financial-inclusion-global-findex-database); [v03 microdata access](https://doi.org/10.48529/bk9n-8r43).
+- World Bank: World Development Indicators; the underlying data providers and indicator licenses are identified in [wdi_metadata.csv](data/context/wdi_metadata.csv). [WDI catalog](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators). Archived author-supplied WDI export, database updated 16 December 2026.
+- World Bank: Atlas of Social Protection Indicators of Resilience and Equity, Social Protection and Jobs Global Practice. [ASPIRE catalog](https://datacatalog.worldbank.org/search/dataset/0037942/the-atlas-of-social-protection-indicators-of-resilience-and-equity). Archived April 2025 Stata export.
+
+Published aggregate data and selected contextual indicators are shared with attribution under their source terms (CC BY 4.0 where identified by the providers). See the [World Bank dataset terms](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets) and [data licensing](https://datacatalog.worldbank.org/public-licenses). These extracts have been filtered, reshaped, merged and used to calculate author-derived statistics. No respondent-level records, manuscript, private correspondence or personal contact details are distributed. The analyses are the authors' work; the World Bank does not endorse them.

@@ -1,0 +1,18 @@
+﻿Model,Outcome,N,Term,β,HC3 SE,p
+K1,fin17f,98,constant,-0.0704,0.0307,0.024
+K1,fin17f,98,account_t_d,0.0978,0.0576,0.093
+K1,fin17f,98,g20_any,0.0892,0.0686,0.197
+K1,fin17f,98,fin24aSD_ND,0.0789,0.0484,0.106
+K2,fin17f,90,constant,-0.0452,0.0267,0.094
+K2,fin17f,90,account_t_d,0.0908,0.0559,0.108
+K2,fin17f,90,g20_any,0.0631,0.0555,0.259
+K2,fin17f,90,fin24aSD_ND,0.0279,0.0452,0.538
+K2,fin17f,90,fin37_38,0.0611,0.0924,0.510
+K2,fin17f,90,High income,0.0551,0.0467,0.241
+K2,fin17f,90,Low income,0.0065,0.0093,0.486
+K2,fin17f,90,Upper middle income,0.0096,0.0127,0.454
+K3,fin45a,98,constant,-0.0035,0.0272,0.898
+K3,fin45a,98,save_any_t_d,-0.0135,0.0409,0.743
+K3,fin45a,98,account_t_d,0.1043,0.0634,0.103
+K3,fin45a,98,g20_any,-0.0535,0.0684,0.436
+K3,fin45a,98,fin24aSD_ND,0.1729,0.0328,<0.001

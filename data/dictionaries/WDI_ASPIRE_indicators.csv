@@ -1,0 +1,9 @@
+indicator,unit,source,year_rule
+SP.POP.DPND.OL,percent working-age population,WDI,latest nonmissing 2018–2024
+SP.DYN.LE00.IN,years,WDI,latest nonmissing 2018–2024
+NY.GDP.PCAP.PP.KD,constant 2021 international dollars PPP,WDI,latest nonmissing 2018–2024
+SI.POV.GINI,Gini index 0–100,WDI,latest nonmissing 2018–2024
+NY.GDP.PCAP.PP.CD,current international dollars PPP,WDI,latest nonmissing 2018–2024
+per_si_allsi.cov_pop_tot,percent population covered,ASPIRE,latest nonmissing 2018–2024
+per_si_cp.cov_pop_tot,percent population covered,ASPIRE,latest nonmissing 2018–2024
+per_sa_sp.cov_pop_tot,percent population covered,ASPIRE,latest nonmissing 2018–2024

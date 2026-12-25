@@ -1,0 +1,15 @@
+﻿Specification,N,β,HC3 SE,p
+M1 + region and income,92,0.2669,0.1032,0.011
+region M4,86,0.3620,0.1297,0.007
+drop account,86,0.3668,0.1281,0.005
+drop digital,86,0.3730,0.1289,0.005
+replace resilience fin24aP,86,0.3788,0.1254,0.003
+replace resilience fin24aND,86,0.3627,0.1290,0.006
+precision weighted M1,92,0.4126,0.1757,0.021
+population weighted M1,92,0.1641,0.3405,0.631
+exclude China M1,91,0.3851,0.0850,<0.001
+v03 micro rates M1,92,0.2867,0.1078,0.009
+exclude flagged,86,0.5432,0.1401,<0.001
+WDI common baseline,72,0.3450,0.1732,0.051
+WDI full,72,0.2819,0.1639,0.091
+WDI recent only,60,0.2551,0.1674,0.135

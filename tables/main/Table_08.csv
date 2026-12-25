@@ -1,0 +1,12 @@
+﻿Specification,N,df,β,HC3 SE,t p,Wild p
+M5: dependency,86,71,0.3352,0.1182,0.006,—
+M6: life expectancy,86,71,0.3451,0.1328,0.011,—
+M7: GDP and Gini,72,56,0.2876,0.1776,0.111,—
+M4 on M8 sample,72,58,0.3450,0.1732,0.051,—
+M8: all WDI,72,54,0.2819,0.1639,0.091,—
+M8: reference years ≥2021,60,42,0.2551,0.1674,0.135,—
+M8 on M9 sample,47,30,0.2190,0.2881,0.453,0.397
+M9: all social insurance,47,29,0.1413,0.3306,0.672,0.575
+M9: contributory pensions,47,29,0.1461,0.3287,0.660,0.560
+M8: lag-adjusted,47,28,0.2108,0.2998,0.488,0.448
+M9: lag-adjusted,47,27,0.1275,0.3349,0.707,0.600

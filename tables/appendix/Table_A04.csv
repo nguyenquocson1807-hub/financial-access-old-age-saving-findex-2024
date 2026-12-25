@@ -1,0 +1,13 @@
+﻿Comparison,Outcome,Difference,Approx. 95% CI,p
+60+ minus 25–59,Saving,-18.13,"[-25.50, -10.76]",<0.001
+60+ minus 25–59,Top worry,26.70,"[16.05, 37.35]",<0.001
+Poorest 40% minus Richest 60%,Saving,-15.89,"[-21.45, -10.33]",<0.001
+Poorest 40% minus Richest 60%,Top worry,5.83,"[0.07, 11.58]",0.047
+Women minus Men,Saving,6.56,"[0.57, 12.55]",0.032
+Women minus Men,Top worry,5.17,"[-0.29, 10.63]",0.064
+Urban minus Rural,Saving,6.56,"[-0.16, 13.28]",0.056
+Urban minus Rural,Top worry,3.60,"[-2.41, 9.61]",0.240
+Primary or less minus Secondary or more,Saving,-13.84,"[-19.29, -8.40]",<0.001
+Primary or less minus Secondary or more,Top worry,8.76,"[1.21, 16.32]",0.023
+Out of workforce minus In workforce,Saving,-15.22,"[-21.51, -8.94]",<0.001
+Out of workforce minus In workforce,Top worry,-2.63,"[-9.15, 3.88]",0.429

@@ -1,0 +1,93 @@
+codewb,countrynewwb,income,region,saving_percent,worry_percent
+ALB,Albania,Upper middle income,Europe & Central Asia,3.6505600666816997,16.9265313211271
+DZA,Algeria,Lower middle income,Middle East & North Africa,7.41618907588043,9.59858589093901
+ARG,Argentina,Upper middle income,Latin America & Caribbean,7.46345398329942,13.022593948047302
+ARM,Armenia,Upper middle income,Europe & Central Asia,2.2451865809554596,5.44444081130903
+AZE,Azerbaijan,Upper middle income,Europe & Central Asia,3.62265355179275,13.460089410505299
+BGD,Bangladesh,Lower middle income,South Asia,2.85758501779904,9.4672411560555
+BLZ,Belize,Upper middle income,Latin America & Caribbean,11.734060426769199,15.9217025472103
+BEN,Benin,Lower middle income,Sub-Saharan Africa,2.9847618997684,6.62821220961938
+BOL,Bolivia,Lower middle income,Latin America & Caribbean,6.29073323850797,14.2460316471138
+BIH,Bosnia and Herzegovina,Upper middle income,Europe & Central Asia,11.752112510193,19.5560011734364
+BWA,Botswana,Upper middle income,Sub-Saharan Africa,7.759777359499929,3.96920721375035
+BRA,Brazil,Upper middle income,Latin America & Caribbean,10.1243828417565,19.4923817884146
+BGR,Bulgaria,Upper middle income,Europe & Central Asia,18.1918573867057,17.0402357274999
+BFA,Burkina Faso,Low income,Sub-Saharan Africa,6.858993437962151,8.76059504915969
+KHM,Cambodia,Lower middle income,East Asia & Pacific,2.3348827454823198,12.1077224726236
+CMR,Cameroon,Lower middle income,Sub-Saharan Africa,5.03788578658756,6.1898108866834
+TCD,Chad,Low income,Sub-Saharan Africa,4.53020636900281,5.95831705597287
+CHN,China,Upper middle income,East Asia & Pacific,43.4283925348822,17.4123627587641
+COL,Colombia,Upper middle income,Latin America & Caribbean,2.62441054293108,19.5663525604254
+COM,Comoros,Lower middle income,Sub-Saharan Africa,11.334750753638701,7.4211407005285
+COD,"Congo, Dem. Rep.",Low income,Sub-Saharan Africa,3.9521778393736198,9.86522775513461
+COG,"Congo, Rep.",Lower middle income,Sub-Saharan Africa,4.38818711879398,9.344467052266051
+CRI,Costa Rica,Upper middle income,Latin America & Caribbean,11.975032526453699,18.4765002363802
+CIV,Cote d'Ivoire,Lower middle income,Sub-Saharan Africa,4.45112843872117,5.7112378316303305
+DOM,Dominican Republic,Upper middle income,Latin America & Caribbean,10.3972902643168,14.879166711438899
+ECU,Ecuador,Upper middle income,Latin America & Caribbean,7.09971562455496,21.353698807796402
+EGY,"Egypt, Arab Rep.",Lower middle income,Middle East & North Africa,1.80068875873888,4.79647881940037
+SLV,El Salvador,Lower middle income,Latin America & Caribbean,4.866657588008709,13.4773548181742
+SWZ,Eswatini,Lower middle income,Sub-Saharan Africa,5.80532053904666,6.7188221035846
+ETH,Ethiopia,Low income,Sub-Saharan Africa,4.25280807196078,5.8423252094819595
+GAB,Gabon,Upper middle income,Sub-Saharan Africa,6.9208390890395295,11.1763906646064
+GMB,"Gambia, The",Low income,Sub-Saharan Africa,4.521812688391369,9.44553557565183
+GEO,Georgia,Upper middle income,Europe & Central Asia,3.71964299040835,8.38745722548834
+GHA,Ghana,Lower middle income,Sub-Saharan Africa,18.0739711048688,12.2313001610016
+GTM,Guatemala,Upper middle income,Latin America & Caribbean,3.2048829050164698,12.0846774548729
+GIN,Guinea,Low income,Sub-Saharan Africa,4.57294295681894,13.939972530238002
+HND,Honduras,Lower middle income,Latin America & Caribbean,5.65175856995775,10.9720726431268
+IND,India,Lower middle income,South Asia,6.63264337357959,12.1458213014282
+IDN,Indonesia,Lower middle income,East Asia & Pacific,10.201920570384999,19.6029190494547
+IRN,"Iran, Islamic Rep.",Lower middle income,Middle East & North Africa,7.6378003349246395,21.8154312415255
+IRQ,Iraq,Upper middle income,Middle East & North Africa,3.8140794728607097,11.800207750896199
+JOR,Jordan,Upper middle income,Middle East & North Africa,0.8680529635225901,5.7933131706645495
+KAZ,Kazakhstan,Upper middle income,Europe & Central Asia,19.814351558049502,14.022765051913598
+KEN,Kenya,Lower middle income,Sub-Saharan Africa,11.4380811407247,7.472922472458481
+XKX,Kosovo,Upper middle income,Europe & Central Asia,7.13064728814362,14.4059547111453
+KGZ,Kyrgyz Republic,Lower middle income,Europe & Central Asia,2.96573741313915,8.159640024980359
+LAO,Lao PDR,Lower middle income,East Asia & Pacific,5.7086919773588605,14.5625999188664
+LBN,Lebanon,Lower middle income,Middle East & North Africa,0.90716181759611,9.94185454665909
+LSO,Lesotho,Lower middle income,Sub-Saharan Africa,3.3618483772631804,4.4931760244707295
+LBR,Liberia,Low income,Sub-Saharan Africa,4.38334894775195,8.12608273187462
+LBY,Libya,Upper middle income,Middle East & North Africa,6.1013415520082,24.0600847773485
+MDG,Madagascar,Low income,Sub-Saharan Africa,2.66967355035206,13.8190078806157
+MWI,Malawi,Low income,Sub-Saharan Africa,2.60235444674788,5.76620453898566
+MYS,Malaysia,Upper middle income,East Asia & Pacific,32.2923541012207,17.1189270676406
+MLI,Mali,Low income,Sub-Saharan Africa,7.515682433217501,7.32120132701869
+MRT,Mauritania,Lower middle income,Sub-Saharan Africa,7.3096648795099695,12.758242285330502
+MUS,Mauritius,Upper middle income,Sub-Saharan Africa,12.511287828291302,10.9046118307471
+MEX,Mexico,Upper middle income,Latin America & Caribbean,6.13938111137574,16.0681221228187
+MDA,Moldova,Upper middle income,Europe & Central Asia,2.0612220712583498,20.6204865927245
+MNG,Mongolia,Lower middle income,East Asia & Pacific,5.75306637032358,6.6174934029702
+MNE,Montenegro,Upper middle income,Europe & Central Asia,6.624360713564751,16.2436005092131
+MAR,Morocco,Lower middle income,Middle East & North Africa,0.43975850578125003,6.806150105068171
+MOZ,Mozambique,Low income,Sub-Saharan Africa,2.26874155328806,4.72806499461814
+NAM,Namibia,Upper middle income,Sub-Saharan Africa,17.5091099527901,8.497345926942689
+NPL,Nepal,Lower middle income,South Asia,4.39197114115564,11.2671867549005
+NIC,Nicaragua,Lower middle income,Latin America & Caribbean,1.7401959261855198,17.333528269499098
+NER,Niger,Low income,Sub-Saharan Africa,1.42635276939554,1.02729212176241
+NGA,Nigeria,Lower middle income,Sub-Saharan Africa,7.065130936658259,7.61679307067599
+MKD,North Macedonia,Upper middle income,Europe & Central Asia,13.323758573063499,17.5386436050715
+PAK,Pakistan,Lower middle income,South Asia,3.01337481216431,5.25692294883677
+PRY,Paraguay,Upper middle income,Latin America & Caribbean,5.47526648971099,7.87821634281059
+PER,Peru,Upper middle income,Latin America & Caribbean,8.54393822725824,18.4736376150089
+PHL,Philippines,Lower middle income,East Asia & Pacific,7.5197336024556805,8.86512129176983
+SEN,Senegal,Lower middle income,Sub-Saharan Africa,6.438775769718149,3.5012878423608904
+SRB,Serbia,Upper middle income,Europe & Central Asia,14.112936457728301,17.1519805795087
+SLE,Sierra Leone,Low income,Sub-Saharan Africa,2.14407163449113,6.79506912824564
+ZAF,South Africa,Upper middle income,Sub-Saharan Africa,7.795901630792949,7.49274369792267
+LKA,Sri Lanka,Lower middle income,South Asia,4.7026811513541,7.062198584377399
+TJK,Tajikistan,Lower middle income,Europe & Central Asia,1.8112897718564498,6.480384881433519
+TZA,Tanzania,Lower middle income,Sub-Saharan Africa,3.9886800035474796,13.280163802345701
+THA,Thailand,Upper middle income,East Asia & Pacific,25.8257107328829,17.1578304560372
+TGO,Togo,Low income,Sub-Saharan Africa,7.75785212895137,17.973043316887498
+TUN,Tunisia,Lower middle income,Middle East & North Africa,11.0804776692185,11.6743363955409
+TUR,Turkiye,Upper middle income,Europe & Central Asia,16.017457323932998,22.173516772531702
+UGA,Uganda,Low income,Sub-Saharan Africa,9.081977018448779,8.33412792671247
+UKR,Ukraine,Lower middle income,Europe & Central Asia,5.71938611361441,19.1711265662204
+UZB,Uzbekistan,Lower middle income,Europe & Central Asia,2.39702310516055,9.303141308292059
+VEN,"Venezuela, RB",Upper middle income,Latin America & Caribbean,4.1461319408396795,10.7881672688872
+VNM,Viet Nam,Lower middle income,East Asia & Pacific,20.1642359416943,16.675793797475897
+PSE,West Bank and Gaza,Lower middle income,Middle East & North Africa,1.7851016067845098,8.11796851792842
+ZMB,Zambia,Low income,Sub-Saharan Africa,5.60165896663743,6.627611827461111
+ZWE,Zimbabwe,Lower middle income,Sub-Saharan Africa,2.0598711683264304,5.34973430415506

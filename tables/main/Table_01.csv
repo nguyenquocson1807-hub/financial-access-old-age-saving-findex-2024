@@ -1,0 +1,16 @@
+﻿Concept,Global Findex series,Operational definition,Analytical role
+Primary financial worry about old age,fin45a,Proportion identifying money for old age as the primary financial worry,Dependent variable
+Saving for old age,fin17f,"Formal saving and a positive response on setting money aside for old age in the past year, among all adults.",Main independent variable
+Account ownership,account.t.d,"Proportion with an account at a bank, formal financial institution, or mobile-money provider",Financial-access covariate
+Digital-payment use,g20.any,Proportion making or receiving digital payments,Financial-access covariate
+Emergency funds possible,fin24aP,Possible within 30 days regardless of difficulty,Alternative resilience measure
+Emergency funds possible and not difficult at all,fin24aND,Possible within 30 days and not difficult at all,Sensitivity measure
+Emergency funds possible and not difficult or somewhat difficult,fin24aSD_ND,Possible within 30 days and not difficult or somewhat difficult,Primary resilience measure
+Emergency funds possible but very difficult,fin24aVD,Possible within 30 days but very difficult,Supplementary severity indicator; not used in the primary model
+General saving,save.any.t.d,Proportion saving for any reason during the previous year,Covariate in Model 4
+Government transfer or pension receipt,fin37.38,Proportion receiving a government transfer or pension during the previous year,Extended covariate/contextual indicator
+Old-age dependency ratio,WDI indicator,National old-age dependency measure,Contextual sensitivity variable
+Life expectancy,WDI indicator,National life-expectancy measure,Contextual sensitivity variable
+GDP per capita,WDI indicator,"Log GDP per capita, constant 2021 PPP dollars",Contextual sensitivity variable
+Income inequality,WDI indicator,Gini-based inequality measure where available,Contextual sensitivity variable
+Social-insurance coverage,ASPIRE indicator,Population covered by all social insurance (%),Contextual sensitivity variable

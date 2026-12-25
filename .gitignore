@@ -8,3 +8,8 @@ inputs/aggregate.csv
 *.zip
 __pycache__/
 .venv/
+reproduction_run/
+inputs/
+*.zip
+*.dta
+*.sav

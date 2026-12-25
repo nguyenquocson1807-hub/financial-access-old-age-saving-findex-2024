@@ -1,0 +1,5 @@
+model,n,scale,coefficient_saving,S_converged,MM_converged,initial_full_rank_starts,note
+Regional M1,92,0.03088107637900162,0.2608948788140244,True,True,11,Exploratory S-initialized MM; point estimate only
+Regional M2,92,0.02593045186716335,0.30705730304927814,True,True,46,Exploratory S-initialized MM; point estimate only
+Regional M3,86,0.02058845841312557,0.3596986584726775,True,True,44,Exploratory S-initialized MM; point estimate only
+Regional M4,86,0.020658638520296285,0.35173241451766735,True,True,71,Exploratory S-initialized MM; point estimate only

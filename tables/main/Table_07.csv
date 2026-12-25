@@ -1,0 +1,8 @@
+﻿Diagnostic,Estimate or economy codes
+Focal VIF,2.432
+Cook > 4/N,ARM;ETH;IND;IDN;MDG;MDA;NER;PAK;TGO
+Leverage > 2k/N,IND;MYS;MNG;PAK;PHL
+Leave-one-out range,0.3079 to 0.416
+HC2 p,0.0026
+Bootstrap 95% interval,0.1441 to 0.6486
+RESET p,0.0575

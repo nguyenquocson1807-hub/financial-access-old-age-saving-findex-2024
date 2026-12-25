@@ -1,0 +1,2613 @@
+model,codewb,weight
+LMIC common-sample M1,ALB,1.0
+LMIC common-sample M1,ARG,1.0
+LMIC common-sample M1,ARM,1.0
+LMIC common-sample M1,AZE,1.0
+LMIC common-sample M1,BGD,1.0
+LMIC common-sample M1,BLZ,1.0
+LMIC common-sample M1,BEN,1.0
+LMIC common-sample M1,BOL,1.0
+LMIC common-sample M1,BIH,1.0
+LMIC common-sample M1,BWA,1.0
+LMIC common-sample M1,BRA,1.0
+LMIC common-sample M1,BGR,1.0
+LMIC common-sample M1,BFA,1.0
+LMIC common-sample M1,KHM,1.0
+LMIC common-sample M1,CMR,1.0
+LMIC common-sample M1,TCD,1.0
+LMIC common-sample M1,COL,1.0
+LMIC common-sample M1,COM,1.0
+LMIC common-sample M1,COD,1.0
+LMIC common-sample M1,COG,1.0
+LMIC common-sample M1,CRI,1.0
+LMIC common-sample M1,CIV,1.0
+LMIC common-sample M1,DOM,1.0
+LMIC common-sample M1,ECU,1.0
+LMIC common-sample M1,EGY,1.0
+LMIC common-sample M1,SLV,1.0
+LMIC common-sample M1,SWZ,1.0
+LMIC common-sample M1,ETH,1.0
+LMIC common-sample M1,GAB,1.0
+LMIC common-sample M1,GMB,1.0
+LMIC common-sample M1,GEO,1.0
+LMIC common-sample M1,GHA,1.0
+LMIC common-sample M1,GTM,1.0
+LMIC common-sample M1,GIN,1.0
+LMIC common-sample M1,HND,1.0
+LMIC common-sample M1,IND,1.0
+LMIC common-sample M1,IDN,1.0
+LMIC common-sample M1,IRQ,1.0
+LMIC common-sample M1,JOR,1.0
+LMIC common-sample M1,KAZ,1.0
+LMIC common-sample M1,KEN,1.0
+LMIC common-sample M1,XKX,1.0
+LMIC common-sample M1,KGZ,1.0
+LMIC common-sample M1,LAO,1.0
+LMIC common-sample M1,LBN,1.0
+LMIC common-sample M1,LSO,1.0
+LMIC common-sample M1,LBR,1.0
+LMIC common-sample M1,MDG,1.0
+LMIC common-sample M1,MWI,1.0
+LMIC common-sample M1,MYS,1.0
+LMIC common-sample M1,MLI,1.0
+LMIC common-sample M1,MRT,1.0
+LMIC common-sample M1,MEX,1.0
+LMIC common-sample M1,MDA,1.0
+LMIC common-sample M1,MNG,1.0
+LMIC common-sample M1,MNE,1.0
+LMIC common-sample M1,MAR,1.0
+LMIC common-sample M1,MOZ,1.0
+LMIC common-sample M1,NAM,1.0
+LMIC common-sample M1,NPL,1.0
+LMIC common-sample M1,NIC,1.0
+LMIC common-sample M1,NER,1.0
+LMIC common-sample M1,NGA,1.0
+LMIC common-sample M1,MKD,1.0
+LMIC common-sample M1,PAK,1.0
+LMIC common-sample M1,PRY,1.0
+LMIC common-sample M1,PER,1.0
+LMIC common-sample M1,PHL,1.0
+LMIC common-sample M1,SEN,1.0
+LMIC common-sample M1,SRB,1.0
+LMIC common-sample M1,SLE,1.0
+LMIC common-sample M1,ZAF,1.0
+LMIC common-sample M1,LKA,1.0
+LMIC common-sample M1,TJK,1.0
+LMIC common-sample M1,TZA,1.0
+LMIC common-sample M1,THA,1.0
+LMIC common-sample M1,TGO,1.0
+LMIC common-sample M1,TUN,1.0
+LMIC common-sample M1,TUR,1.0
+LMIC common-sample M1,UGA,1.0
+LMIC common-sample M1,UZB,1.0
+LMIC common-sample M1,VEN,1.0
+LMIC common-sample M1,VNM,1.0
+LMIC common-sample M1,PSE,1.0
+LMIC common-sample M1,ZMB,1.0
+LMIC common-sample M1,ZWE,1.0
+LMIC common-sample M2,ALB,1.0
+LMIC common-sample M2,ARG,1.0
+LMIC common-sample M2,ARM,1.0
+LMIC common-sample M2,AZE,1.0
+LMIC common-sample M2,BGD,1.0
+LMIC common-sample M2,BLZ,1.0
+LMIC common-sample M2,BEN,1.0
+LMIC common-sample M2,BOL,1.0
+LMIC common-sample M2,BIH,1.0
+LMIC common-sample M2,BWA,1.0
+LMIC common-sample M2,BRA,1.0
+LMIC common-sample M2,BGR,1.0
+LMIC common-sample M2,BFA,1.0
+LMIC common-sample M2,KHM,1.0
+LMIC common-sample M2,CMR,1.0
+LMIC common-sample M2,TCD,1.0
+LMIC common-sample M2,COL,1.0
+LMIC common-sample M2,COM,1.0
+LMIC common-sample M2,COD,1.0
+LMIC common-sample M2,COG,1.0
+LMIC common-sample M2,CRI,1.0
+LMIC common-sample M2,CIV,1.0
+LMIC common-sample M2,DOM,1.0
+LMIC common-sample M2,ECU,1.0
+LMIC common-sample M2,EGY,1.0
+LMIC common-sample M2,SLV,1.0
+LMIC common-sample M2,SWZ,1.0
+LMIC common-sample M2,ETH,1.0
+LMIC common-sample M2,GAB,1.0
+LMIC common-sample M2,GMB,1.0
+LMIC common-sample M2,GEO,1.0
+LMIC common-sample M2,GHA,1.0
+LMIC common-sample M2,GTM,1.0
+LMIC common-sample M2,GIN,1.0
+LMIC common-sample M2,HND,1.0
+LMIC common-sample M2,IND,1.0
+LMIC common-sample M2,IDN,1.0
+LMIC common-sample M2,IRQ,1.0
+LMIC common-sample M2,JOR,1.0
+LMIC common-sample M2,KAZ,1.0
+LMIC common-sample M2,KEN,1.0
+LMIC common-sample M2,XKX,1.0
+LMIC common-sample M2,KGZ,1.0
+LMIC common-sample M2,LAO,1.0
+LMIC common-sample M2,LBN,1.0
+LMIC common-sample M2,LSO,1.0
+LMIC common-sample M2,LBR,1.0
+LMIC common-sample M2,MDG,1.0
+LMIC common-sample M2,MWI,1.0
+LMIC common-sample M2,MYS,1.0
+LMIC common-sample M2,MLI,1.0
+LMIC common-sample M2,MRT,1.0
+LMIC common-sample M2,MEX,1.0
+LMIC common-sample M2,MDA,1.0
+LMIC common-sample M2,MNG,1.0
+LMIC common-sample M2,MNE,1.0
+LMIC common-sample M2,MAR,1.0
+LMIC common-sample M2,MOZ,1.0
+LMIC common-sample M2,NAM,1.0
+LMIC common-sample M2,NPL,1.0
+LMIC common-sample M2,NIC,1.0
+LMIC common-sample M2,NER,1.0
+LMIC common-sample M2,NGA,1.0
+LMIC common-sample M2,MKD,1.0
+LMIC common-sample M2,PAK,1.0
+LMIC common-sample M2,PRY,1.0
+LMIC common-sample M2,PER,1.0
+LMIC common-sample M2,PHL,1.0
+LMIC common-sample M2,SEN,1.0
+LMIC common-sample M2,SRB,1.0
+LMIC common-sample M2,SLE,1.0
+LMIC common-sample M2,ZAF,1.0
+LMIC common-sample M2,LKA,1.0
+LMIC common-sample M2,TJK,1.0
+LMIC common-sample M2,TZA,1.0
+LMIC common-sample M2,THA,1.0
+LMIC common-sample M2,TGO,1.0
+LMIC common-sample M2,TUN,1.0
+LMIC common-sample M2,TUR,1.0
+LMIC common-sample M2,UGA,1.0
+LMIC common-sample M2,UZB,1.0
+LMIC common-sample M2,VEN,1.0
+LMIC common-sample M2,VNM,1.0
+LMIC common-sample M2,PSE,1.0
+LMIC common-sample M2,ZMB,1.0
+LMIC common-sample M2,ZWE,1.0
+LMIC common-sample M3,ALB,1.0
+LMIC common-sample M3,ARG,1.0
+LMIC common-sample M3,ARM,1.0
+LMIC common-sample M3,AZE,1.0
+LMIC common-sample M3,BGD,1.0
+LMIC common-sample M3,BLZ,1.0
+LMIC common-sample M3,BEN,1.0
+LMIC common-sample M3,BOL,1.0
+LMIC common-sample M3,BIH,1.0
+LMIC common-sample M3,BWA,1.0
+LMIC common-sample M3,BRA,1.0
+LMIC common-sample M3,BGR,1.0
+LMIC common-sample M3,BFA,1.0
+LMIC common-sample M3,KHM,1.0
+LMIC common-sample M3,CMR,1.0
+LMIC common-sample M3,TCD,1.0
+LMIC common-sample M3,COL,1.0
+LMIC common-sample M3,COM,1.0
+LMIC common-sample M3,COD,1.0
+LMIC common-sample M3,COG,1.0
+LMIC common-sample M3,CRI,1.0
+LMIC common-sample M3,CIV,1.0
+LMIC common-sample M3,DOM,1.0
+LMIC common-sample M3,ECU,1.0
+LMIC common-sample M3,EGY,1.0
+LMIC common-sample M3,SLV,1.0
+LMIC common-sample M3,SWZ,1.0
+LMIC common-sample M3,ETH,1.0
+LMIC common-sample M3,GAB,1.0
+LMIC common-sample M3,GMB,1.0
+LMIC common-sample M3,GEO,1.0
+LMIC common-sample M3,GHA,1.0
+LMIC common-sample M3,GTM,1.0
+LMIC common-sample M3,GIN,1.0
+LMIC common-sample M3,HND,1.0
+LMIC common-sample M3,IND,1.0
+LMIC common-sample M3,IDN,1.0
+LMIC common-sample M3,IRQ,1.0
+LMIC common-sample M3,JOR,1.0
+LMIC common-sample M3,KAZ,1.0
+LMIC common-sample M3,KEN,1.0
+LMIC common-sample M3,XKX,1.0
+LMIC common-sample M3,KGZ,1.0
+LMIC common-sample M3,LAO,1.0
+LMIC common-sample M3,LBN,1.0
+LMIC common-sample M3,LSO,1.0
+LMIC common-sample M3,LBR,1.0
+LMIC common-sample M3,MDG,1.0
+LMIC common-sample M3,MWI,1.0
+LMIC common-sample M3,MYS,1.0
+LMIC common-sample M3,MLI,1.0
+LMIC common-sample M3,MRT,1.0
+LMIC common-sample M3,MEX,1.0
+LMIC common-sample M3,MDA,1.0
+LMIC common-sample M3,MNG,1.0
+LMIC common-sample M3,MNE,1.0
+LMIC common-sample M3,MAR,1.0
+LMIC common-sample M3,MOZ,1.0
+LMIC common-sample M3,NAM,1.0
+LMIC common-sample M3,NPL,1.0
+LMIC common-sample M3,NIC,1.0
+LMIC common-sample M3,NER,1.0
+LMIC common-sample M3,NGA,1.0
+LMIC common-sample M3,MKD,1.0
+LMIC common-sample M3,PAK,1.0
+LMIC common-sample M3,PRY,1.0
+LMIC common-sample M3,PER,1.0
+LMIC common-sample M3,PHL,1.0
+LMIC common-sample M3,SEN,1.0
+LMIC common-sample M3,SRB,1.0
+LMIC common-sample M3,SLE,1.0
+LMIC common-sample M3,ZAF,1.0
+LMIC common-sample M3,LKA,1.0
+LMIC common-sample M3,TJK,1.0
+LMIC common-sample M3,TZA,1.0
+LMIC common-sample M3,THA,1.0
+LMIC common-sample M3,TGO,1.0
+LMIC common-sample M3,TUN,1.0
+LMIC common-sample M3,TUR,1.0
+LMIC common-sample M3,UGA,1.0
+LMIC common-sample M3,UZB,1.0
+LMIC common-sample M3,VEN,1.0
+LMIC common-sample M3,VNM,1.0
+LMIC common-sample M3,PSE,1.0
+LMIC common-sample M3,ZMB,1.0
+LMIC common-sample M3,ZWE,1.0
+LMIC common-sample M4,ALB,1.0
+LMIC common-sample M4,ARG,1.0
+LMIC common-sample M4,ARM,1.0
+LMIC common-sample M4,AZE,1.0
+LMIC common-sample M4,BGD,1.0
+LMIC common-sample M4,BLZ,1.0
+LMIC common-sample M4,BEN,1.0
+LMIC common-sample M4,BOL,1.0
+LMIC common-sample M4,BIH,1.0
+LMIC common-sample M4,BWA,1.0
+LMIC common-sample M4,BRA,1.0
+LMIC common-sample M4,BGR,1.0
+LMIC common-sample M4,BFA,1.0
+LMIC common-sample M4,KHM,1.0
+LMIC common-sample M4,CMR,1.0
+LMIC common-sample M4,TCD,1.0
+LMIC common-sample M4,COL,1.0
+LMIC common-sample M4,COM,1.0
+LMIC common-sample M4,COD,1.0
+LMIC common-sample M4,COG,1.0
+LMIC common-sample M4,CRI,1.0
+LMIC common-sample M4,CIV,1.0
+LMIC common-sample M4,DOM,1.0
+LMIC common-sample M4,ECU,1.0
+LMIC common-sample M4,EGY,1.0
+LMIC common-sample M4,SLV,1.0
+LMIC common-sample M4,SWZ,1.0
+LMIC common-sample M4,ETH,1.0
+LMIC common-sample M4,GAB,1.0
+LMIC common-sample M4,GMB,1.0
+LMIC common-sample M4,GEO,1.0
+LMIC common-sample M4,GHA,1.0
+LMIC common-sample M4,GTM,1.0
+LMIC common-sample M4,GIN,1.0
+LMIC common-sample M4,HND,1.0
+LMIC common-sample M4,IND,1.0
+LMIC common-sample M4,IDN,1.0
+LMIC common-sample M4,IRQ,1.0
+LMIC common-sample M4,JOR,1.0
+LMIC common-sample M4,KAZ,1.0
+LMIC common-sample M4,KEN,1.0
+LMIC common-sample M4,XKX,1.0
+LMIC common-sample M4,KGZ,1.0
+LMIC common-sample M4,LAO,1.0
+LMIC common-sample M4,LBN,1.0
+LMIC common-sample M4,LSO,1.0
+LMIC common-sample M4,LBR,1.0
+LMIC common-sample M4,MDG,1.0
+LMIC common-sample M4,MWI,1.0
+LMIC common-sample M4,MYS,1.0
+LMIC common-sample M4,MLI,1.0
+LMIC common-sample M4,MRT,1.0
+LMIC common-sample M4,MEX,1.0
+LMIC common-sample M4,MDA,1.0
+LMIC common-sample M4,MNG,1.0
+LMIC common-sample M4,MNE,1.0
+LMIC common-sample M4,MAR,1.0
+LMIC common-sample M4,MOZ,1.0
+LMIC common-sample M4,NAM,1.0
+LMIC common-sample M4,NPL,1.0
+LMIC common-sample M4,NIC,1.0
+LMIC common-sample M4,NER,1.0
+LMIC common-sample M4,NGA,1.0
+LMIC common-sample M4,MKD,1.0
+LMIC common-sample M4,PAK,1.0
+LMIC common-sample M4,PRY,1.0
+LMIC common-sample M4,PER,1.0
+LMIC common-sample M4,PHL,1.0
+LMIC common-sample M4,SEN,1.0
+LMIC common-sample M4,SRB,1.0
+LMIC common-sample M4,SLE,1.0
+LMIC common-sample M4,ZAF,1.0
+LMIC common-sample M4,LKA,1.0
+LMIC common-sample M4,TJK,1.0
+LMIC common-sample M4,TZA,1.0
+LMIC common-sample M4,THA,1.0
+LMIC common-sample M4,TGO,1.0
+LMIC common-sample M4,TUN,1.0
+LMIC common-sample M4,TUR,1.0
+LMIC common-sample M4,UGA,1.0
+LMIC common-sample M4,UZB,1.0
+LMIC common-sample M4,VEN,1.0
+LMIC common-sample M4,VNM,1.0
+LMIC common-sample M4,PSE,1.0
+LMIC common-sample M4,ZMB,1.0
+LMIC common-sample M4,ZWE,1.0
+All income common-sample M1,ALB,1.0
+All income common-sample M1,ARG,1.0
+All income common-sample M1,ARM,1.0
+All income common-sample M1,AZE,1.0
+All income common-sample M1,BGD,1.0
+All income common-sample M1,BLZ,1.0
+All income common-sample M1,BEN,1.0
+All income common-sample M1,BOL,1.0
+All income common-sample M1,BIH,1.0
+All income common-sample M1,BWA,1.0
+All income common-sample M1,BRA,1.0
+All income common-sample M1,BGR,1.0
+All income common-sample M1,BFA,1.0
+All income common-sample M1,KHM,1.0
+All income common-sample M1,CMR,1.0
+All income common-sample M1,TCD,1.0
+All income common-sample M1,COL,1.0
+All income common-sample M1,COM,1.0
+All income common-sample M1,COD,1.0
+All income common-sample M1,COG,1.0
+All income common-sample M1,CRI,1.0
+All income common-sample M1,CIV,1.0
+All income common-sample M1,HRV,1.0
+All income common-sample M1,DOM,1.0
+All income common-sample M1,ECU,1.0
+All income common-sample M1,EGY,1.0
+All income common-sample M1,SLV,1.0
+All income common-sample M1,SWZ,1.0
+All income common-sample M1,ETH,1.0
+All income common-sample M1,GAB,1.0
+All income common-sample M1,GMB,1.0
+All income common-sample M1,GEO,1.0
+All income common-sample M1,GHA,1.0
+All income common-sample M1,GTM,1.0
+All income common-sample M1,GIN,1.0
+All income common-sample M1,HND,1.0
+All income common-sample M1,IND,1.0
+All income common-sample M1,IDN,1.0
+All income common-sample M1,IRQ,1.0
+All income common-sample M1,JOR,1.0
+All income common-sample M1,KAZ,1.0
+All income common-sample M1,KEN,1.0
+All income common-sample M1,XKX,1.0
+All income common-sample M1,KGZ,1.0
+All income common-sample M1,LAO,1.0
+All income common-sample M1,LBN,1.0
+All income common-sample M1,LSO,1.0
+All income common-sample M1,LBR,1.0
+All income common-sample M1,MDG,1.0
+All income common-sample M1,MWI,1.0
+All income common-sample M1,MYS,1.0
+All income common-sample M1,MLI,1.0
+All income common-sample M1,MRT,1.0
+All income common-sample M1,MEX,1.0
+All income common-sample M1,MDA,1.0
+All income common-sample M1,MNG,1.0
+All income common-sample M1,MNE,1.0
+All income common-sample M1,MAR,1.0
+All income common-sample M1,MOZ,1.0
+All income common-sample M1,NAM,1.0
+All income common-sample M1,NPL,1.0
+All income common-sample M1,NIC,1.0
+All income common-sample M1,NER,1.0
+All income common-sample M1,NGA,1.0
+All income common-sample M1,MKD,1.0
+All income common-sample M1,PAK,1.0
+All income common-sample M1,PAN,1.0
+All income common-sample M1,PRY,1.0
+All income common-sample M1,PER,1.0
+All income common-sample M1,PHL,1.0
+All income common-sample M1,POL,1.0
+All income common-sample M1,ROU,1.0
+All income common-sample M1,SEN,1.0
+All income common-sample M1,SRB,1.0
+All income common-sample M1,SLE,1.0
+All income common-sample M1,ZAF,1.0
+All income common-sample M1,LKA,1.0
+All income common-sample M1,TJK,1.0
+All income common-sample M1,TZA,1.0
+All income common-sample M1,THA,1.0
+All income common-sample M1,TGO,1.0
+All income common-sample M1,TUN,1.0
+All income common-sample M1,TUR,1.0
+All income common-sample M1,UGA,1.0
+All income common-sample M1,UZB,1.0
+All income common-sample M1,VEN,1.0
+All income common-sample M1,VNM,1.0
+All income common-sample M1,PSE,1.0
+All income common-sample M1,ZMB,1.0
+All income common-sample M1,ZWE,1.0
+All income common-sample M2,ALB,1.0
+All income common-sample M2,ARG,1.0
+All income common-sample M2,ARM,1.0
+All income common-sample M2,AZE,1.0
+All income common-sample M2,BGD,1.0
+All income common-sample M2,BLZ,1.0
+All income common-sample M2,BEN,1.0
+All income common-sample M2,BOL,1.0
+All income common-sample M2,BIH,1.0
+All income common-sample M2,BWA,1.0
+All income common-sample M2,BRA,1.0
+All income common-sample M2,BGR,1.0
+All income common-sample M2,BFA,1.0
+All income common-sample M2,KHM,1.0
+All income common-sample M2,CMR,1.0
+All income common-sample M2,TCD,1.0
+All income common-sample M2,COL,1.0
+All income common-sample M2,COM,1.0
+All income common-sample M2,COD,1.0
+All income common-sample M2,COG,1.0
+All income common-sample M2,CRI,1.0
+All income common-sample M2,CIV,1.0
+All income common-sample M2,HRV,1.0
+All income common-sample M2,DOM,1.0
+All income common-sample M2,ECU,1.0
+All income common-sample M2,EGY,1.0
+All income common-sample M2,SLV,1.0
+All income common-sample M2,SWZ,1.0
+All income common-sample M2,ETH,1.0
+All income common-sample M2,GAB,1.0
+All income common-sample M2,GMB,1.0
+All income common-sample M2,GEO,1.0
+All income common-sample M2,GHA,1.0
+All income common-sample M2,GTM,1.0
+All income common-sample M2,GIN,1.0
+All income common-sample M2,HND,1.0
+All income common-sample M2,IND,1.0
+All income common-sample M2,IDN,1.0
+All income common-sample M2,IRQ,1.0
+All income common-sample M2,JOR,1.0
+All income common-sample M2,KAZ,1.0
+All income common-sample M2,KEN,1.0
+All income common-sample M2,XKX,1.0
+All income common-sample M2,KGZ,1.0
+All income common-sample M2,LAO,1.0
+All income common-sample M2,LBN,1.0
+All income common-sample M2,LSO,1.0
+All income common-sample M2,LBR,1.0
+All income common-sample M2,MDG,1.0
+All income common-sample M2,MWI,1.0
+All income common-sample M2,MYS,1.0
+All income common-sample M2,MLI,1.0
+All income common-sample M2,MRT,1.0
+All income common-sample M2,MEX,1.0
+All income common-sample M2,MDA,1.0
+All income common-sample M2,MNG,1.0
+All income common-sample M2,MNE,1.0
+All income common-sample M2,MAR,1.0
+All income common-sample M2,MOZ,1.0
+All income common-sample M2,NAM,1.0
+All income common-sample M2,NPL,1.0
+All income common-sample M2,NIC,1.0
+All income common-sample M2,NER,1.0
+All income common-sample M2,NGA,1.0
+All income common-sample M2,MKD,1.0
+All income common-sample M2,PAK,1.0
+All income common-sample M2,PAN,1.0
+All income common-sample M2,PRY,1.0
+All income common-sample M2,PER,1.0
+All income common-sample M2,PHL,1.0
+All income common-sample M2,POL,1.0
+All income common-sample M2,ROU,1.0
+All income common-sample M2,SEN,1.0
+All income common-sample M2,SRB,1.0
+All income common-sample M2,SLE,1.0
+All income common-sample M2,ZAF,1.0
+All income common-sample M2,LKA,1.0
+All income common-sample M2,TJK,1.0
+All income common-sample M2,TZA,1.0
+All income common-sample M2,THA,1.0
+All income common-sample M2,TGO,1.0
+All income common-sample M2,TUN,1.0
+All income common-sample M2,TUR,1.0
+All income common-sample M2,UGA,1.0
+All income common-sample M2,UZB,1.0
+All income common-sample M2,VEN,1.0
+All income common-sample M2,VNM,1.0
+All income common-sample M2,PSE,1.0
+All income common-sample M2,ZMB,1.0
+All income common-sample M2,ZWE,1.0
+All income common-sample M3,ALB,1.0
+All income common-sample M3,ARG,1.0
+All income common-sample M3,ARM,1.0
+All income common-sample M3,AZE,1.0
+All income common-sample M3,BGD,1.0
+All income common-sample M3,BLZ,1.0
+All income common-sample M3,BEN,1.0
+All income common-sample M3,BOL,1.0
+All income common-sample M3,BIH,1.0
+All income common-sample M3,BWA,1.0
+All income common-sample M3,BRA,1.0
+All income common-sample M3,BGR,1.0
+All income common-sample M3,BFA,1.0
+All income common-sample M3,KHM,1.0
+All income common-sample M3,CMR,1.0
+All income common-sample M3,TCD,1.0
+All income common-sample M3,COL,1.0
+All income common-sample M3,COM,1.0
+All income common-sample M3,COD,1.0
+All income common-sample M3,COG,1.0
+All income common-sample M3,CRI,1.0
+All income common-sample M3,CIV,1.0
+All income common-sample M3,HRV,1.0
+All income common-sample M3,DOM,1.0
+All income common-sample M3,ECU,1.0
+All income common-sample M3,EGY,1.0
+All income common-sample M3,SLV,1.0
+All income common-sample M3,SWZ,1.0
+All income common-sample M3,ETH,1.0
+All income common-sample M3,GAB,1.0
+All income common-sample M3,GMB,1.0
+All income common-sample M3,GEO,1.0
+All income common-sample M3,GHA,1.0
+All income common-sample M3,GTM,1.0
+All income common-sample M3,GIN,1.0
+All income common-sample M3,HND,1.0
+All income common-sample M3,IND,1.0
+All income common-sample M3,IDN,1.0
+All income common-sample M3,IRQ,1.0
+All income common-sample M3,JOR,1.0
+All income common-sample M3,KAZ,1.0
+All income common-sample M3,KEN,1.0
+All income common-sample M3,XKX,1.0
+All income common-sample M3,KGZ,1.0
+All income common-sample M3,LAO,1.0
+All income common-sample M3,LBN,1.0
+All income common-sample M3,LSO,1.0
+All income common-sample M3,LBR,1.0
+All income common-sample M3,MDG,1.0
+All income common-sample M3,MWI,1.0
+All income common-sample M3,MYS,1.0
+All income common-sample M3,MLI,1.0
+All income common-sample M3,MRT,1.0
+All income common-sample M3,MEX,1.0
+All income common-sample M3,MDA,1.0
+All income common-sample M3,MNG,1.0
+All income common-sample M3,MNE,1.0
+All income common-sample M3,MAR,1.0
+All income common-sample M3,MOZ,1.0
+All income common-sample M3,NAM,1.0
+All income common-sample M3,NPL,1.0
+All income common-sample M3,NIC,1.0
+All income common-sample M3,NER,1.0
+All income common-sample M3,NGA,1.0
+All income common-sample M3,MKD,1.0
+All income common-sample M3,PAK,1.0
+All income common-sample M3,PAN,1.0
+All income common-sample M3,PRY,1.0
+All income common-sample M3,PER,1.0
+All income common-sample M3,PHL,1.0
+All income common-sample M3,POL,1.0
+All income common-sample M3,ROU,1.0
+All income common-sample M3,SEN,1.0
+All income common-sample M3,SRB,1.0
+All income common-sample M3,SLE,1.0
+All income common-sample M3,ZAF,1.0
+All income common-sample M3,LKA,1.0
+All income common-sample M3,TJK,1.0
+All income common-sample M3,TZA,1.0
+All income common-sample M3,THA,1.0
+All income common-sample M3,TGO,1.0
+All income common-sample M3,TUN,1.0
+All income common-sample M3,TUR,1.0
+All income common-sample M3,UGA,1.0
+All income common-sample M3,UZB,1.0
+All income common-sample M3,VEN,1.0
+All income common-sample M3,VNM,1.0
+All income common-sample M3,PSE,1.0
+All income common-sample M3,ZMB,1.0
+All income common-sample M3,ZWE,1.0
+All income common-sample M4,ALB,1.0
+All income common-sample M4,ARG,1.0
+All income common-sample M4,ARM,1.0
+All income common-sample M4,AZE,1.0
+All income common-sample M4,BGD,1.0
+All income common-sample M4,BLZ,1.0
+All income common-sample M4,BEN,1.0
+All income common-sample M4,BOL,1.0
+All income common-sample M4,BIH,1.0
+All income common-sample M4,BWA,1.0
+All income common-sample M4,BRA,1.0
+All income common-sample M4,BGR,1.0
+All income common-sample M4,BFA,1.0
+All income common-sample M4,KHM,1.0
+All income common-sample M4,CMR,1.0
+All income common-sample M4,TCD,1.0
+All income common-sample M4,COL,1.0
+All income common-sample M4,COM,1.0
+All income common-sample M4,COD,1.0
+All income common-sample M4,COG,1.0
+All income common-sample M4,CRI,1.0
+All income common-sample M4,CIV,1.0
+All income common-sample M4,HRV,1.0
+All income common-sample M4,DOM,1.0
+All income common-sample M4,ECU,1.0
+All income common-sample M4,EGY,1.0
+All income common-sample M4,SLV,1.0
+All income common-sample M4,SWZ,1.0
+All income common-sample M4,ETH,1.0
+All income common-sample M4,GAB,1.0
+All income common-sample M4,GMB,1.0
+All income common-sample M4,GEO,1.0
+All income common-sample M4,GHA,1.0
+All income common-sample M4,GTM,1.0
+All income common-sample M4,GIN,1.0
+All income common-sample M4,HND,1.0
+All income common-sample M4,IND,1.0
+All income common-sample M4,IDN,1.0
+All income common-sample M4,IRQ,1.0
+All income common-sample M4,JOR,1.0
+All income common-sample M4,KAZ,1.0
+All income common-sample M4,KEN,1.0
+All income common-sample M4,XKX,1.0
+All income common-sample M4,KGZ,1.0
+All income common-sample M4,LAO,1.0
+All income common-sample M4,LBN,1.0
+All income common-sample M4,LSO,1.0
+All income common-sample M4,LBR,1.0
+All income common-sample M4,MDG,1.0
+All income common-sample M4,MWI,1.0
+All income common-sample M4,MYS,1.0
+All income common-sample M4,MLI,1.0
+All income common-sample M4,MRT,1.0
+All income common-sample M4,MEX,1.0
+All income common-sample M4,MDA,1.0
+All income common-sample M4,MNG,1.0
+All income common-sample M4,MNE,1.0
+All income common-sample M4,MAR,1.0
+All income common-sample M4,MOZ,1.0
+All income common-sample M4,NAM,1.0
+All income common-sample M4,NPL,1.0
+All income common-sample M4,NIC,1.0
+All income common-sample M4,NER,1.0
+All income common-sample M4,NGA,1.0
+All income common-sample M4,MKD,1.0
+All income common-sample M4,PAK,1.0
+All income common-sample M4,PAN,1.0
+All income common-sample M4,PRY,1.0
+All income common-sample M4,PER,1.0
+All income common-sample M4,PHL,1.0
+All income common-sample M4,POL,1.0
+All income common-sample M4,ROU,1.0
+All income common-sample M4,SEN,1.0
+All income common-sample M4,SRB,1.0
+All income common-sample M4,SLE,1.0
+All income common-sample M4,ZAF,1.0
+All income common-sample M4,LKA,1.0
+All income common-sample M4,TJK,1.0
+All income common-sample M4,TZA,1.0
+All income common-sample M4,THA,1.0
+All income common-sample M4,TGO,1.0
+All income common-sample M4,TUN,1.0
+All income common-sample M4,TUR,1.0
+All income common-sample M4,UGA,1.0
+All income common-sample M4,UZB,1.0
+All income common-sample M4,VEN,1.0
+All income common-sample M4,VNM,1.0
+All income common-sample M4,PSE,1.0
+All income common-sample M4,ZMB,1.0
+All income common-sample M4,ZWE,1.0
+Regional M1,ALB,1.0
+Regional M1,DZA,1.0
+Regional M1,ARG,1.0
+Regional M1,ARM,1.0
+Regional M1,AZE,1.0
+Regional M1,BGD,1.0
+Regional M1,BLZ,1.0
+Regional M1,BEN,1.0
+Regional M1,BOL,1.0
+Regional M1,BIH,1.0
+Regional M1,BWA,1.0
+Regional M1,BRA,1.0
+Regional M1,BGR,1.0
+Regional M1,BFA,1.0
+Regional M1,KHM,1.0
+Regional M1,CMR,1.0
+Regional M1,TCD,1.0
+Regional M1,CHN,1.0
+Regional M1,COL,1.0
+Regional M1,COM,1.0
+Regional M1,COD,1.0
+Regional M1,COG,1.0
+Regional M1,CRI,1.0
+Regional M1,CIV,1.0
+Regional M1,DOM,1.0
+Regional M1,ECU,1.0
+Regional M1,EGY,1.0
+Regional M1,SLV,1.0
+Regional M1,SWZ,1.0
+Regional M1,ETH,1.0
+Regional M1,GAB,1.0
+Regional M1,GMB,1.0
+Regional M1,GEO,1.0
+Regional M1,GHA,1.0
+Regional M1,GTM,1.0
+Regional M1,GIN,1.0
+Regional M1,HND,1.0
+Regional M1,IND,1.0
+Regional M1,IDN,1.0
+Regional M1,IRN,1.0
+Regional M1,IRQ,1.0
+Regional M1,JOR,1.0
+Regional M1,KAZ,1.0
+Regional M1,KEN,1.0
+Regional M1,XKX,1.0
+Regional M1,KGZ,1.0
+Regional M1,LAO,1.0
+Regional M1,LBN,1.0
+Regional M1,LSO,1.0
+Regional M1,LBR,1.0
+Regional M1,LBY,1.0
+Regional M1,MDG,1.0
+Regional M1,MWI,1.0
+Regional M1,MYS,1.0
+Regional M1,MLI,1.0
+Regional M1,MRT,1.0
+Regional M1,MUS,1.0
+Regional M1,MEX,1.0
+Regional M1,MDA,1.0
+Regional M1,MNG,1.0
+Regional M1,MNE,1.0
+Regional M1,MAR,1.0
+Regional M1,MOZ,1.0
+Regional M1,NAM,1.0
+Regional M1,NPL,1.0
+Regional M1,NIC,1.0
+Regional M1,NER,1.0
+Regional M1,NGA,1.0
+Regional M1,MKD,1.0
+Regional M1,PAK,1.0
+Regional M1,PRY,1.0
+Regional M1,PER,1.0
+Regional M1,PHL,1.0
+Regional M1,SEN,1.0
+Regional M1,SRB,1.0
+Regional M1,SLE,1.0
+Regional M1,ZAF,1.0
+Regional M1,LKA,1.0
+Regional M1,TJK,1.0
+Regional M1,TZA,1.0
+Regional M1,THA,1.0
+Regional M1,TGO,1.0
+Regional M1,TUN,1.0
+Regional M1,TUR,1.0
+Regional M1,UGA,1.0
+Regional M1,UKR,1.0
+Regional M1,UZB,1.0
+Regional M1,VEN,1.0
+Regional M1,VNM,1.0
+Regional M1,PSE,1.0
+Regional M1,ZMB,1.0
+Regional M1,ZWE,1.0
+Regional M1 omit flagged,ALB,1.0
+Regional M1 omit flagged,DZA,1.0
+Regional M1 omit flagged,ARG,1.0
+Regional M1 omit flagged,ARM,1.0
+Regional M1 omit flagged,AZE,1.0
+Regional M1 omit flagged,BLZ,1.0
+Regional M1 omit flagged,BEN,1.0
+Regional M1 omit flagged,BOL,1.0
+Regional M1 omit flagged,BIH,1.0
+Regional M1 omit flagged,BWA,1.0
+Regional M1 omit flagged,BRA,1.0
+Regional M1 omit flagged,BGR,1.0
+Regional M1 omit flagged,BFA,1.0
+Regional M1 omit flagged,CMR,1.0
+Regional M1 omit flagged,TCD,1.0
+Regional M1 omit flagged,COL,1.0
+Regional M1 omit flagged,COM,1.0
+Regional M1 omit flagged,COD,1.0
+Regional M1 omit flagged,COG,1.0
+Regional M1 omit flagged,CRI,1.0
+Regional M1 omit flagged,CIV,1.0
+Regional M1 omit flagged,DOM,1.0
+Regional M1 omit flagged,ECU,1.0
+Regional M1 omit flagged,EGY,1.0
+Regional M1 omit flagged,SLV,1.0
+Regional M1 omit flagged,SWZ,1.0
+Regional M1 omit flagged,ETH,1.0
+Regional M1 omit flagged,GAB,1.0
+Regional M1 omit flagged,GMB,1.0
+Regional M1 omit flagged,GEO,1.0
+Regional M1 omit flagged,GHA,1.0
+Regional M1 omit flagged,GTM,1.0
+Regional M1 omit flagged,GIN,1.0
+Regional M1 omit flagged,HND,1.0
+Regional M1 omit flagged,IRQ,1.0
+Regional M1 omit flagged,JOR,1.0
+Regional M1 omit flagged,KAZ,1.0
+Regional M1 omit flagged,KEN,1.0
+Regional M1 omit flagged,XKX,1.0
+Regional M1 omit flagged,KGZ,1.0
+Regional M1 omit flagged,LBN,1.0
+Regional M1 omit flagged,LSO,1.0
+Regional M1 omit flagged,LBR,1.0
+Regional M1 omit flagged,MDG,1.0
+Regional M1 omit flagged,MWI,1.0
+Regional M1 omit flagged,MLI,1.0
+Regional M1 omit flagged,MRT,1.0
+Regional M1 omit flagged,MUS,1.0
+Regional M1 omit flagged,MEX,1.0
+Regional M1 omit flagged,MNE,1.0
+Regional M1 omit flagged,MAR,1.0
+Regional M1 omit flagged,MOZ,1.0
+Regional M1 omit flagged,NAM,1.0
+Regional M1 omit flagged,NIC,1.0
+Regional M1 omit flagged,NER,1.0
+Regional M1 omit flagged,NGA,1.0
+Regional M1 omit flagged,MKD,1.0
+Regional M1 omit flagged,PRY,1.0
+Regional M1 omit flagged,PER,1.0
+Regional M1 omit flagged,PHL,1.0
+Regional M1 omit flagged,SEN,1.0
+Regional M1 omit flagged,SRB,1.0
+Regional M1 omit flagged,SLE,1.0
+Regional M1 omit flagged,ZAF,1.0
+Regional M1 omit flagged,TJK,1.0
+Regional M1 omit flagged,TZA,1.0
+Regional M1 omit flagged,THA,1.0
+Regional M1 omit flagged,TGO,1.0
+Regional M1 omit flagged,TUN,1.0
+Regional M1 omit flagged,TUR,1.0
+Regional M1 omit flagged,UGA,1.0
+Regional M1 omit flagged,UKR,1.0
+Regional M1 omit flagged,UZB,1.0
+Regional M1 omit flagged,VEN,1.0
+Regional M1 omit flagged,VNM,1.0
+Regional M1 omit flagged,PSE,1.0
+Regional M1 omit flagged,ZMB,1.0
+Regional M1 omit flagged,ZWE,1.0
+Regional M1 precision WLS,ALB,6506.456520309877
+Regional M1 precision WLS,DZA,7362.5126163448585
+Regional M1 precision WLS,ARG,7632.398933365116
+Regional M1 precision WLS,ARM,17057.065568386282
+Regional M1 precision WLS,AZE,7157.982494659964
+Regional M1 precision WLS,BGD,8265.736169404123
+Regional M1 precision WLS,BLZ,2300.133179464317
+Regional M1 precision WLS,BEN,10132.941784801615
+Regional M1 precision WLS,BOL,5618.45435782542
+Regional M1 precision WLS,BIH,4539.1392412815585
+Regional M1 precision WLS,BWA,15892.7966455901
+Regional M1 precision WLS,BRA,4803.977724449637
+Regional M1 precision WLS,BGR,6033.627663585318
+Regional M1 precision WLS,BFA,8001.1950963847385
+Regional M1 precision WLS,KHM,6525.64837176608
+Regional M1 precision WLS,CMR,13607.01922761779
+Regional M1 precision WLS,TCD,9429.122099513359
+Regional M1 precision WLS,CHN,11002.007478364972
+Regional M1 precision WLS,COL,5041.223834351163
+Regional M1 precision WLS,COM,8397.150625777515
+Regional M1 precision WLS,COD,5064.46810370201
+Regional M1 precision WLS,COG,6097.29597644496
+Regional M1 precision WLS,CRI,5594.147969070719
+Regional M1 precision WLS,CIV,12339.610972389917
+Regional M1 precision WLS,DOM,5836.106607607928
+Regional M1 precision WLS,ECU,4231.52716877357
+Regional M1 precision WLS,EGY,18245.97604576794
+Regional M1 precision WLS,SLV,5580.240211034482
+Regional M1 precision WLS,SWZ,11514.97263616932
+Regional M1 precision WLS,ETH,10589.918156782709
+Regional M1 precision WLS,GAB,6367.73338702761
+Regional M1 precision WLS,GMB,9487.556568218779
+Regional M1 precision WLS,GEO,11959.84727408193
+Regional M1 precision WLS,GHA,6280.869823360647
+Regional M1 precision WLS,GTM,6714.254761663429
+Regional M1 precision WLS,GIN,3959.3479104996077
+Regional M1 precision WLS,HND,6369.164811243374
+Regional M1 precision WLS,IND,20268.345465134116
+Regional M1 precision WLS,IDN,5277.513576956661
+Regional M1 precision WLS,IRN,4370.079298584614
+Regional M1 precision WLS,IRQ,6605.1497580819405
+Regional M1 precision WLS,JOR,15607.511209855937
+Regional M1 precision WLS,KAZ,6394.060550409439
+Regional M1 precision WLS,KEN,9436.650319063452
+Regional M1 precision WLS,XKX,6532.838676781336
+Regional M1 precision WLS,KGZ,13028.511627183269
+Regional M1 precision WLS,LAO,5570.431771808557
+Regional M1 precision WLS,LBN,9011.114338654812
+Regional M1 precision WLS,LSO,14468.814708017753
+Regional M1 precision WLS,LBR,11160.633129128915
+Regional M1 precision WLS,LBY,4273.699019138623
+Regional M1 precision WLS,MDG,6625.805323727298
+Regional M1 precision WLS,MWI,11838.04638699354
+Regional M1 precision WLS,MYS,4901.919680231576
+Regional M1 precision WLS,MLI,9325.79985450184
+Regional M1 precision WLS,MRT,5226.000084583398
+Regional M1 precision WLS,MUS,6951.370873217975
+Regional M1 precision WLS,MEX,5841.369801073167
+Regional M1 precision WLS,MDA,5010.560561159029
+Regional M1 precision WLS,MNG,13078.58081342487
+Regional M1 precision WLS,MNE,5471.3324736936775
+Regional M1 precision WLS,MAR,12379.147512872256
+Regional M1 precision WLS,MOZ,13502.796710897714
+Regional M1 precision WLS,NAM,6747.972173173704
+Regional M1 precision WLS,NPL,7064.181142685571
+Regional M1 precision WLS,NIC,3388.8850314608612
+Regional M1 precision WLS,NER,86139.20072362306
+Regional M1 precision WLS,NGA,5631.342499179754
+Regional M1 precision WLS,MKD,6181.2467838615585
+Regional M1 precision WLS,PAK,11447.244727478677
+Regional M1 precision WLS,PRY,11426.59144680639
+Regional M1 precision WLS,PER,5040.0161156955255
+Regional M1 precision WLS,PHL,5448.43745367016
+Regional M1 precision WLS,SEN,23947.127677336794
+Regional M1 precision WLS,SRB,5601.396737252604
+Regional M1 precision WLS,SLE,12870.18857419524
+Regional M1 precision WLS,ZAF,8124.339862384299
+Regional M1 precision WLS,LKA,11633.15038208665
+Regional M1 precision WLS,TJK,12345.056531394874
+Regional M1 precision WLS,TZA,5672.938117763436
+Regional M1 precision WLS,THA,4262.432709702011
+Regional M1 precision WLS,TGO,3311.2917109905675
+Regional M1 precision WLS,TUN,7647.156199861378
+Regional M1 precision WLS,TUR,4591.959098011947
+Regional M1 precision WLS,UGA,8945.604675563294
+Regional M1 precision WLS,UKR,3516.286829934401
+Regional M1 precision WLS,UZB,9549.894268098598
+Regional M1 precision WLS,VEN,7661.1654479166
+Regional M1 precision WLS,VNM,5089.070808893742
+Regional M1 precision WLS,PSE,12728.01013431463
+Regional M1 precision WLS,ZMB,8333.335937448013
+Regional M1 precision WLS,ZWE,16345.482084490852
+Regional M1 adult population WLS,ALB,2278004.0
+Regional M1 adult population WLS,DZA,32019804.0
+Regional M1 adult population WLS,ARG,35433130.0
+Regional M1 adult population WLS,ARM,2406318.0
+Regional M1 adult population WLS,AZE,7885113.0
+Regional M1 adult population WLS,BGD,122837439.0
+Regional M1 adult population WLS,BLZ,300138.0
+Regional M1 adult population WLS,BEN,8207504.0
+Regional M1 adult population WLS,BOL,8553476.0
+Regional M1 adult population WLS,BIH,2764009.0
+Regional M1 adult population WLS,BWA,1679590.0
+Regional M1 adult population WLS,BRA,169047814.0
+Regional M1 adult population WLS,BGR,5509377.0
+Regional M1 adult population WLS,BFA,13262560.0
+Regional M1 adult population WLS,KHM,12177453.0
+Regional M1 adult population WLS,CMR,16524096.0
+Regional M1 adult population WLS,TCD,10289880.0
+Regional M1 adult population WLS,CHN,1176678702.0
+Regional M1 adult population WLS,COL,41544122.0
+Regional M1 adult population WLS,COM,532331.0
+Regional M1 adult population WLS,COD,57033055.0
+Regional M1 adult population WLS,COG,3655093.0
+Regional M1 adult population WLS,CRI,4118576.0
+Regional M1 adult population WLS,CIV,18301587.0
+Regional M1 adult population WLS,DOM,8281568.0
+Regional M1 adult population WLS,ECU,13484219.0
+Regional M1 adult population WLS,EGY,77385958.0
+Regional M1 adult population WLS,SLV,4718943.0
+Regional M1 adult population WLS,SWZ,816208.0
+Regional M1 adult population WLS,ETH,78031387.0
+Regional M1 adult population WLS,GAB,1573811.0
+Regional M1 adult population WLS,GMB,1598990.0
+Regional M1 adult population WLS,GEO,2933716.0
+Regional M1 adult population WLS,GHA,21563813.0
+Regional M1 adult population WLS,GTM,12299923.0
+Regional M1 adult population WLS,GIN,8464230.0
+Regional M1 adult population WLS,HND,7345357.0
+Regional M1 adult population WLS,IND,1077731602.0
+Regional M1 adult population WLS,IDN,211076339.0
+Regional M1 adult population WLS,IRN,69914781.0
+Regional M1 adult population WLS,IRQ,28355455.0
+Regional M1 adult population WLS,JOR,7867178.0
+Regional M1 adult population WLS,KAZ,14324777.0
+Regional M1 adult population WLS,KEN,34616135.0
+Regional M1 adult population WLS,XKX,1382360.0
+Regional M1 adult population WLS,KGZ,4780143.0
+Regional M1 adult population WLS,LAO,5322750.0
+Regional M1 adult population WLS,LBN,4231057.0
+Regional M1 adult population WLS,LSO,1504222.0
+Regional M1 adult population WLS,LBR,3295997.0
+Regional M1 adult population WLS,LBY,5262910.0
+Regional M1 adult population WLS,MDG,18851036.0
+Regional M1 adult population WLS,MWI,12384937.0
+Regional M1 adult population WLS,MYS,27297352.0
+Regional M1 adult population WLS,MLI,12725942.0
+Regional M1 adult population WLS,MRT,2860979.0
+Regional M1 adult population WLS,MUS,1070318.0
+Regional M1 adult population WLS,MEX,97411242.0
+Regional M1 adult population WLS,MDA,1966418.0
+Regional M1 adult population WLS,MNG,2344987.0
+Regional M1 adult population WLS,MNE,503215.0
+Regional M1 adult population WLS,MAR,27893979.0
+Regional M1 adult population WLS,MOZ,18581790.0
+Regional M1 adult population WLS,NAM,1858089.0
+Regional M1 adult population WLS,NPL,21168213.0
+Regional M1 adult population WLS,NIC,4830854.0
+Regional M1 adult population WLS,NER,13873697.0
+Regional M1 adult population WLS,NGA,133329232.0
+Regional M1 adult population WLS,MKD,1515847.0
+Regional M1 adult population WLS,PAK,155833628.0
+Regional M1 adult population WLS,PRY,4874331.0
+Regional M1 adult population WLS,PER,25601447.0
+Regional M1 adult population WLS,PHL,82023644.0
+Regional M1 adult population WLS,SEN,11094279.0
+Regional M1 adult population WLS,SRB,5672737.0
+Regional M1 adult population WLS,SLE,5200533.0
+Regional M1 adult population WLS,ZAF,46723498.0
+Regional M1 adult population WLS,LKA,17109247.0
+Regional M1 adult population WLS,TJK,6596875.0
+Regional M1 adult population WLS,TZA,38155970.0
+Regional M1 adult population WLS,THA,60882768.0
+Regional M1 adult population WLS,TGO,5593530.0
+Regional M1 adult population WLS,TUN,9219268.0
+Regional M1 adult population WLS,TUR,66691005.0
+Regional M1 adult population WLS,UGA,27277834.0
+Regional M1 adult population WLS,UKR,32338724.0
+Regional M1 adult population WLS,UZB,24646062.0
+Regional M1 adult population WLS,VEN,20899114.0
+Regional M1 adult population WLS,VNM,76663207.0
+Regional M1 adult population WLS,PSE,3183655.0
+Regional M1 adult population WLS,ZMB,12029200.0
+Regional M1 adult population WLS,ZWE,9588258.0
+Regional M2,ALB,1.0
+Regional M2,DZA,1.0
+Regional M2,ARG,1.0
+Regional M2,ARM,1.0
+Regional M2,AZE,1.0
+Regional M2,BGD,1.0
+Regional M2,BLZ,1.0
+Regional M2,BEN,1.0
+Regional M2,BOL,1.0
+Regional M2,BIH,1.0
+Regional M2,BWA,1.0
+Regional M2,BRA,1.0
+Regional M2,BGR,1.0
+Regional M2,BFA,1.0
+Regional M2,KHM,1.0
+Regional M2,CMR,1.0
+Regional M2,TCD,1.0
+Regional M2,CHN,1.0
+Regional M2,COL,1.0
+Regional M2,COM,1.0
+Regional M2,COD,1.0
+Regional M2,COG,1.0
+Regional M2,CRI,1.0
+Regional M2,CIV,1.0
+Regional M2,DOM,1.0
+Regional M2,ECU,1.0
+Regional M2,EGY,1.0
+Regional M2,SLV,1.0
+Regional M2,SWZ,1.0
+Regional M2,ETH,1.0
+Regional M2,GAB,1.0
+Regional M2,GMB,1.0
+Regional M2,GEO,1.0
+Regional M2,GHA,1.0
+Regional M2,GTM,1.0
+Regional M2,GIN,1.0
+Regional M2,HND,1.0
+Regional M2,IND,1.0
+Regional M2,IDN,1.0
+Regional M2,IRN,1.0
+Regional M2,IRQ,1.0
+Regional M2,JOR,1.0
+Regional M2,KAZ,1.0
+Regional M2,KEN,1.0
+Regional M2,XKX,1.0
+Regional M2,KGZ,1.0
+Regional M2,LAO,1.0
+Regional M2,LBN,1.0
+Regional M2,LSO,1.0
+Regional M2,LBR,1.0
+Regional M2,LBY,1.0
+Regional M2,MDG,1.0
+Regional M2,MWI,1.0
+Regional M2,MYS,1.0
+Regional M2,MLI,1.0
+Regional M2,MRT,1.0
+Regional M2,MUS,1.0
+Regional M2,MEX,1.0
+Regional M2,MDA,1.0
+Regional M2,MNG,1.0
+Regional M2,MNE,1.0
+Regional M2,MAR,1.0
+Regional M2,MOZ,1.0
+Regional M2,NAM,1.0
+Regional M2,NPL,1.0
+Regional M2,NIC,1.0
+Regional M2,NER,1.0
+Regional M2,NGA,1.0
+Regional M2,MKD,1.0
+Regional M2,PAK,1.0
+Regional M2,PRY,1.0
+Regional M2,PER,1.0
+Regional M2,PHL,1.0
+Regional M2,SEN,1.0
+Regional M2,SRB,1.0
+Regional M2,SLE,1.0
+Regional M2,ZAF,1.0
+Regional M2,LKA,1.0
+Regional M2,TJK,1.0
+Regional M2,TZA,1.0
+Regional M2,THA,1.0
+Regional M2,TGO,1.0
+Regional M2,TUN,1.0
+Regional M2,TUR,1.0
+Regional M2,UGA,1.0
+Regional M2,UKR,1.0
+Regional M2,UZB,1.0
+Regional M2,VEN,1.0
+Regional M2,VNM,1.0
+Regional M2,PSE,1.0
+Regional M2,ZMB,1.0
+Regional M2,ZWE,1.0
+Regional M2 omit flagged,ALB,1.0
+Regional M2 omit flagged,DZA,1.0
+Regional M2 omit flagged,ARG,1.0
+Regional M2 omit flagged,AZE,1.0
+Regional M2 omit flagged,BLZ,1.0
+Regional M2 omit flagged,BEN,1.0
+Regional M2 omit flagged,BOL,1.0
+Regional M2 omit flagged,BIH,1.0
+Regional M2 omit flagged,BWA,1.0
+Regional M2 omit flagged,BRA,1.0
+Regional M2 omit flagged,BGR,1.0
+Regional M2 omit flagged,BFA,1.0
+Regional M2 omit flagged,KHM,1.0
+Regional M2 omit flagged,CMR,1.0
+Regional M2 omit flagged,TCD,1.0
+Regional M2 omit flagged,COL,1.0
+Regional M2 omit flagged,COM,1.0
+Regional M2 omit flagged,COD,1.0
+Regional M2 omit flagged,COG,1.0
+Regional M2 omit flagged,CRI,1.0
+Regional M2 omit flagged,CIV,1.0
+Regional M2 omit flagged,DOM,1.0
+Regional M2 omit flagged,ECU,1.0
+Regional M2 omit flagged,EGY,1.0
+Regional M2 omit flagged,SLV,1.0
+Regional M2 omit flagged,SWZ,1.0
+Regional M2 omit flagged,ETH,1.0
+Regional M2 omit flagged,GAB,1.0
+Regional M2 omit flagged,GMB,1.0
+Regional M2 omit flagged,GEO,1.0
+Regional M2 omit flagged,GHA,1.0
+Regional M2 omit flagged,GTM,1.0
+Regional M2 omit flagged,GIN,1.0
+Regional M2 omit flagged,HND,1.0
+Regional M2 omit flagged,IRQ,1.0
+Regional M2 omit flagged,JOR,1.0
+Regional M2 omit flagged,KAZ,1.0
+Regional M2 omit flagged,KEN,1.0
+Regional M2 omit flagged,XKX,1.0
+Regional M2 omit flagged,KGZ,1.0
+Regional M2 omit flagged,LAO,1.0
+Regional M2 omit flagged,LBN,1.0
+Regional M2 omit flagged,LSO,1.0
+Regional M2 omit flagged,LBR,1.0
+Regional M2 omit flagged,MDG,1.0
+Regional M2 omit flagged,MWI,1.0
+Regional M2 omit flagged,MYS,1.0
+Regional M2 omit flagged,MLI,1.0
+Regional M2 omit flagged,MRT,1.0
+Regional M2 omit flagged,MUS,1.0
+Regional M2 omit flagged,MEX,1.0
+Regional M2 omit flagged,MDA,1.0
+Regional M2 omit flagged,MNE,1.0
+Regional M2 omit flagged,MAR,1.0
+Regional M2 omit flagged,MOZ,1.0
+Regional M2 omit flagged,NAM,1.0
+Regional M2 omit flagged,NIC,1.0
+Regional M2 omit flagged,NER,1.0
+Regional M2 omit flagged,NGA,1.0
+Regional M2 omit flagged,MKD,1.0
+Regional M2 omit flagged,PRY,1.0
+Regional M2 omit flagged,PER,1.0
+Regional M2 omit flagged,SEN,1.0
+Regional M2 omit flagged,SRB,1.0
+Regional M2 omit flagged,SLE,1.0
+Regional M2 omit flagged,ZAF,1.0
+Regional M2 omit flagged,TJK,1.0
+Regional M2 omit flagged,TZA,1.0
+Regional M2 omit flagged,THA,1.0
+Regional M2 omit flagged,TGO,1.0
+Regional M2 omit flagged,TUN,1.0
+Regional M2 omit flagged,TUR,1.0
+Regional M2 omit flagged,UGA,1.0
+Regional M2 omit flagged,UKR,1.0
+Regional M2 omit flagged,UZB,1.0
+Regional M2 omit flagged,VEN,1.0
+Regional M2 omit flagged,VNM,1.0
+Regional M2 omit flagged,PSE,1.0
+Regional M2 omit flagged,ZMB,1.0
+Regional M2 omit flagged,ZWE,1.0
+Regional M2 precision WLS,ALB,6506.456520309877
+Regional M2 precision WLS,DZA,7362.5126163448585
+Regional M2 precision WLS,ARG,7632.398933365116
+Regional M2 precision WLS,ARM,17057.065568386282
+Regional M2 precision WLS,AZE,7157.982494659964
+Regional M2 precision WLS,BGD,8265.736169404123
+Regional M2 precision WLS,BLZ,2300.133179464317
+Regional M2 precision WLS,BEN,10132.941784801615
+Regional M2 precision WLS,BOL,5618.45435782542
+Regional M2 precision WLS,BIH,4539.1392412815585
+Regional M2 precision WLS,BWA,15892.7966455901
+Regional M2 precision WLS,BRA,4803.977724449637
+Regional M2 precision WLS,BGR,6033.627663585318
+Regional M2 precision WLS,BFA,8001.1950963847385
+Regional M2 precision WLS,KHM,6525.64837176608
+Regional M2 precision WLS,CMR,13607.01922761779
+Regional M2 precision WLS,TCD,9429.122099513359
+Regional M2 precision WLS,CHN,11002.007478364972
+Regional M2 precision WLS,COL,5041.223834351163
+Regional M2 precision WLS,COM,8397.150625777515
+Regional M2 precision WLS,COD,5064.46810370201
+Regional M2 precision WLS,COG,6097.29597644496
+Regional M2 precision WLS,CRI,5594.147969070719
+Regional M2 precision WLS,CIV,12339.610972389917
+Regional M2 precision WLS,DOM,5836.106607607928
+Regional M2 precision WLS,ECU,4231.52716877357
+Regional M2 precision WLS,EGY,18245.97604576794
+Regional M2 precision WLS,SLV,5580.240211034482
+Regional M2 precision WLS,SWZ,11514.97263616932
+Regional M2 precision WLS,ETH,10589.918156782709
+Regional M2 precision WLS,GAB,6367.73338702761
+Regional M2 precision WLS,GMB,9487.556568218779
+Regional M2 precision WLS,GEO,11959.84727408193
+Regional M2 precision WLS,GHA,6280.869823360647
+Regional M2 precision WLS,GTM,6714.254761663429
+Regional M2 precision WLS,GIN,3959.3479104996077
+Regional M2 precision WLS,HND,6369.164811243374
+Regional M2 precision WLS,IND,20268.345465134116
+Regional M2 precision WLS,IDN,5277.513576956661
+Regional M2 precision WLS,IRN,4370.079298584614
+Regional M2 precision WLS,IRQ,6605.1497580819405
+Regional M2 precision WLS,JOR,15607.511209855937
+Regional M2 precision WLS,KAZ,6394.060550409439
+Regional M2 precision WLS,KEN,9436.650319063452
+Regional M2 precision WLS,XKX,6532.838676781336
+Regional M2 precision WLS,KGZ,13028.511627183269
+Regional M2 precision WLS,LAO,5570.431771808557
+Regional M2 precision WLS,LBN,9011.114338654812
+Regional M2 precision WLS,LSO,14468.814708017753
+Regional M2 precision WLS,LBR,11160.633129128915
+Regional M2 precision WLS,LBY,4273.699019138623
+Regional M2 precision WLS,MDG,6625.805323727298
+Regional M2 precision WLS,MWI,11838.04638699354
+Regional M2 precision WLS,MYS,4901.919680231576
+Regional M2 precision WLS,MLI,9325.79985450184
+Regional M2 precision WLS,MRT,5226.000084583398
+Regional M2 precision WLS,MUS,6951.370873217975
+Regional M2 precision WLS,MEX,5841.369801073167
+Regional M2 precision WLS,MDA,5010.560561159029
+Regional M2 precision WLS,MNG,13078.58081342487
+Regional M2 precision WLS,MNE,5471.3324736936775
+Regional M2 precision WLS,MAR,12379.147512872256
+Regional M2 precision WLS,MOZ,13502.796710897714
+Regional M2 precision WLS,NAM,6747.972173173704
+Regional M2 precision WLS,NPL,7064.181142685571
+Regional M2 precision WLS,NIC,3388.8850314608612
+Regional M2 precision WLS,NER,86139.20072362306
+Regional M2 precision WLS,NGA,5631.342499179754
+Regional M2 precision WLS,MKD,6181.2467838615585
+Regional M2 precision WLS,PAK,11447.244727478677
+Regional M2 precision WLS,PRY,11426.59144680639
+Regional M2 precision WLS,PER,5040.0161156955255
+Regional M2 precision WLS,PHL,5448.43745367016
+Regional M2 precision WLS,SEN,23947.127677336794
+Regional M2 precision WLS,SRB,5601.396737252604
+Regional M2 precision WLS,SLE,12870.18857419524
+Regional M2 precision WLS,ZAF,8124.339862384299
+Regional M2 precision WLS,LKA,11633.15038208665
+Regional M2 precision WLS,TJK,12345.056531394874
+Regional M2 precision WLS,TZA,5672.938117763436
+Regional M2 precision WLS,THA,4262.432709702011
+Regional M2 precision WLS,TGO,3311.2917109905675
+Regional M2 precision WLS,TUN,7647.156199861378
+Regional M2 precision WLS,TUR,4591.959098011947
+Regional M2 precision WLS,UGA,8945.604675563294
+Regional M2 precision WLS,UKR,3516.286829934401
+Regional M2 precision WLS,UZB,9549.894268098598
+Regional M2 precision WLS,VEN,7661.1654479166
+Regional M2 precision WLS,VNM,5089.070808893742
+Regional M2 precision WLS,PSE,12728.01013431463
+Regional M2 precision WLS,ZMB,8333.335937448013
+Regional M2 precision WLS,ZWE,16345.482084490852
+Regional M2 adult population WLS,ALB,2278004.0
+Regional M2 adult population WLS,DZA,32019804.0
+Regional M2 adult population WLS,ARG,35433130.0
+Regional M2 adult population WLS,ARM,2406318.0
+Regional M2 adult population WLS,AZE,7885113.0
+Regional M2 adult population WLS,BGD,122837439.0
+Regional M2 adult population WLS,BLZ,300138.0
+Regional M2 adult population WLS,BEN,8207504.0
+Regional M2 adult population WLS,BOL,8553476.0
+Regional M2 adult population WLS,BIH,2764009.0
+Regional M2 adult population WLS,BWA,1679590.0
+Regional M2 adult population WLS,BRA,169047814.0
+Regional M2 adult population WLS,BGR,5509377.0
+Regional M2 adult population WLS,BFA,13262560.0
+Regional M2 adult population WLS,KHM,12177453.0
+Regional M2 adult population WLS,CMR,16524096.0
+Regional M2 adult population WLS,TCD,10289880.0
+Regional M2 adult population WLS,CHN,1176678702.0
+Regional M2 adult population WLS,COL,41544122.0
+Regional M2 adult population WLS,COM,532331.0
+Regional M2 adult population WLS,COD,57033055.0
+Regional M2 adult population WLS,COG,3655093.0
+Regional M2 adult population WLS,CRI,4118576.0
+Regional M2 adult population WLS,CIV,18301587.0
+Regional M2 adult population WLS,DOM,8281568.0
+Regional M2 adult population WLS,ECU,13484219.0
+Regional M2 adult population WLS,EGY,77385958.0
+Regional M2 adult population WLS,SLV,4718943.0
+Regional M2 adult population WLS,SWZ,816208.0
+Regional M2 adult population WLS,ETH,78031387.0
+Regional M2 adult population WLS,GAB,1573811.0
+Regional M2 adult population WLS,GMB,1598990.0
+Regional M2 adult population WLS,GEO,2933716.0
+Regional M2 adult population WLS,GHA,21563813.0
+Regional M2 adult population WLS,GTM,12299923.0
+Regional M2 adult population WLS,GIN,8464230.0
+Regional M2 adult population WLS,HND,7345357.0
+Regional M2 adult population WLS,IND,1077731602.0
+Regional M2 adult population WLS,IDN,211076339.0
+Regional M2 adult population WLS,IRN,69914781.0
+Regional M2 adult population WLS,IRQ,28355455.0
+Regional M2 adult population WLS,JOR,7867178.0
+Regional M2 adult population WLS,KAZ,14324777.0
+Regional M2 adult population WLS,KEN,34616135.0
+Regional M2 adult population WLS,XKX,1382360.0
+Regional M2 adult population WLS,KGZ,4780143.0
+Regional M2 adult population WLS,LAO,5322750.0
+Regional M2 adult population WLS,LBN,4231057.0
+Regional M2 adult population WLS,LSO,1504222.0
+Regional M2 adult population WLS,LBR,3295997.0
+Regional M2 adult population WLS,LBY,5262910.0
+Regional M2 adult population WLS,MDG,18851036.0
+Regional M2 adult population WLS,MWI,12384937.0
+Regional M2 adult population WLS,MYS,27297352.0
+Regional M2 adult population WLS,MLI,12725942.0
+Regional M2 adult population WLS,MRT,2860979.0
+Regional M2 adult population WLS,MUS,1070318.0
+Regional M2 adult population WLS,MEX,97411242.0
+Regional M2 adult population WLS,MDA,1966418.0
+Regional M2 adult population WLS,MNG,2344987.0
+Regional M2 adult population WLS,MNE,503215.0
+Regional M2 adult population WLS,MAR,27893979.0
+Regional M2 adult population WLS,MOZ,18581790.0
+Regional M2 adult population WLS,NAM,1858089.0
+Regional M2 adult population WLS,NPL,21168213.0
+Regional M2 adult population WLS,NIC,4830854.0
+Regional M2 adult population WLS,NER,13873697.0
+Regional M2 adult population WLS,NGA,133329232.0
+Regional M2 adult population WLS,MKD,1515847.0
+Regional M2 adult population WLS,PAK,155833628.0
+Regional M2 adult population WLS,PRY,4874331.0
+Regional M2 adult population WLS,PER,25601447.0
+Regional M2 adult population WLS,PHL,82023644.0
+Regional M2 adult population WLS,SEN,11094279.0
+Regional M2 adult population WLS,SRB,5672737.0
+Regional M2 adult population WLS,SLE,5200533.0
+Regional M2 adult population WLS,ZAF,46723498.0
+Regional M2 adult population WLS,LKA,17109247.0
+Regional M2 adult population WLS,TJK,6596875.0
+Regional M2 adult population WLS,TZA,38155970.0
+Regional M2 adult population WLS,THA,60882768.0
+Regional M2 adult population WLS,TGO,5593530.0
+Regional M2 adult population WLS,TUN,9219268.0
+Regional M2 adult population WLS,TUR,66691005.0
+Regional M2 adult population WLS,UGA,27277834.0
+Regional M2 adult population WLS,UKR,32338724.0
+Regional M2 adult population WLS,UZB,24646062.0
+Regional M2 adult population WLS,VEN,20899114.0
+Regional M2 adult population WLS,VNM,76663207.0
+Regional M2 adult population WLS,PSE,3183655.0
+Regional M2 adult population WLS,ZMB,12029200.0
+Regional M2 adult population WLS,ZWE,9588258.0
+Regional M3,ALB,1.0
+Regional M3,ARG,1.0
+Regional M3,ARM,1.0
+Regional M3,AZE,1.0
+Regional M3,BGD,1.0
+Regional M3,BLZ,1.0
+Regional M3,BEN,1.0
+Regional M3,BOL,1.0
+Regional M3,BIH,1.0
+Regional M3,BWA,1.0
+Regional M3,BRA,1.0
+Regional M3,BGR,1.0
+Regional M3,BFA,1.0
+Regional M3,KHM,1.0
+Regional M3,CMR,1.0
+Regional M3,TCD,1.0
+Regional M3,COL,1.0
+Regional M3,COM,1.0
+Regional M3,COD,1.0
+Regional M3,COG,1.0
+Regional M3,CRI,1.0
+Regional M3,CIV,1.0
+Regional M3,DOM,1.0
+Regional M3,ECU,1.0
+Regional M3,EGY,1.0
+Regional M3,SLV,1.0
+Regional M3,SWZ,1.0
+Regional M3,ETH,1.0
+Regional M3,GAB,1.0
+Regional M3,GMB,1.0
+Regional M3,GEO,1.0
+Regional M3,GHA,1.0
+Regional M3,GTM,1.0
+Regional M3,GIN,1.0
+Regional M3,HND,1.0
+Regional M3,IND,1.0
+Regional M3,IDN,1.0
+Regional M3,IRQ,1.0
+Regional M3,JOR,1.0
+Regional M3,KAZ,1.0
+Regional M3,KEN,1.0
+Regional M3,XKX,1.0
+Regional M3,KGZ,1.0
+Regional M3,LAO,1.0
+Regional M3,LBN,1.0
+Regional M3,LSO,1.0
+Regional M3,LBR,1.0
+Regional M3,MDG,1.0
+Regional M3,MWI,1.0
+Regional M3,MYS,1.0
+Regional M3,MLI,1.0
+Regional M3,MRT,1.0
+Regional M3,MEX,1.0
+Regional M3,MDA,1.0
+Regional M3,MNG,1.0
+Regional M3,MNE,1.0
+Regional M3,MAR,1.0
+Regional M3,MOZ,1.0
+Regional M3,NAM,1.0
+Regional M3,NPL,1.0
+Regional M3,NIC,1.0
+Regional M3,NER,1.0
+Regional M3,NGA,1.0
+Regional M3,MKD,1.0
+Regional M3,PAK,1.0
+Regional M3,PRY,1.0
+Regional M3,PER,1.0
+Regional M3,PHL,1.0
+Regional M3,SEN,1.0
+Regional M3,SRB,1.0
+Regional M3,SLE,1.0
+Regional M3,ZAF,1.0
+Regional M3,LKA,1.0
+Regional M3,TJK,1.0
+Regional M3,TZA,1.0
+Regional M3,THA,1.0
+Regional M3,TGO,1.0
+Regional M3,TUN,1.0
+Regional M3,TUR,1.0
+Regional M3,UGA,1.0
+Regional M3,UZB,1.0
+Regional M3,VEN,1.0
+Regional M3,VNM,1.0
+Regional M3,PSE,1.0
+Regional M3,ZMB,1.0
+Regional M3,ZWE,1.0
+Regional M3 omit flagged,ALB,1.0
+Regional M3 omit flagged,ARG,1.0
+Regional M3 omit flagged,AZE,1.0
+Regional M3 omit flagged,BGD,1.0
+Regional M3 omit flagged,BLZ,1.0
+Regional M3 omit flagged,BEN,1.0
+Regional M3 omit flagged,BOL,1.0
+Regional M3 omit flagged,BIH,1.0
+Regional M3 omit flagged,BWA,1.0
+Regional M3 omit flagged,BRA,1.0
+Regional M3 omit flagged,BGR,1.0
+Regional M3 omit flagged,BFA,1.0
+Regional M3 omit flagged,KHM,1.0
+Regional M3 omit flagged,CMR,1.0
+Regional M3 omit flagged,TCD,1.0
+Regional M3 omit flagged,COL,1.0
+Regional M3 omit flagged,COM,1.0
+Regional M3 omit flagged,COD,1.0
+Regional M3 omit flagged,COG,1.0
+Regional M3 omit flagged,CRI,1.0
+Regional M3 omit flagged,CIV,1.0
+Regional M3 omit flagged,DOM,1.0
+Regional M3 omit flagged,ECU,1.0
+Regional M3 omit flagged,EGY,1.0
+Regional M3 omit flagged,SLV,1.0
+Regional M3 omit flagged,SWZ,1.0
+Regional M3 omit flagged,GAB,1.0
+Regional M3 omit flagged,GMB,1.0
+Regional M3 omit flagged,GEO,1.0
+Regional M3 omit flagged,GHA,1.0
+Regional M3 omit flagged,GTM,1.0
+Regional M3 omit flagged,GIN,1.0
+Regional M3 omit flagged,HND,1.0
+Regional M3 omit flagged,IRQ,1.0
+Regional M3 omit flagged,JOR,1.0
+Regional M3 omit flagged,KAZ,1.0
+Regional M3 omit flagged,KEN,1.0
+Regional M3 omit flagged,XKX,1.0
+Regional M3 omit flagged,KGZ,1.0
+Regional M3 omit flagged,LAO,1.0
+Regional M3 omit flagged,LBN,1.0
+Regional M3 omit flagged,LSO,1.0
+Regional M3 omit flagged,LBR,1.0
+Regional M3 omit flagged,MDG,1.0
+Regional M3 omit flagged,MWI,1.0
+Regional M3 omit flagged,MLI,1.0
+Regional M3 omit flagged,MRT,1.0
+Regional M3 omit flagged,MEX,1.0
+Regional M3 omit flagged,MNE,1.0
+Regional M3 omit flagged,MAR,1.0
+Regional M3 omit flagged,MOZ,1.0
+Regional M3 omit flagged,NAM,1.0
+Regional M3 omit flagged,NPL,1.0
+Regional M3 omit flagged,NIC,1.0
+Regional M3 omit flagged,NGA,1.0
+Regional M3 omit flagged,MKD,1.0
+Regional M3 omit flagged,PRY,1.0
+Regional M3 omit flagged,PER,1.0
+Regional M3 omit flagged,PHL,1.0
+Regional M3 omit flagged,SEN,1.0
+Regional M3 omit flagged,SRB,1.0
+Regional M3 omit flagged,SLE,1.0
+Regional M3 omit flagged,ZAF,1.0
+Regional M3 omit flagged,LKA,1.0
+Regional M3 omit flagged,TJK,1.0
+Regional M3 omit flagged,TZA,1.0
+Regional M3 omit flagged,THA,1.0
+Regional M3 omit flagged,TUN,1.0
+Regional M3 omit flagged,TUR,1.0
+Regional M3 omit flagged,UGA,1.0
+Regional M3 omit flagged,UZB,1.0
+Regional M3 omit flagged,VEN,1.0
+Regional M3 omit flagged,VNM,1.0
+Regional M3 omit flagged,PSE,1.0
+Regional M3 omit flagged,ZMB,1.0
+Regional M3 omit flagged,ZWE,1.0
+Regional M3 precision WLS,ALB,6506.456520309877
+Regional M3 precision WLS,ARG,7632.398933365116
+Regional M3 precision WLS,ARM,17057.065568386282
+Regional M3 precision WLS,AZE,7157.982494659964
+Regional M3 precision WLS,BGD,8265.736169404123
+Regional M3 precision WLS,BLZ,2300.133179464317
+Regional M3 precision WLS,BEN,10132.941784801615
+Regional M3 precision WLS,BOL,5618.45435782542
+Regional M3 precision WLS,BIH,4539.1392412815585
+Regional M3 precision WLS,BWA,15892.7966455901
+Regional M3 precision WLS,BRA,4803.977724449637
+Regional M3 precision WLS,BGR,6033.627663585318
+Regional M3 precision WLS,BFA,8001.1950963847385
+Regional M3 precision WLS,KHM,6525.64837176608
+Regional M3 precision WLS,CMR,13607.01922761779
+Regional M3 precision WLS,TCD,9429.122099513359
+Regional M3 precision WLS,COL,5041.223834351163
+Regional M3 precision WLS,COM,8397.150625777515
+Regional M3 precision WLS,COD,5064.46810370201
+Regional M3 precision WLS,COG,6097.29597644496
+Regional M3 precision WLS,CRI,5594.147969070719
+Regional M3 precision WLS,CIV,12339.610972389917
+Regional M3 precision WLS,DOM,5836.106607607928
+Regional M3 precision WLS,ECU,4231.52716877357
+Regional M3 precision WLS,EGY,18245.97604576794
+Regional M3 precision WLS,SLV,5580.240211034482
+Regional M3 precision WLS,SWZ,11514.97263616932
+Regional M3 precision WLS,ETH,10589.918156782709
+Regional M3 precision WLS,GAB,6367.73338702761
+Regional M3 precision WLS,GMB,9487.556568218779
+Regional M3 precision WLS,GEO,11959.84727408193
+Regional M3 precision WLS,GHA,6280.869823360647
+Regional M3 precision WLS,GTM,6714.254761663429
+Regional M3 precision WLS,GIN,3959.3479104996077
+Regional M3 precision WLS,HND,6369.164811243374
+Regional M3 precision WLS,IND,20268.345465134116
+Regional M3 precision WLS,IDN,5277.513576956661
+Regional M3 precision WLS,IRQ,6605.1497580819405
+Regional M3 precision WLS,JOR,15607.511209855937
+Regional M3 precision WLS,KAZ,6394.060550409439
+Regional M3 precision WLS,KEN,9436.650319063452
+Regional M3 precision WLS,XKX,6532.838676781336
+Regional M3 precision WLS,KGZ,13028.511627183269
+Regional M3 precision WLS,LAO,5570.431771808557
+Regional M3 precision WLS,LBN,9011.114338654812
+Regional M3 precision WLS,LSO,14468.814708017753
+Regional M3 precision WLS,LBR,11160.633129128915
+Regional M3 precision WLS,MDG,6625.805323727298
+Regional M3 precision WLS,MWI,11838.04638699354
+Regional M3 precision WLS,MYS,4901.919680231576
+Regional M3 precision WLS,MLI,9325.79985450184
+Regional M3 precision WLS,MRT,5226.000084583398
+Regional M3 precision WLS,MEX,5841.369801073167
+Regional M3 precision WLS,MDA,5010.560561159029
+Regional M3 precision WLS,MNG,13078.58081342487
+Regional M3 precision WLS,MNE,5471.3324736936775
+Regional M3 precision WLS,MAR,12379.147512872256
+Regional M3 precision WLS,MOZ,13502.796710897714
+Regional M3 precision WLS,NAM,6747.972173173704
+Regional M3 precision WLS,NPL,7064.181142685571
+Regional M3 precision WLS,NIC,3388.8850314608612
+Regional M3 precision WLS,NER,86139.20072362306
+Regional M3 precision WLS,NGA,5631.342499179754
+Regional M3 precision WLS,MKD,6181.2467838615585
+Regional M3 precision WLS,PAK,11447.244727478677
+Regional M3 precision WLS,PRY,11426.59144680639
+Regional M3 precision WLS,PER,5040.0161156955255
+Regional M3 precision WLS,PHL,5448.43745367016
+Regional M3 precision WLS,SEN,23947.127677336794
+Regional M3 precision WLS,SRB,5601.396737252604
+Regional M3 precision WLS,SLE,12870.18857419524
+Regional M3 precision WLS,ZAF,8124.339862384299
+Regional M3 precision WLS,LKA,11633.15038208665
+Regional M3 precision WLS,TJK,12345.056531394874
+Regional M3 precision WLS,TZA,5672.938117763436
+Regional M3 precision WLS,THA,4262.432709702011
+Regional M3 precision WLS,TGO,3311.2917109905675
+Regional M3 precision WLS,TUN,7647.156199861378
+Regional M3 precision WLS,TUR,4591.959098011947
+Regional M3 precision WLS,UGA,8945.604675563294
+Regional M3 precision WLS,UZB,9549.894268098598
+Regional M3 precision WLS,VEN,7661.1654479166
+Regional M3 precision WLS,VNM,5089.070808893742
+Regional M3 precision WLS,PSE,12728.01013431463
+Regional M3 precision WLS,ZMB,8333.335937448013
+Regional M3 precision WLS,ZWE,16345.482084490852
+Regional M3 adult population WLS,ALB,2278004.0
+Regional M3 adult population WLS,ARG,35433130.0
+Regional M3 adult population WLS,ARM,2406318.0
+Regional M3 adult population WLS,AZE,7885113.0
+Regional M3 adult population WLS,BGD,122837439.0
+Regional M3 adult population WLS,BLZ,300138.0
+Regional M3 adult population WLS,BEN,8207504.0
+Regional M3 adult population WLS,BOL,8553476.0
+Regional M3 adult population WLS,BIH,2764009.0
+Regional M3 adult population WLS,BWA,1679590.0
+Regional M3 adult population WLS,BRA,169047814.0
+Regional M3 adult population WLS,BGR,5509377.0
+Regional M3 adult population WLS,BFA,13262560.0
+Regional M3 adult population WLS,KHM,12177453.0
+Regional M3 adult population WLS,CMR,16524096.0
+Regional M3 adult population WLS,TCD,10289880.0
+Regional M3 adult population WLS,COL,41544122.0
+Regional M3 adult population WLS,COM,532331.0
+Regional M3 adult population WLS,COD,57033055.0
+Regional M3 adult population WLS,COG,3655093.0
+Regional M3 adult population WLS,CRI,4118576.0
+Regional M3 adult population WLS,CIV,18301587.0
+Regional M3 adult population WLS,DOM,8281568.0
+Regional M3 adult population WLS,ECU,13484219.0
+Regional M3 adult population WLS,EGY,77385958.0
+Regional M3 adult population WLS,SLV,4718943.0
+Regional M3 adult population WLS,SWZ,816208.0
+Regional M3 adult population WLS,ETH,78031387.0
+Regional M3 adult population WLS,GAB,1573811.0
+Regional M3 adult population WLS,GMB,1598990.0
+Regional M3 adult population WLS,GEO,2933716.0
+Regional M3 adult population WLS,GHA,21563813.0
+Regional M3 adult population WLS,GTM,12299923.0
+Regional M3 adult population WLS,GIN,8464230.0
+Regional M3 adult population WLS,HND,7345357.0
+Regional M3 adult population WLS,IND,1077731602.0
+Regional M3 adult population WLS,IDN,211076339.0
+Regional M3 adult population WLS,IRQ,28355455.0
+Regional M3 adult population WLS,JOR,7867178.0
+Regional M3 adult population WLS,KAZ,14324777.0
+Regional M3 adult population WLS,KEN,34616135.0
+Regional M3 adult population WLS,XKX,1382360.0
+Regional M3 adult population WLS,KGZ,4780143.0
+Regional M3 adult population WLS,LAO,5322750.0
+Regional M3 adult population WLS,LBN,4231057.0
+Regional M3 adult population WLS,LSO,1504222.0
+Regional M3 adult population WLS,LBR,3295997.0
+Regional M3 adult population WLS,MDG,18851036.0
+Regional M3 adult population WLS,MWI,12384937.0
+Regional M3 adult population WLS,MYS,27297352.0
+Regional M3 adult population WLS,MLI,12725942.0
+Regional M3 adult population WLS,MRT,2860979.0
+Regional M3 adult population WLS,MEX,97411242.0
+Regional M3 adult population WLS,MDA,1966418.0
+Regional M3 adult population WLS,MNG,2344987.0
+Regional M3 adult population WLS,MNE,503215.0
+Regional M3 adult population WLS,MAR,27893979.0
+Regional M3 adult population WLS,MOZ,18581790.0
+Regional M3 adult population WLS,NAM,1858089.0
+Regional M3 adult population WLS,NPL,21168213.0
+Regional M3 adult population WLS,NIC,4830854.0
+Regional M3 adult population WLS,NER,13873697.0
+Regional M3 adult population WLS,NGA,133329232.0
+Regional M3 adult population WLS,MKD,1515847.0
+Regional M3 adult population WLS,PAK,155833628.0
+Regional M3 adult population WLS,PRY,4874331.0
+Regional M3 adult population WLS,PER,25601447.0
+Regional M3 adult population WLS,PHL,82023644.0
+Regional M3 adult population WLS,SEN,11094279.0
+Regional M3 adult population WLS,SRB,5672737.0
+Regional M3 adult population WLS,SLE,5200533.0
+Regional M3 adult population WLS,ZAF,46723498.0
+Regional M3 adult population WLS,LKA,17109247.0
+Regional M3 adult population WLS,TJK,6596875.0
+Regional M3 adult population WLS,TZA,38155970.0
+Regional M3 adult population WLS,THA,60882768.0
+Regional M3 adult population WLS,TGO,5593530.0
+Regional M3 adult population WLS,TUN,9219268.0
+Regional M3 adult population WLS,TUR,66691005.0
+Regional M3 adult population WLS,UGA,27277834.0
+Regional M3 adult population WLS,UZB,24646062.0
+Regional M3 adult population WLS,VEN,20899114.0
+Regional M3 adult population WLS,VNM,76663207.0
+Regional M3 adult population WLS,PSE,3183655.0
+Regional M3 adult population WLS,ZMB,12029200.0
+Regional M3 adult population WLS,ZWE,9588258.0
+Regional M4,ALB,1.0
+Regional M4,ARG,1.0
+Regional M4,ARM,1.0
+Regional M4,AZE,1.0
+Regional M4,BGD,1.0
+Regional M4,BLZ,1.0
+Regional M4,BEN,1.0
+Regional M4,BOL,1.0
+Regional M4,BIH,1.0
+Regional M4,BWA,1.0
+Regional M4,BRA,1.0
+Regional M4,BGR,1.0
+Regional M4,BFA,1.0
+Regional M4,KHM,1.0
+Regional M4,CMR,1.0
+Regional M4,TCD,1.0
+Regional M4,COL,1.0
+Regional M4,COM,1.0
+Regional M4,COD,1.0
+Regional M4,COG,1.0
+Regional M4,CRI,1.0
+Regional M4,CIV,1.0
+Regional M4,DOM,1.0
+Regional M4,ECU,1.0
+Regional M4,EGY,1.0
+Regional M4,SLV,1.0
+Regional M4,SWZ,1.0
+Regional M4,ETH,1.0
+Regional M4,GAB,1.0
+Regional M4,GMB,1.0
+Regional M4,GEO,1.0
+Regional M4,GHA,1.0
+Regional M4,GTM,1.0
+Regional M4,GIN,1.0
+Regional M4,HND,1.0
+Regional M4,IND,1.0
+Regional M4,IDN,1.0
+Regional M4,IRQ,1.0
+Regional M4,JOR,1.0
+Regional M4,KAZ,1.0
+Regional M4,KEN,1.0
+Regional M4,XKX,1.0
+Regional M4,KGZ,1.0
+Regional M4,LAO,1.0
+Regional M4,LBN,1.0
+Regional M4,LSO,1.0
+Regional M4,LBR,1.0
+Regional M4,MDG,1.0
+Regional M4,MWI,1.0
+Regional M4,MYS,1.0
+Regional M4,MLI,1.0
+Regional M4,MRT,1.0
+Regional M4,MEX,1.0
+Regional M4,MDA,1.0
+Regional M4,MNG,1.0
+Regional M4,MNE,1.0
+Regional M4,MAR,1.0
+Regional M4,MOZ,1.0
+Regional M4,NAM,1.0
+Regional M4,NPL,1.0
+Regional M4,NIC,1.0
+Regional M4,NER,1.0
+Regional M4,NGA,1.0
+Regional M4,MKD,1.0
+Regional M4,PAK,1.0
+Regional M4,PRY,1.0
+Regional M4,PER,1.0
+Regional M4,PHL,1.0
+Regional M4,SEN,1.0
+Regional M4,SRB,1.0
+Regional M4,SLE,1.0
+Regional M4,ZAF,1.0
+Regional M4,LKA,1.0
+Regional M4,TJK,1.0
+Regional M4,TZA,1.0
+Regional M4,THA,1.0
+Regional M4,TGO,1.0
+Regional M4,TUN,1.0
+Regional M4,TUR,1.0
+Regional M4,UGA,1.0
+Regional M4,UZB,1.0
+Regional M4,VEN,1.0
+Regional M4,VNM,1.0
+Regional M4,PSE,1.0
+Regional M4,ZMB,1.0
+Regional M4,ZWE,1.0
+Regional M4 omit flagged,ALB,1.0
+Regional M4 omit flagged,ARG,1.0
+Regional M4 omit flagged,AZE,1.0
+Regional M4 omit flagged,BGD,1.0
+Regional M4 omit flagged,BLZ,1.0
+Regional M4 omit flagged,BEN,1.0
+Regional M4 omit flagged,BOL,1.0
+Regional M4 omit flagged,BIH,1.0
+Regional M4 omit flagged,BWA,1.0
+Regional M4 omit flagged,BRA,1.0
+Regional M4 omit flagged,BGR,1.0
+Regional M4 omit flagged,BFA,1.0
+Regional M4 omit flagged,KHM,1.0
+Regional M4 omit flagged,CMR,1.0
+Regional M4 omit flagged,TCD,1.0
+Regional M4 omit flagged,COL,1.0
+Regional M4 omit flagged,COM,1.0
+Regional M4 omit flagged,COD,1.0
+Regional M4 omit flagged,COG,1.0
+Regional M4 omit flagged,CRI,1.0
+Regional M4 omit flagged,CIV,1.0
+Regional M4 omit flagged,DOM,1.0
+Regional M4 omit flagged,ECU,1.0
+Regional M4 omit flagged,EGY,1.0
+Regional M4 omit flagged,SLV,1.0
+Regional M4 omit flagged,SWZ,1.0
+Regional M4 omit flagged,GAB,1.0
+Regional M4 omit flagged,GMB,1.0
+Regional M4 omit flagged,GEO,1.0
+Regional M4 omit flagged,GHA,1.0
+Regional M4 omit flagged,GTM,1.0
+Regional M4 omit flagged,GIN,1.0
+Regional M4 omit flagged,HND,1.0
+Regional M4 omit flagged,IRQ,1.0
+Regional M4 omit flagged,JOR,1.0
+Regional M4 omit flagged,KAZ,1.0
+Regional M4 omit flagged,KEN,1.0
+Regional M4 omit flagged,XKX,1.0
+Regional M4 omit flagged,KGZ,1.0
+Regional M4 omit flagged,LAO,1.0
+Regional M4 omit flagged,LBN,1.0
+Regional M4 omit flagged,LSO,1.0
+Regional M4 omit flagged,LBR,1.0
+Regional M4 omit flagged,MWI,1.0
+Regional M4 omit flagged,MLI,1.0
+Regional M4 omit flagged,MRT,1.0
+Regional M4 omit flagged,MEX,1.0
+Regional M4 omit flagged,MNE,1.0
+Regional M4 omit flagged,MAR,1.0
+Regional M4 omit flagged,MOZ,1.0
+Regional M4 omit flagged,NAM,1.0
+Regional M4 omit flagged,NPL,1.0
+Regional M4 omit flagged,NIC,1.0
+Regional M4 omit flagged,NGA,1.0
+Regional M4 omit flagged,MKD,1.0
+Regional M4 omit flagged,PRY,1.0
+Regional M4 omit flagged,PER,1.0
+Regional M4 omit flagged,SEN,1.0
+Regional M4 omit flagged,SRB,1.0
+Regional M4 omit flagged,SLE,1.0
+Regional M4 omit flagged,ZAF,1.0
+Regional M4 omit flagged,LKA,1.0
+Regional M4 omit flagged,TJK,1.0
+Regional M4 omit flagged,TZA,1.0
+Regional M4 omit flagged,THA,1.0
+Regional M4 omit flagged,TUN,1.0
+Regional M4 omit flagged,TUR,1.0
+Regional M4 omit flagged,UGA,1.0
+Regional M4 omit flagged,UZB,1.0
+Regional M4 omit flagged,VEN,1.0
+Regional M4 omit flagged,VNM,1.0
+Regional M4 omit flagged,PSE,1.0
+Regional M4 omit flagged,ZMB,1.0
+Regional M4 omit flagged,ZWE,1.0
+Regional M4 precision WLS,ALB,6506.456520309877
+Regional M4 precision WLS,ARG,7632.398933365116
+Regional M4 precision WLS,ARM,17057.065568386282
+Regional M4 precision WLS,AZE,7157.982494659964
+Regional M4 precision WLS,BGD,8265.736169404123
+Regional M4 precision WLS,BLZ,2300.133179464317
+Regional M4 precision WLS,BEN,10132.941784801615
+Regional M4 precision WLS,BOL,5618.45435782542
+Regional M4 precision WLS,BIH,4539.1392412815585
+Regional M4 precision WLS,BWA,15892.7966455901
+Regional M4 precision WLS,BRA,4803.977724449637
+Regional M4 precision WLS,BGR,6033.627663585318
+Regional M4 precision WLS,BFA,8001.1950963847385
+Regional M4 precision WLS,KHM,6525.64837176608
+Regional M4 precision WLS,CMR,13607.01922761779
+Regional M4 precision WLS,TCD,9429.122099513359
+Regional M4 precision WLS,COL,5041.223834351163
+Regional M4 precision WLS,COM,8397.150625777515
+Regional M4 precision WLS,COD,5064.46810370201
+Regional M4 precision WLS,COG,6097.29597644496
+Regional M4 precision WLS,CRI,5594.147969070719
+Regional M4 precision WLS,CIV,12339.610972389917
+Regional M4 precision WLS,DOM,5836.106607607928
+Regional M4 precision WLS,ECU,4231.52716877357
+Regional M4 precision WLS,EGY,18245.97604576794
+Regional M4 precision WLS,SLV,5580.240211034482
+Regional M4 precision WLS,SWZ,11514.97263616932
+Regional M4 precision WLS,ETH,10589.918156782709
+Regional M4 precision WLS,GAB,6367.73338702761
+Regional M4 precision WLS,GMB,9487.556568218779
+Regional M4 precision WLS,GEO,11959.84727408193
+Regional M4 precision WLS,GHA,6280.869823360647
+Regional M4 precision WLS,GTM,6714.254761663429
+Regional M4 precision WLS,GIN,3959.3479104996077
+Regional M4 precision WLS,HND,6369.164811243374
+Regional M4 precision WLS,IND,20268.345465134116
+Regional M4 precision WLS,IDN,5277.513576956661
+Regional M4 precision WLS,IRQ,6605.1497580819405
+Regional M4 precision WLS,JOR,15607.511209855937
+Regional M4 precision WLS,KAZ,6394.060550409439
+Regional M4 precision WLS,KEN,9436.650319063452
+Regional M4 precision WLS,XKX,6532.838676781336
+Regional M4 precision WLS,KGZ,13028.511627183269
+Regional M4 precision WLS,LAO,5570.431771808557
+Regional M4 precision WLS,LBN,9011.114338654812
+Regional M4 precision WLS,LSO,14468.814708017753
+Regional M4 precision WLS,LBR,11160.633129128915
+Regional M4 precision WLS,MDG,6625.805323727298
+Regional M4 precision WLS,MWI,11838.04638699354
+Regional M4 precision WLS,MYS,4901.919680231576
+Regional M4 precision WLS,MLI,9325.79985450184
+Regional M4 precision WLS,MRT,5226.000084583398
+Regional M4 precision WLS,MEX,5841.369801073167
+Regional M4 precision WLS,MDA,5010.560561159029
+Regional M4 precision WLS,MNG,13078.58081342487
+Regional M4 precision WLS,MNE,5471.3324736936775
+Regional M4 precision WLS,MAR,12379.147512872256
+Regional M4 precision WLS,MOZ,13502.796710897714
+Regional M4 precision WLS,NAM,6747.972173173704
+Regional M4 precision WLS,NPL,7064.181142685571
+Regional M4 precision WLS,NIC,3388.8850314608612
+Regional M4 precision WLS,NER,86139.20072362306
+Regional M4 precision WLS,NGA,5631.342499179754
+Regional M4 precision WLS,MKD,6181.2467838615585
+Regional M4 precision WLS,PAK,11447.244727478677
+Regional M4 precision WLS,PRY,11426.59144680639
+Regional M4 precision WLS,PER,5040.0161156955255
+Regional M4 precision WLS,PHL,5448.43745367016
+Regional M4 precision WLS,SEN,23947.127677336794
+Regional M4 precision WLS,SRB,5601.396737252604
+Regional M4 precision WLS,SLE,12870.18857419524
+Regional M4 precision WLS,ZAF,8124.339862384299
+Regional M4 precision WLS,LKA,11633.15038208665
+Regional M4 precision WLS,TJK,12345.056531394874
+Regional M4 precision WLS,TZA,5672.938117763436
+Regional M4 precision WLS,THA,4262.432709702011
+Regional M4 precision WLS,TGO,3311.2917109905675
+Regional M4 precision WLS,TUN,7647.156199861378
+Regional M4 precision WLS,TUR,4591.959098011947
+Regional M4 precision WLS,UGA,8945.604675563294
+Regional M4 precision WLS,UZB,9549.894268098598
+Regional M4 precision WLS,VEN,7661.1654479166
+Regional M4 precision WLS,VNM,5089.070808893742
+Regional M4 precision WLS,PSE,12728.01013431463
+Regional M4 precision WLS,ZMB,8333.335937448013
+Regional M4 precision WLS,ZWE,16345.482084490852
+Regional M4 adult population WLS,ALB,2278004.0
+Regional M4 adult population WLS,ARG,35433130.0
+Regional M4 adult population WLS,ARM,2406318.0
+Regional M4 adult population WLS,AZE,7885113.0
+Regional M4 adult population WLS,BGD,122837439.0
+Regional M4 adult population WLS,BLZ,300138.0
+Regional M4 adult population WLS,BEN,8207504.0
+Regional M4 adult population WLS,BOL,8553476.0
+Regional M4 adult population WLS,BIH,2764009.0
+Regional M4 adult population WLS,BWA,1679590.0
+Regional M4 adult population WLS,BRA,169047814.0
+Regional M4 adult population WLS,BGR,5509377.0
+Regional M4 adult population WLS,BFA,13262560.0
+Regional M4 adult population WLS,KHM,12177453.0
+Regional M4 adult population WLS,CMR,16524096.0
+Regional M4 adult population WLS,TCD,10289880.0
+Regional M4 adult population WLS,COL,41544122.0
+Regional M4 adult population WLS,COM,532331.0
+Regional M4 adult population WLS,COD,57033055.0
+Regional M4 adult population WLS,COG,3655093.0
+Regional M4 adult population WLS,CRI,4118576.0
+Regional M4 adult population WLS,CIV,18301587.0
+Regional M4 adult population WLS,DOM,8281568.0
+Regional M4 adult population WLS,ECU,13484219.0
+Regional M4 adult population WLS,EGY,77385958.0
+Regional M4 adult population WLS,SLV,4718943.0
+Regional M4 adult population WLS,SWZ,816208.0
+Regional M4 adult population WLS,ETH,78031387.0
+Regional M4 adult population WLS,GAB,1573811.0
+Regional M4 adult population WLS,GMB,1598990.0
+Regional M4 adult population WLS,GEO,2933716.0
+Regional M4 adult population WLS,GHA,21563813.0
+Regional M4 adult population WLS,GTM,12299923.0
+Regional M4 adult population WLS,GIN,8464230.0
+Regional M4 adult population WLS,HND,7345357.0
+Regional M4 adult population WLS,IND,1077731602.0
+Regional M4 adult population WLS,IDN,211076339.0
+Regional M4 adult population WLS,IRQ,28355455.0
+Regional M4 adult population WLS,JOR,7867178.0
+Regional M4 adult population WLS,KAZ,14324777.0
+Regional M4 adult population WLS,KEN,34616135.0
+Regional M4 adult population WLS,XKX,1382360.0
+Regional M4 adult population WLS,KGZ,4780143.0
+Regional M4 adult population WLS,LAO,5322750.0
+Regional M4 adult population WLS,LBN,4231057.0
+Regional M4 adult population WLS,LSO,1504222.0
+Regional M4 adult population WLS,LBR,3295997.0
+Regional M4 adult population WLS,MDG,18851036.0
+Regional M4 adult population WLS,MWI,12384937.0
+Regional M4 adult population WLS,MYS,27297352.0
+Regional M4 adult population WLS,MLI,12725942.0
+Regional M4 adult population WLS,MRT,2860979.0
+Regional M4 adult population WLS,MEX,97411242.0
+Regional M4 adult population WLS,MDA,1966418.0
+Regional M4 adult population WLS,MNG,2344987.0
+Regional M4 adult population WLS,MNE,503215.0
+Regional M4 adult population WLS,MAR,27893979.0
+Regional M4 adult population WLS,MOZ,18581790.0
+Regional M4 adult population WLS,NAM,1858089.0
+Regional M4 adult population WLS,NPL,21168213.0
+Regional M4 adult population WLS,NIC,4830854.0
+Regional M4 adult population WLS,NER,13873697.0
+Regional M4 adult population WLS,NGA,133329232.0
+Regional M4 adult population WLS,MKD,1515847.0
+Regional M4 adult population WLS,PAK,155833628.0
+Regional M4 adult population WLS,PRY,4874331.0
+Regional M4 adult population WLS,PER,25601447.0
+Regional M4 adult population WLS,PHL,82023644.0
+Regional M4 adult population WLS,SEN,11094279.0
+Regional M4 adult population WLS,SRB,5672737.0
+Regional M4 adult population WLS,SLE,5200533.0
+Regional M4 adult population WLS,ZAF,46723498.0
+Regional M4 adult population WLS,LKA,17109247.0
+Regional M4 adult population WLS,TJK,6596875.0
+Regional M4 adult population WLS,TZA,38155970.0
+Regional M4 adult population WLS,THA,60882768.0
+Regional M4 adult population WLS,TGO,5593530.0
+Regional M4 adult population WLS,TUN,9219268.0
+Regional M4 adult population WLS,TUR,66691005.0
+Regional M4 adult population WLS,UGA,27277834.0
+Regional M4 adult population WLS,UZB,24646062.0
+Regional M4 adult population WLS,VEN,20899114.0
+Regional M4 adult population WLS,VNM,76663207.0
+Regional M4 adult population WLS,PSE,3183655.0
+Regional M4 adult population WLS,ZMB,12029200.0
+Regional M4 adult population WLS,ZWE,9588258.0
+Regional M4 log_S,ALB,1.0
+Regional M4 log_S,ARG,1.0
+Regional M4 log_S,ARM,1.0
+Regional M4 log_S,AZE,1.0
+Regional M4 log_S,BGD,1.0
+Regional M4 log_S,BLZ,1.0
+Regional M4 log_S,BEN,1.0
+Regional M4 log_S,BOL,1.0
+Regional M4 log_S,BIH,1.0
+Regional M4 log_S,BWA,1.0
+Regional M4 log_S,BRA,1.0
+Regional M4 log_S,BGR,1.0
+Regional M4 log_S,BFA,1.0
+Regional M4 log_S,KHM,1.0
+Regional M4 log_S,CMR,1.0
+Regional M4 log_S,TCD,1.0
+Regional M4 log_S,COL,1.0
+Regional M4 log_S,COM,1.0
+Regional M4 log_S,COD,1.0
+Regional M4 log_S,COG,1.0
+Regional M4 log_S,CRI,1.0
+Regional M4 log_S,CIV,1.0
+Regional M4 log_S,DOM,1.0
+Regional M4 log_S,ECU,1.0
+Regional M4 log_S,EGY,1.0
+Regional M4 log_S,SLV,1.0
+Regional M4 log_S,SWZ,1.0
+Regional M4 log_S,ETH,1.0
+Regional M4 log_S,GAB,1.0
+Regional M4 log_S,GMB,1.0
+Regional M4 log_S,GEO,1.0
+Regional M4 log_S,GHA,1.0
+Regional M4 log_S,GTM,1.0
+Regional M4 log_S,GIN,1.0
+Regional M4 log_S,HND,1.0
+Regional M4 log_S,IND,1.0
+Regional M4 log_S,IDN,1.0
+Regional M4 log_S,IRQ,1.0
+Regional M4 log_S,JOR,1.0
+Regional M4 log_S,KAZ,1.0
+Regional M4 log_S,KEN,1.0
+Regional M4 log_S,XKX,1.0
+Regional M4 log_S,KGZ,1.0
+Regional M4 log_S,LAO,1.0
+Regional M4 log_S,LBN,1.0
+Regional M4 log_S,LSO,1.0
+Regional M4 log_S,LBR,1.0
+Regional M4 log_S,MDG,1.0
+Regional M4 log_S,MWI,1.0
+Regional M4 log_S,MYS,1.0
+Regional M4 log_S,MLI,1.0
+Regional M4 log_S,MRT,1.0
+Regional M4 log_S,MEX,1.0
+Regional M4 log_S,MDA,1.0
+Regional M4 log_S,MNG,1.0
+Regional M4 log_S,MNE,1.0
+Regional M4 log_S,MAR,1.0
+Regional M4 log_S,MOZ,1.0
+Regional M4 log_S,NAM,1.0
+Regional M4 log_S,NPL,1.0
+Regional M4 log_S,NIC,1.0
+Regional M4 log_S,NER,1.0
+Regional M4 log_S,NGA,1.0
+Regional M4 log_S,MKD,1.0
+Regional M4 log_S,PAK,1.0
+Regional M4 log_S,PRY,1.0
+Regional M4 log_S,PER,1.0
+Regional M4 log_S,PHL,1.0
+Regional M4 log_S,SEN,1.0
+Regional M4 log_S,SRB,1.0
+Regional M4 log_S,SLE,1.0
+Regional M4 log_S,ZAF,1.0
+Regional M4 log_S,LKA,1.0
+Regional M4 log_S,TJK,1.0
+Regional M4 log_S,TZA,1.0
+Regional M4 log_S,THA,1.0
+Regional M4 log_S,TGO,1.0
+Regional M4 log_S,TUN,1.0
+Regional M4 log_S,TUR,1.0
+Regional M4 log_S,UGA,1.0
+Regional M4 log_S,UZB,1.0
+Regional M4 log_S,VEN,1.0
+Regional M4 log_S,VNM,1.0
+Regional M4 log_S,PSE,1.0
+Regional M4 log_S,ZMB,1.0
+Regional M4 log_S,ZWE,1.0
+Regional M4 logit_S,ALB,1.0
+Regional M4 logit_S,ARG,1.0
+Regional M4 logit_S,ARM,1.0
+Regional M4 logit_S,AZE,1.0
+Regional M4 logit_S,BGD,1.0
+Regional M4 logit_S,BLZ,1.0
+Regional M4 logit_S,BEN,1.0
+Regional M4 logit_S,BOL,1.0
+Regional M4 logit_S,BIH,1.0
+Regional M4 logit_S,BWA,1.0
+Regional M4 logit_S,BRA,1.0
+Regional M4 logit_S,BGR,1.0
+Regional M4 logit_S,BFA,1.0
+Regional M4 logit_S,KHM,1.0
+Regional M4 logit_S,CMR,1.0
+Regional M4 logit_S,TCD,1.0
+Regional M4 logit_S,COL,1.0
+Regional M4 logit_S,COM,1.0
+Regional M4 logit_S,COD,1.0
+Regional M4 logit_S,COG,1.0
+Regional M4 logit_S,CRI,1.0
+Regional M4 logit_S,CIV,1.0
+Regional M4 logit_S,DOM,1.0
+Regional M4 logit_S,ECU,1.0
+Regional M4 logit_S,EGY,1.0
+Regional M4 logit_S,SLV,1.0
+Regional M4 logit_S,SWZ,1.0
+Regional M4 logit_S,ETH,1.0
+Regional M4 logit_S,GAB,1.0
+Regional M4 logit_S,GMB,1.0
+Regional M4 logit_S,GEO,1.0
+Regional M4 logit_S,GHA,1.0
+Regional M4 logit_S,GTM,1.0
+Regional M4 logit_S,GIN,1.0
+Regional M4 logit_S,HND,1.0
+Regional M4 logit_S,IND,1.0
+Regional M4 logit_S,IDN,1.0
+Regional M4 logit_S,IRQ,1.0
+Regional M4 logit_S,JOR,1.0
+Regional M4 logit_S,KAZ,1.0
+Regional M4 logit_S,KEN,1.0
+Regional M4 logit_S,XKX,1.0
+Regional M4 logit_S,KGZ,1.0
+Regional M4 logit_S,LAO,1.0
+Regional M4 logit_S,LBN,1.0
+Regional M4 logit_S,LSO,1.0
+Regional M4 logit_S,LBR,1.0
+Regional M4 logit_S,MDG,1.0
+Regional M4 logit_S,MWI,1.0
+Regional M4 logit_S,MYS,1.0
+Regional M4 logit_S,MLI,1.0
+Regional M4 logit_S,MRT,1.0
+Regional M4 logit_S,MEX,1.0
+Regional M4 logit_S,MDA,1.0
+Regional M4 logit_S,MNG,1.0
+Regional M4 logit_S,MNE,1.0
+Regional M4 logit_S,MAR,1.0
+Regional M4 logit_S,MOZ,1.0
+Regional M4 logit_S,NAM,1.0
+Regional M4 logit_S,NPL,1.0
+Regional M4 logit_S,NIC,1.0
+Regional M4 logit_S,NER,1.0
+Regional M4 logit_S,NGA,1.0
+Regional M4 logit_S,MKD,1.0
+Regional M4 logit_S,PAK,1.0
+Regional M4 logit_S,PRY,1.0
+Regional M4 logit_S,PER,1.0
+Regional M4 logit_S,PHL,1.0
+Regional M4 logit_S,SEN,1.0
+Regional M4 logit_S,SRB,1.0
+Regional M4 logit_S,SLE,1.0
+Regional M4 logit_S,ZAF,1.0
+Regional M4 logit_S,LKA,1.0
+Regional M4 logit_S,TJK,1.0
+Regional M4 logit_S,TZA,1.0
+Regional M4 logit_S,THA,1.0
+Regional M4 logit_S,TGO,1.0
+Regional M4 logit_S,TUN,1.0
+Regional M4 logit_S,TUR,1.0
+Regional M4 logit_S,UGA,1.0
+Regional M4 logit_S,UZB,1.0
+Regional M4 logit_S,VEN,1.0
+Regional M4 logit_S,VNM,1.0
+Regional M4 logit_S,PSE,1.0
+Regional M4 logit_S,ZMB,1.0
+Regional M4 logit_S,ZWE,1.0
+Regional M4 quadratic,ALB,1.0
+Regional M4 quadratic,ARG,1.0
+Regional M4 quadratic,ARM,1.0
+Regional M4 quadratic,AZE,1.0
+Regional M4 quadratic,BGD,1.0
+Regional M4 quadratic,BLZ,1.0
+Regional M4 quadratic,BEN,1.0
+Regional M4 quadratic,BOL,1.0
+Regional M4 quadratic,BIH,1.0
+Regional M4 quadratic,BWA,1.0
+Regional M4 quadratic,BRA,1.0
+Regional M4 quadratic,BGR,1.0
+Regional M4 quadratic,BFA,1.0
+Regional M4 quadratic,KHM,1.0
+Regional M4 quadratic,CMR,1.0
+Regional M4 quadratic,TCD,1.0
+Regional M4 quadratic,COL,1.0
+Regional M4 quadratic,COM,1.0
+Regional M4 quadratic,COD,1.0
+Regional M4 quadratic,COG,1.0
+Regional M4 quadratic,CRI,1.0
+Regional M4 quadratic,CIV,1.0
+Regional M4 quadratic,DOM,1.0
+Regional M4 quadratic,ECU,1.0
+Regional M4 quadratic,EGY,1.0
+Regional M4 quadratic,SLV,1.0
+Regional M4 quadratic,SWZ,1.0
+Regional M4 quadratic,ETH,1.0
+Regional M4 quadratic,GAB,1.0
+Regional M4 quadratic,GMB,1.0
+Regional M4 quadratic,GEO,1.0
+Regional M4 quadratic,GHA,1.0
+Regional M4 quadratic,GTM,1.0
+Regional M4 quadratic,GIN,1.0
+Regional M4 quadratic,HND,1.0
+Regional M4 quadratic,IND,1.0
+Regional M4 quadratic,IDN,1.0
+Regional M4 quadratic,IRQ,1.0
+Regional M4 quadratic,JOR,1.0
+Regional M4 quadratic,KAZ,1.0
+Regional M4 quadratic,KEN,1.0
+Regional M4 quadratic,XKX,1.0
+Regional M4 quadratic,KGZ,1.0
+Regional M4 quadratic,LAO,1.0
+Regional M4 quadratic,LBN,1.0
+Regional M4 quadratic,LSO,1.0
+Regional M4 quadratic,LBR,1.0
+Regional M4 quadratic,MDG,1.0
+Regional M4 quadratic,MWI,1.0
+Regional M4 quadratic,MYS,1.0
+Regional M4 quadratic,MLI,1.0
+Regional M4 quadratic,MRT,1.0
+Regional M4 quadratic,MEX,1.0
+Regional M4 quadratic,MDA,1.0
+Regional M4 quadratic,MNG,1.0
+Regional M4 quadratic,MNE,1.0
+Regional M4 quadratic,MAR,1.0
+Regional M4 quadratic,MOZ,1.0
+Regional M4 quadratic,NAM,1.0
+Regional M4 quadratic,NPL,1.0
+Regional M4 quadratic,NIC,1.0
+Regional M4 quadratic,NER,1.0
+Regional M4 quadratic,NGA,1.0
+Regional M4 quadratic,MKD,1.0
+Regional M4 quadratic,PAK,1.0
+Regional M4 quadratic,PRY,1.0
+Regional M4 quadratic,PER,1.0
+Regional M4 quadratic,PHL,1.0
+Regional M4 quadratic,SEN,1.0
+Regional M4 quadratic,SRB,1.0
+Regional M4 quadratic,SLE,1.0
+Regional M4 quadratic,ZAF,1.0
+Regional M4 quadratic,LKA,1.0
+Regional M4 quadratic,TJK,1.0
+Regional M4 quadratic,TZA,1.0
+Regional M4 quadratic,THA,1.0
+Regional M4 quadratic,TGO,1.0
+Regional M4 quadratic,TUN,1.0
+Regional M4 quadratic,TUR,1.0
+Regional M4 quadratic,UGA,1.0
+Regional M4 quadratic,UZB,1.0
+Regional M4 quadratic,VEN,1.0
+Regional M4 quadratic,VNM,1.0
+Regional M4 quadratic,PSE,1.0
+Regional M4 quadratic,ZMB,1.0
+Regional M4 quadratic,ZWE,1.0
+Regional M4 log ratio old/monthly,ALB,1.0
+Regional M4 log ratio old/monthly,ARG,1.0
+Regional M4 log ratio old/monthly,ARM,1.0
+Regional M4 log ratio old/monthly,AZE,1.0
+Regional M4 log ratio old/monthly,BGD,1.0
+Regional M4 log ratio old/monthly,BLZ,1.0
+Regional M4 log ratio old/monthly,BEN,1.0
+Regional M4 log ratio old/monthly,BOL,1.0
+Regional M4 log ratio old/monthly,BIH,1.0
+Regional M4 log ratio old/monthly,BWA,1.0
+Regional M4 log ratio old/monthly,BRA,1.0
+Regional M4 log ratio old/monthly,BGR,1.0
+Regional M4 log ratio old/monthly,BFA,1.0
+Regional M4 log ratio old/monthly,KHM,1.0
+Regional M4 log ratio old/monthly,CMR,1.0
+Regional M4 log ratio old/monthly,TCD,1.0
+Regional M4 log ratio old/monthly,COL,1.0
+Regional M4 log ratio old/monthly,COM,1.0
+Regional M4 log ratio old/monthly,COD,1.0
+Regional M4 log ratio old/monthly,COG,1.0
+Regional M4 log ratio old/monthly,CRI,1.0
+Regional M4 log ratio old/monthly,CIV,1.0
+Regional M4 log ratio old/monthly,DOM,1.0
+Regional M4 log ratio old/monthly,ECU,1.0
+Regional M4 log ratio old/monthly,EGY,1.0
+Regional M4 log ratio old/monthly,SLV,1.0
+Regional M4 log ratio old/monthly,SWZ,1.0
+Regional M4 log ratio old/monthly,ETH,1.0
+Regional M4 log ratio old/monthly,GAB,1.0
+Regional M4 log ratio old/monthly,GMB,1.0
+Regional M4 log ratio old/monthly,GEO,1.0
+Regional M4 log ratio old/monthly,GHA,1.0
+Regional M4 log ratio old/monthly,GTM,1.0
+Regional M4 log ratio old/monthly,GIN,1.0
+Regional M4 log ratio old/monthly,HND,1.0
+Regional M4 log ratio old/monthly,IND,1.0
+Regional M4 log ratio old/monthly,IDN,1.0
+Regional M4 log ratio old/monthly,IRQ,1.0
+Regional M4 log ratio old/monthly,JOR,1.0
+Regional M4 log ratio old/monthly,KAZ,1.0
+Regional M4 log ratio old/monthly,KEN,1.0
+Regional M4 log ratio old/monthly,XKX,1.0
+Regional M4 log ratio old/monthly,KGZ,1.0
+Regional M4 log ratio old/monthly,LAO,1.0
+Regional M4 log ratio old/monthly,LBN,1.0
+Regional M4 log ratio old/monthly,LSO,1.0
+Regional M4 log ratio old/monthly,LBR,1.0
+Regional M4 log ratio old/monthly,MDG,1.0
+Regional M4 log ratio old/monthly,MWI,1.0
+Regional M4 log ratio old/monthly,MYS,1.0
+Regional M4 log ratio old/monthly,MLI,1.0
+Regional M4 log ratio old/monthly,MRT,1.0
+Regional M4 log ratio old/monthly,MEX,1.0
+Regional M4 log ratio old/monthly,MDA,1.0
+Regional M4 log ratio old/monthly,MNG,1.0
+Regional M4 log ratio old/monthly,MNE,1.0
+Regional M4 log ratio old/monthly,MAR,1.0
+Regional M4 log ratio old/monthly,MOZ,1.0
+Regional M4 log ratio old/monthly,NAM,1.0
+Regional M4 log ratio old/monthly,NPL,1.0
+Regional M4 log ratio old/monthly,NIC,1.0
+Regional M4 log ratio old/monthly,NER,1.0
+Regional M4 log ratio old/monthly,NGA,1.0
+Regional M4 log ratio old/monthly,MKD,1.0
+Regional M4 log ratio old/monthly,PAK,1.0
+Regional M4 log ratio old/monthly,PRY,1.0
+Regional M4 log ratio old/monthly,PER,1.0
+Regional M4 log ratio old/monthly,PHL,1.0
+Regional M4 log ratio old/monthly,SEN,1.0
+Regional M4 log ratio old/monthly,SRB,1.0
+Regional M4 log ratio old/monthly,SLE,1.0
+Regional M4 log ratio old/monthly,ZAF,1.0
+Regional M4 log ratio old/monthly,LKA,1.0
+Regional M4 log ratio old/monthly,TJK,1.0
+Regional M4 log ratio old/monthly,TZA,1.0
+Regional M4 log ratio old/monthly,THA,1.0
+Regional M4 log ratio old/monthly,TGO,1.0
+Regional M4 log ratio old/monthly,TUN,1.0
+Regional M4 log ratio old/monthly,TUR,1.0
+Regional M4 log ratio old/monthly,UGA,1.0
+Regional M4 log ratio old/monthly,UZB,1.0
+Regional M4 log ratio old/monthly,VEN,1.0
+Regional M4 log ratio old/monthly,VNM,1.0
+Regional M4 log ratio old/monthly,PSE,1.0
+Regional M4 log ratio old/monthly,ZMB,1.0
+Regional M4 log ratio old/monthly,ZWE,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,ALB,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,ARG,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,ARM,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,BGD,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,BEN,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,BOL,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,BRA,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,BFA,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,CMR,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,TCD,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,COL,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,COM,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,CRI,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,CIV,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,DOM,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,ECU,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,SLV,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,ETH,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,GIN,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,HND,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,IDN,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,KAZ,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,KGZ,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,LAO,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,MWI,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,MLI,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,MEX,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,MDA,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,MNG,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,MOZ,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,NER,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,NGA,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,PAK,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,PRY,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,PER,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,PHL,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,SEN,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,SRB,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,SLE,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,ZAF,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,LKA,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,THA,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,TGO,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,TUR,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,UZB,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,VNM,1.0
+per_si_allsi.cov_pop_tot same sample no interaction,ZWE,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,ALB,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,ARG,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,ARM,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,BGD,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,BEN,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,BOL,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,BRA,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,BFA,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,CMR,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,TCD,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,COL,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,COM,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,CRI,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,CIV,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,DOM,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,ECU,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,SLV,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,ETH,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,GIN,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,HND,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,IDN,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,KAZ,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,KGZ,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,LAO,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,MWI,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,MLI,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,MEX,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,MDA,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,MNG,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,MOZ,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,NER,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,NGA,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,PAK,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,PRY,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,PER,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,PHL,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,SEN,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,SRB,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,SLE,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,ZAF,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,LKA,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,THA,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,TGO,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,TUR,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,UZB,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,VNM,1.0
+per_si_allsi.cov_pop_tot exploratory interaction,ZWE,1.0
+per_si_cp.cov_pop_tot same sample no interaction,ALB,1.0
+per_si_cp.cov_pop_tot same sample no interaction,ARG,1.0
+per_si_cp.cov_pop_tot same sample no interaction,ARM,1.0
+per_si_cp.cov_pop_tot same sample no interaction,BGD,1.0
+per_si_cp.cov_pop_tot same sample no interaction,BEN,1.0
+per_si_cp.cov_pop_tot same sample no interaction,BOL,1.0
+per_si_cp.cov_pop_tot same sample no interaction,BRA,1.0
+per_si_cp.cov_pop_tot same sample no interaction,BFA,1.0
+per_si_cp.cov_pop_tot same sample no interaction,CMR,1.0
+per_si_cp.cov_pop_tot same sample no interaction,TCD,1.0
+per_si_cp.cov_pop_tot same sample no interaction,COL,1.0
+per_si_cp.cov_pop_tot same sample no interaction,COM,1.0
+per_si_cp.cov_pop_tot same sample no interaction,CRI,1.0
+per_si_cp.cov_pop_tot same sample no interaction,CIV,1.0
+per_si_cp.cov_pop_tot same sample no interaction,DOM,1.0
+per_si_cp.cov_pop_tot same sample no interaction,ECU,1.0
+per_si_cp.cov_pop_tot same sample no interaction,SLV,1.0
+per_si_cp.cov_pop_tot same sample no interaction,ETH,1.0
+per_si_cp.cov_pop_tot same sample no interaction,GIN,1.0
+per_si_cp.cov_pop_tot same sample no interaction,HND,1.0
+per_si_cp.cov_pop_tot same sample no interaction,IDN,1.0
+per_si_cp.cov_pop_tot same sample no interaction,KAZ,1.0
+per_si_cp.cov_pop_tot same sample no interaction,KGZ,1.0
+per_si_cp.cov_pop_tot same sample no interaction,LAO,1.0
+per_si_cp.cov_pop_tot same sample no interaction,MWI,1.0
+per_si_cp.cov_pop_tot same sample no interaction,MLI,1.0
+per_si_cp.cov_pop_tot same sample no interaction,MEX,1.0
+per_si_cp.cov_pop_tot same sample no interaction,MDA,1.0
+per_si_cp.cov_pop_tot same sample no interaction,MNG,1.0
+per_si_cp.cov_pop_tot same sample no interaction,MOZ,1.0
+per_si_cp.cov_pop_tot same sample no interaction,NER,1.0
+per_si_cp.cov_pop_tot same sample no interaction,NGA,1.0
+per_si_cp.cov_pop_tot same sample no interaction,PAK,1.0
+per_si_cp.cov_pop_tot same sample no interaction,PRY,1.0
+per_si_cp.cov_pop_tot same sample no interaction,PER,1.0
+per_si_cp.cov_pop_tot same sample no interaction,PHL,1.0
+per_si_cp.cov_pop_tot same sample no interaction,SEN,1.0
+per_si_cp.cov_pop_tot same sample no interaction,SRB,1.0
+per_si_cp.cov_pop_tot same sample no interaction,SLE,1.0
+per_si_cp.cov_pop_tot same sample no interaction,ZAF,1.0
+per_si_cp.cov_pop_tot same sample no interaction,LKA,1.0
+per_si_cp.cov_pop_tot same sample no interaction,THA,1.0
+per_si_cp.cov_pop_tot same sample no interaction,TGO,1.0
+per_si_cp.cov_pop_tot same sample no interaction,TUR,1.0
+per_si_cp.cov_pop_tot same sample no interaction,UZB,1.0
+per_si_cp.cov_pop_tot same sample no interaction,VNM,1.0
+per_si_cp.cov_pop_tot same sample no interaction,ZWE,1.0
+per_si_cp.cov_pop_tot exploratory interaction,ALB,1.0
+per_si_cp.cov_pop_tot exploratory interaction,ARG,1.0
+per_si_cp.cov_pop_tot exploratory interaction,ARM,1.0
+per_si_cp.cov_pop_tot exploratory interaction,BGD,1.0
+per_si_cp.cov_pop_tot exploratory interaction,BEN,1.0
+per_si_cp.cov_pop_tot exploratory interaction,BOL,1.0
+per_si_cp.cov_pop_tot exploratory interaction,BRA,1.0
+per_si_cp.cov_pop_tot exploratory interaction,BFA,1.0
+per_si_cp.cov_pop_tot exploratory interaction,CMR,1.0
+per_si_cp.cov_pop_tot exploratory interaction,TCD,1.0
+per_si_cp.cov_pop_tot exploratory interaction,COL,1.0
+per_si_cp.cov_pop_tot exploratory interaction,COM,1.0
+per_si_cp.cov_pop_tot exploratory interaction,CRI,1.0
+per_si_cp.cov_pop_tot exploratory interaction,CIV,1.0
+per_si_cp.cov_pop_tot exploratory interaction,DOM,1.0
+per_si_cp.cov_pop_tot exploratory interaction,ECU,1.0
+per_si_cp.cov_pop_tot exploratory interaction,SLV,1.0
+per_si_cp.cov_pop_tot exploratory interaction,ETH,1.0
+per_si_cp.cov_pop_tot exploratory interaction,GIN,1.0
+per_si_cp.cov_pop_tot exploratory interaction,HND,1.0
+per_si_cp.cov_pop_tot exploratory interaction,IDN,1.0
+per_si_cp.cov_pop_tot exploratory interaction,KAZ,1.0
+per_si_cp.cov_pop_tot exploratory interaction,KGZ,1.0
+per_si_cp.cov_pop_tot exploratory interaction,LAO,1.0
+per_si_cp.cov_pop_tot exploratory interaction,MWI,1.0
+per_si_cp.cov_pop_tot exploratory interaction,MLI,1.0
+per_si_cp.cov_pop_tot exploratory interaction,MEX,1.0
+per_si_cp.cov_pop_tot exploratory interaction,MDA,1.0
+per_si_cp.cov_pop_tot exploratory interaction,MNG,1.0
+per_si_cp.cov_pop_tot exploratory interaction,MOZ,1.0
+per_si_cp.cov_pop_tot exploratory interaction,NER,1.0
+per_si_cp.cov_pop_tot exploratory interaction,NGA,1.0
+per_si_cp.cov_pop_tot exploratory interaction,PAK,1.0
+per_si_cp.cov_pop_tot exploratory interaction,PRY,1.0
+per_si_cp.cov_pop_tot exploratory interaction,PER,1.0
+per_si_cp.cov_pop_tot exploratory interaction,PHL,1.0
+per_si_cp.cov_pop_tot exploratory interaction,SEN,1.0
+per_si_cp.cov_pop_tot exploratory interaction,SRB,1.0
+per_si_cp.cov_pop_tot exploratory interaction,SLE,1.0
+per_si_cp.cov_pop_tot exploratory interaction,ZAF,1.0
+per_si_cp.cov_pop_tot exploratory interaction,LKA,1.0
+per_si_cp.cov_pop_tot exploratory interaction,THA,1.0
+per_si_cp.cov_pop_tot exploratory interaction,TGO,1.0
+per_si_cp.cov_pop_tot exploratory interaction,TUR,1.0
+per_si_cp.cov_pop_tot exploratory interaction,UZB,1.0
+per_si_cp.cov_pop_tot exploratory interaction,VNM,1.0
+per_si_cp.cov_pop_tot exploratory interaction,ZWE,1.0

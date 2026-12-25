@@ -1,0 +1,9 @@
+﻿Stage,Economies,Respondents / note
+Public microdata v03,140,"143,081"
+Published 2024 all-adult rows matched to microdata,140,No aggregates
+Both focal indicators available,98,"101,945 respondents"
+Primary LMIC sample,92,"95,914 respondents"
+Individual model: complete covariates,90,"91,525 respondents"
+Aggregate model: complete financial covariates,86,"16 low, 37 lower-middle, 33 upper-middle income"
+WDI complete / ASPIRE common subset,72 / 47,Contextual sensitivities
+Viet Nam,1,"1,000; adjusted n=998"
