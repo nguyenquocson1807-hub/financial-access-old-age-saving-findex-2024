@@ -28,8 +28,6 @@ latest=x.sort_values('year').drop_duplicates(['country','code'],keep='last')
 latest.to_csv(out/'selected_context_latest.csv',index=False)
 for code in wdi_codes+aspire_codes:
  z=x[x.code==code]
- entries=[{'countryiso3code':r.country,'date':str(r.year),'value':r.value} for r in z.itertuples()]
- json.dump([{'source':'User provided archives; eligible 2018–2024'},entries],open(out/(code+'.json'),'w'),ensure_ascii=False)
  print(code,'available economy/aggregate codes',latest[latest.code==code].country.nunique(),'years',z.year.min(),z.year.max())
 with open(out/'source_hashes.txt','w') as f:
  for p in [args.wdi_zip,args.aspire_zip]:f.write(hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()+'  '+pathlib.Path(p).name+'\n')

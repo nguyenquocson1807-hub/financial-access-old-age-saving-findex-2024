@@ -39,3 +39,5 @@ Table A10 B,Grouped Gelbach decomposition,tables/appendix/Table_A10_B.csv,data/d
 Table A11 A,Robustness matrix regional M1–M4,tables/appendix/Table_A11_A.csv,tables/supplement/Economy_robustness_coefficients.csv; tables/supplement/Economy_robust_MM.csv
 Table A11 B,Bootstrap and leave-one-out,tables/appendix/Table_A11_B.csv,tables/supplement/Economy_bootstrap.csv; tables/supplement/Economy_influence_flags.csv
 Table A12,Viet Nam adjusted marginal effects,tables/appendix/Table_A12.csv,tables/supplement/VN_adjusted_marginal_effects.csv
+Table 8a,"ILOSTAT pension coverage: same-sample, recent and lag-adjusted models",tables/main/Table_08a.csv,data/derived/ilo_models.csv; data/derived/ilo_economy_year.csv
+Table A13,"ILO/ASPIRE joint, scope-note, all-income and interaction checks",tables/appendix/Table_A13.csv,data/derived/ilo_models.csv; data/derived/ilo_model_membership.csv

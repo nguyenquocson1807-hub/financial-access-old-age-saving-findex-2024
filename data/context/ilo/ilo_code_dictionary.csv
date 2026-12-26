@@ -1,0 +1,614 @@
+dimension,code,label,ref_area,source_url
+cl_soc,SOC_CONTIG_PENSION,Function: Persons above retirement age receiving a pension,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=cl_soc
+source,XA:6635,ILO - Social Security Inquiry Database,ABW,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6636,ILO - Social Security Inquiry Database,AFG,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6579,ILO - Social Security Inquiry Database,AGO,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6637,ILO - Social Security Inquiry Database,AIA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6547,ILO - Social Security Inquiry Database,ALB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6484,ILO - Social Security Inquiry Database,AND,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6638,ILO - Social Security Inquiry Database,ARE,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6531,ILO - Social Security Inquiry Database,ARG,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6468,ILO - Social Security Inquiry Database,ARM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6437,ILO - Social Security Inquiry Database,ATG,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6595,ILO - Social Security Inquiry Database,AUS,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6500,ILO - Social Security Inquiry Database,AUT,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6627,ILO - Social Security Inquiry Database,AZE,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6639,ILO - Social Security Inquiry Database,BDI,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6523,ILO - Social Security Inquiry Database,BEL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6460,ILO - Social Security Inquiry Database,BEN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6539,ILO - Social Security Inquiry Database,BFA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6429,ILO - Social Security Inquiry Database,BGD,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6555,ILO - Social Security Inquiry Database,BGR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6476,ILO - Social Security Inquiry Database,BHR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6571,ILO - Social Security Inquiry Database,BHS,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6414,ILO - Social Security Inquiry Database,BIH,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6587,ILO - Social Security Inquiry Database,BLR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6492,ILO - Social Security Inquiry Database,BLZ,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6603,ILO - Social Security Inquiry Database,BMU,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6445,ILO - Social Security Inquiry Database,BOL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6619,ILO - Social Security Inquiry Database,BRA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6508,ILO - Social Security Inquiry Database,BRB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6512,ILO - Social Security Inquiry Database,BRN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6640,ILO - Social Security Inquiry Database,BTN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6519,ILO - Social Security Inquiry Database,BWA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6456,ILO - Social Security Inquiry Database,CAF,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6527,ILO - Social Security Inquiry Database,CAN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6535,ILO - Social Security Inquiry Database,CHE,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6464,ILO - Social Security Inquiry Database,CHL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6543,ILO - Social Security Inquiry Database,CHN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6410,ILO - Social Security Inquiry Database,CIV,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6551,ILO - Social Security Inquiry Database,CMR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6472,ILO - Social Security Inquiry Database,COD,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6559,ILO - Social Security Inquiry Database,COG,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6433,ILO - Social Security Inquiry Database,COK,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6567,ILO - Social Security Inquiry Database,COL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16236,ILO - Social Security Inquiry Database,COM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6575,ILO - Social Security Inquiry Database,CPV,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6403,ILO - Social Security Inquiry Database,CRI,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6488,ILO - Social Security Inquiry Database,CUB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15942,ILO - Social Security Inquiry Database,CUW,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15943,ILO - Social Security Inquiry Database,CYM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6441,ILO - Social Security Inquiry Database,CYP,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6599,ILO - Social Security Inquiry Database,CZE,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6615,ILO - Social Security Inquiry Database,DEU,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6504,ILO - Social Security Inquiry Database,DJI,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6623,ILO - Social Security Inquiry Database,DMA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6449,ILO - Social Security Inquiry Database,DNK,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6631,ILO - Social Security Inquiry Database,DOM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6451,ILO - Social Security Inquiry Database,DZA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6514,ILO - Social Security Inquiry Database,ECU,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6641,ILO - Social Security Inquiry Database,EGY,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6521,ILO - Social Security Inquiry Database,ESP,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6423,ILO - Social Security Inquiry Database,EST,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6458,ILO - Social Security Inquiry Database,ETH,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6529,ILO - Social Security Inquiry Database,FIN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6408,ILO - Social Security Inquiry Database,FJI,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6462,ILO - Social Security Inquiry Database,FRA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15718,ILO - Social Security Inquiry Database,FSM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6427,ILO - Social Security Inquiry Database,GAB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6541,ILO - Social Security Inquiry Database,GBR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6466,ILO - Social Security Inquiry Database,GEO,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16237,ILO - Social Security Inquiry Database,GGY,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6401,ILO - Social Security Inquiry Database,GHA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6470,ILO - Social Security Inquiry Database,GIN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15938,ILO - Social Security Inquiry Database,GLP,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6431,ILO - Social Security Inquiry Database,GMB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6557,ILO - Social Security Inquiry Database,GNB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6474,ILO - Social Security Inquiry Database,GNQ,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6561,ILO - Social Security Inquiry Database,GRC,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6412,ILO - Social Security Inquiry Database,GRD,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16064,ILO - Social Security Inquiry Database,GRL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6478,ILO - Social Security Inquiry Database,GTM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15944,ILO - Social Security Inquiry Database,GUF,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6573,ILO - Social Security Inquiry Database,GUY,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6482,ILO - Social Security Inquiry Database,HKG,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6577,ILO - Social Security Inquiry Database,HND,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6398,ILO - Social Security Inquiry Database,HRV,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6581,ILO - Social Security Inquiry Database,HTI,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6486,ILO - Social Security Inquiry Database,HUN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6585,ILO - Social Security Inquiry Database,IDN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6439,ILO - Social Security Inquiry Database,IMN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6589,ILO - Social Security Inquiry Database,IND,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6490,ILO - Social Security Inquiry Database,IRL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6593,ILO - Social Security Inquiry Database,IRN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6416,ILO - Social Security Inquiry Database,IRQ,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6597,ILO - Social Security Inquiry Database,ISL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6494,ILO - Social Security Inquiry Database,ISR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6601,ILO - Social Security Inquiry Database,ITA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6443,ILO - Social Security Inquiry Database,JAM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16715,ILO - Social Security Inquiry Database,JEY,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6498,ILO - Social Security Inquiry Database,JOR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6609,ILO - Social Security Inquiry Database,JPN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6405,ILO - Social Security Inquiry Database,KAZ,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6613,ILO - Social Security Inquiry Database,KEN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6502,ILO - Social Security Inquiry Database,KGZ,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6617,ILO - Social Security Inquiry Database,KHM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6447,ILO - Social Security Inquiry Database,KIR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6621,ILO - Social Security Inquiry Database,KNA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6506,ILO - Social Security Inquiry Database,KOR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16717,ILO - Social Security Inquiry Database,KOS,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6420,ILO - Social Security Inquiry Database,KWT,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6629,ILO - Social Security Inquiry Database,LAO,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6510,ILO - Social Security Inquiry Database,LBN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6633,ILO - Social Security Inquiry Database,LBR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6421,ILO - Social Security Inquiry Database,LBY,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6513,ILO - Social Security Inquiry Database,LCA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6452,ILO - Social Security Inquiry Database,LIE,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6515,ILO - Social Security Inquiry Database,LKA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6642,ILO - Social Security Inquiry Database,LSO,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6516,ILO - Social Security Inquiry Database,LTU,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6453,ILO - Social Security Inquiry Database,LUX,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6518,ILO - Social Security Inquiry Database,LVA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6422,ILO - Social Security Inquiry Database,MAC,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6520,ILO - Social Security Inquiry Database,MAR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16716,ILO - Social Security Inquiry Database,MCO,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6522,ILO - Social Security Inquiry Database,MDA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6407,ILO - Social Security Inquiry Database,MDG,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6524,ILO - Social Security Inquiry Database,MDV,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6457,ILO - Social Security Inquiry Database,MEX,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6526,ILO - Social Security Inquiry Database,MHL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6424,ILO - Social Security Inquiry Database,MKD,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6528,ILO - Social Security Inquiry Database,MLI,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6459,ILO - Social Security Inquiry Database,MLT,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6530,ILO - Social Security Inquiry Database,MMR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6400,ILO - Social Security Inquiry Database,MNE,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6532,ILO - Social Security Inquiry Database,MNG,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6534,ILO - Social Security Inquiry Database,MOZ,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6426,ILO - Social Security Inquiry Database,MRT,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16234,ILO - Social Security Inquiry Database,MSR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15930,ILO - Social Security Inquiry Database,MTQ,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6538,ILO - Social Security Inquiry Database,MUS,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6409,ILO - Social Security Inquiry Database,MWI,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6428,ILO - Social Security Inquiry Database,MYS,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6544,ILO - Social Security Inquiry Database,NAM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6467,ILO - Social Security Inquiry Database,NCL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6546,ILO - Social Security Inquiry Database,NER,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6548,ILO - Social Security Inquiry Database,NGA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6469,ILO - Social Security Inquiry Database,NIC,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16238,ILO - Social Security Inquiry Database,NIU,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6430,ILO - Social Security Inquiry Database,NLD,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6552,ILO - Social Security Inquiry Database,NOR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6471,ILO - Social Security Inquiry Database,NPL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6554,ILO - Social Security Inquiry Database,NRU,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6411,ILO - Social Security Inquiry Database,NZL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6556,ILO - Social Security Inquiry Database,OMN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6473,ILO - Social Security Inquiry Database,PAK,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6558,ILO - Social Security Inquiry Database,PAN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6432,ILO - Social Security Inquiry Database,PER,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6560,ILO - Social Security Inquiry Database,PHL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6475,ILO - Social Security Inquiry Database,PLW,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6562,ILO - Social Security Inquiry Database,PNG,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6402,ILO - Social Security Inquiry Database,POL,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15915,ILO - Social Security Inquiry Database,PRI,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6566,ILO - Social Security Inquiry Database,PRT,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6434,ILO - Social Security Inquiry Database,PRY,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15919,ILO - Social Security Inquiry Database,PSE,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6570,ILO - Social Security Inquiry Database,QAT,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6572,ILO - Social Security Inquiry Database,ROU,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6481,ILO - Social Security Inquiry Database,RUS,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6574,ILO - Social Security Inquiry Database,RWA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6436,ILO - Social Security Inquiry Database,SAU,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6483,ILO - Social Security Inquiry Database,SDN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6578,ILO - Social Security Inquiry Database,SEN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6396,ILO - Social Security Inquiry Database,SGP,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6485,ILO - Social Security Inquiry Database,SLB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6582,ILO - Social Security Inquiry Database,SLE,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6438,ILO - Social Security Inquiry Database,SLV,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6584,ILO - Social Security Inquiry Database,SMR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16235,ILO - Social Security Inquiry Database,SOM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15926,ILO - Social Security Inquiry Database,SPM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6415,ILO - Social Security Inquiry Database,SRB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15911,ILO - Social Security Inquiry Database,SSD,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6489,ILO - Social Security Inquiry Database,STP,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6590,ILO - Social Security Inquiry Database,SUR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6440,ILO - Social Security Inquiry Database,SVK,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6592,ILO - Social Security Inquiry Database,SVN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6491,ILO - Social Security Inquiry Database,SWE,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6594,ILO - Social Security Inquiry Database,SWZ,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6404,ILO - Social Security Inquiry Database,SYC,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6596,ILO - Social Security Inquiry Database,SYR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15934,ILO - Social Security Inquiry Database,TCA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6598,ILO - Social Security Inquiry Database,TCD,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6442,ILO - Social Security Inquiry Database,TGO,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6600,ILO - Social Security Inquiry Database,THA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6495,ILO - Social Security Inquiry Database,TJK,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6417,ILO - Social Security Inquiry Database,TKM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6604,ILO - Social Security Inquiry Database,TLS,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6497,ILO - Social Security Inquiry Database,TON,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6606,ILO - Social Security Inquiry Database,TTO,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6444,ILO - Social Security Inquiry Database,TUN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6608,ILO - Social Security Inquiry Database,TUR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6499,ILO - Social Security Inquiry Database,TUV,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6610,ILO - Social Security Inquiry Database,TWN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6501,ILO - Social Security Inquiry Database,TZA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6614,ILO - Social Security Inquiry Database,UGA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6446,ILO - Social Security Inquiry Database,UKR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6503,ILO - Social Security Inquiry Database,URY,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6618,ILO - Social Security Inquiry Database,USA,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6419,ILO - Social Security Inquiry Database,UZB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6620,ILO - Social Security Inquiry Database,VCT,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6505,ILO - Social Security Inquiry Database,VEN,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6622,ILO - Social Security Inquiry Database,VGB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15904,ILO - Social Security Inquiry Database,VIR,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6624,ILO - Social Security Inquiry Database,VNM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6507,ILO - Social Security Inquiry Database,VUT,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6406,ILO - Social Security Inquiry Database,WSM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8405,ILO - Modelled Estimates,X01,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8402,ILO - Modelled Estimates,X02,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8403,ILO - Modelled Estimates,X03,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8401,ILO - Modelled Estimates,X04,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8404,ILO - Modelled Estimates,X05,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8372,ILO - Modelled Estimates,X06,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8406,ILO - Modelled Estimates,X07,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8407,ILO - Modelled Estimates,X08,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8408,ILO - Modelled Estimates,X09,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8373,ILO - Modelled Estimates,X10,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8409,ILO - Modelled Estimates,X11,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8374,ILO - Modelled Estimates,X13,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8411,ILO - Modelled Estimates,X14,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8412,ILO - Modelled Estimates,X15,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8413,ILO - Modelled Estimates,X16,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8392,ILO - Modelled Estimates,X17,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8375,ILO - Modelled Estimates,X18,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8376,ILO - Modelled Estimates,X19,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8387,ILO - Modelled Estimates,X20,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8377,ILO - Modelled Estimates,X21,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8415,ILO - Modelled Estimates,X23,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8416,ILO - Modelled Estimates,X24,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8417,ILO - Modelled Estimates,X25,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8378,ILO - Modelled Estimates,X26,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8419,ILO - Modelled Estimates,X28,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8420,ILO - Modelled Estimates,X29,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8421,ILO - Modelled Estimates,X30,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8379,ILO - Modelled Estimates,X31,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8380,ILO - Modelled Estimates,X32,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8381,ILO - Modelled Estimates,X33,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8382,ILO - Modelled Estimates,X34,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8422,ILO - Modelled Estimates,X35,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8384,ILO - Modelled Estimates,X36,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8423,ILO - Modelled Estimates,X37,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8424,ILO - Modelled Estimates,X38,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8425,ILO - Modelled Estimates,X39,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8385,ILO - Modelled Estimates,X40,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8426,ILO - Modelled Estimates,X41,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8427,ILO - Modelled Estimates,X42,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8428,ILO - Modelled Estimates,X43,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8429,ILO - Modelled Estimates,X44,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8386,ILO - Modelled Estimates,X45,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8432,ILO - Modelled Estimates,X48,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8388,ILO - Modelled Estimates,X49,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8434,ILO - Modelled Estimates,X51,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8435,ILO - Modelled Estimates,X52,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8436,ILO - Modelled Estimates,X53,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8389,ILO - Modelled Estimates,X54,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8390,ILO - Modelled Estimates,X55,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8391,ILO - Modelled Estimates,X56,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8438,ILO - Modelled Estimates,X58,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8393,ILO - Modelled Estimates,X60,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8440,ILO - Modelled Estimates,X61,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8441,ILO - Modelled Estimates,X62,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8442,ILO - Modelled Estimates,X63,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8394,ILO - Modelled Estimates,X64,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8443,ILO - Modelled Estimates,X65,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8444,ILO - Modelled Estimates,X66,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8395,ILO - Modelled Estimates,X67,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8396,ILO - Modelled Estimates,X68,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8383,ILO - Modelled Estimates,X69,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8397,ILO - Modelled Estimates,X70,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8446,ILO - Modelled Estimates,X72,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8447,ILO - Modelled Estimates,X73,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8398,ILO - Modelled Estimates,X74,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8448,ILO - Modelled Estimates,X75,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8449,ILO - Modelled Estimates,X76,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8450,ILO - Modelled Estimates,X77,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8399,ILO - Modelled Estimates,X78,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:8400,ILO - Modelled Estimates,X79,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:12988,ILO - Modelled Estimates,X82,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:12989,ILO - Modelled Estimates,X83,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:12987,ILO - Modelled Estimates,X84,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:12990,ILO - Modelled Estimates,X85,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:13329,ILO - Modelled Estimates,X87,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:14065,ILO - Modelled Estimates,X88,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:14066,ILO - Modelled Estimates,X89,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15672,ILO - Modelled Estimates,X90,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15716,ILO - Modelled Estimates,X91,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15724,ILO - Modelled Estimates,X92,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:15736,ILO - Modelled Estimates,X94,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16111,ILO - Modelled Estimates,X97,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16212,ILO - Modelled Estimates,X98,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16213,ILO - Modelled Estimates,X99,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:16214,ILO - Modelled Estimates,XA1,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6630,ILO - Social Security Inquiry Database,YEM,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6632,ILO - Social Security Inquiry Database,ZAF,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6511,ILO - Social Security Inquiry Database,ZMB,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+source,XA:6634,ILO - Social Security Inquiry Database,ZWE,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=source
+note_classif,C15:6326,Social security coverage: Estimated based on legal coverage,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=note_classif
+note_classif,C15:6331,Social security coverage: National estimate,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=note_classif
+note_classif,C15:6327,Social security coverage: Based on available data mainly from central government schemes,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=note_classif
+note_classif,C15:6330,Social security coverage: Data not available for BOCW Fund,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=note_classif
+note_classif,C15:6332,Social security coverage: Estimated based on available data for Public Sector Pension and Social Security Allowance Programme (SSA) only,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=note_classif
+note_classif,C15:6565,Social security coverage: Estimated based on national programmes only,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=note_classif
+sex,SEX_T,Total,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=sex
+ref_area,AFG,Afghanistan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ALB,Albania,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,DZA,Algeria,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,AND,Andorra,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,AGO,Angola,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,AIA,Anguilla,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ATG,Antigua and Barbuda,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ARG,Argentina,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ARM,Armenia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ABW,Aruba,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,AUS,Australia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,AUT,Austria,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,AZE,Azerbaijan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BHS,Bahamas,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BHR,Bahrain,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BGD,Bangladesh,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BRB,Barbados,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BLR,Belarus,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BEL,Belgium,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BLZ,Belize,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BEN,Benin,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BMU,Bermuda,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BTN,Bhutan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BOL,"Bolivia, Plurinational State of",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BIH,Bosnia and Herzegovina,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BWA,Botswana,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BRA,Brazil,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,VGB,British Virgin Islands,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BRN,Brunei Darussalam,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BGR,Bulgaria,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BFA,Burkina Faso,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,BDI,Burundi,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,KHM,Cambodia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CMR,Cameroon,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CAN,Canada,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CPV,Cape Verde,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CYM,Cayman Islands,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CAF,Central African Republic,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TCD,Chad,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CHL,Chile,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CHN,China,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,COL,Colombia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,COM,Comoros,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,COG,Congo,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,COD,"Congo, Democratic Republic of the",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,COK,Cook Islands,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CRI,Costa Rica,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,HRV,Croatia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CUB,Cuba,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CUW,Curaçao,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CYP,Cyprus,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CZE,Czechia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CIV,Côte d'Ivoire,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,DNK,Denmark,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,DJI,Djibouti,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,DMA,Dominica,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,DOM,Dominican Republic,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ECU,Ecuador,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,EGY,Egypt,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SLV,El Salvador,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GNQ,Equatorial Guinea,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,EST,Estonia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SWZ,Eswatini,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ETH,Ethiopia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,FJI,Fiji,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,FIN,Finland,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,FRA,France,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GUF,French Guiana,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GAB,Gabon,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GMB,Gambia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GEO,Georgia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,DEU,Germany,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GHA,Ghana,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GRC,Greece,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GRL,Greenland,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GRD,Grenada,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GLP,Guadeloupe,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GTM,Guatemala,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GGY,Guernsey,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GIN,Guinea,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GNB,Guinea-Bissau,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GUY,Guyana,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,HTI,Haiti,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,HND,Honduras,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,HKG,"Hong Kong, China",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,HUN,Hungary,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ISL,Iceland,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,IND,India,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,IDN,Indonesia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,IRN,"Iran, Islamic Republic of",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,IRQ,Iraq,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,IRL,Ireland,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,IMN,Isle of Man,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ISR,Israel,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ITA,Italy,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,JAM,Jamaica,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,JPN,Japan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,JEY,Jersey,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,JOR,Jordan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,KAZ,Kazakhstan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,KEN,Kenya,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,KIR,Kiribati,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,KOR,Republic of Korea,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,KOS,Kosovo,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,KWT,Kuwait,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,KGZ,Kyrgyzstan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LAO,Lao People's Democratic Republic,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LVA,Latvia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LBN,Lebanon,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LSO,Lesotho,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LBR,Liberia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LBY,Libya,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LIE,Liechtenstein,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LTU,Lithuania,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LUX,Luxembourg,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MAC,"Macau, China",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MDG,Madagascar,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MWI,Malawi,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MYS,Malaysia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MDV,Maldives,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MLI,Mali,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MLT,Malta,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MHL,Marshall Islands,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MTQ,Martinique,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MRT,Mauritania,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MUS,Mauritius,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MEX,Mexico,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,FSM,"Micronesia, Federated States of",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MDA,Republic of Moldova,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MCO,Monaco,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MNG,Mongolia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MNE,Montenegro,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MSR,Montserrat,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MAR,Morocco,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MOZ,Mozambique,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MMR,Myanmar,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NAM,Namibia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NRU,Naoero,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NPL,Nepal,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NLD,Netherlands,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NCL,New Caledonia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NZL,New Zealand,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NIC,Nicaragua,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NER,Niger,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NGA,Nigeria,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NIU,Niue,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,MKD,North Macedonia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,NOR,Norway,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,PSE,Occupied Palestinian Territory,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,OMN,Oman,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,PAK,Pakistan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,PLW,Palau,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,PAN,Panama,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,PNG,Papua New Guinea,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,PRY,Paraguay,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,PER,Peru,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,PHL,Philippines,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,POL,Poland,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,PRT,Portugal,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,PRI,Puerto Rico,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,QAT,Qatar,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ROU,Romania,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,RUS,Russian Federation,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,RWA,Rwanda,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,KNA,Saint Kitts and Nevis,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LCA,Saint Lucia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SPM,Saint Pierre and Miquelon,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,VCT,Saint Vincent and the Grenadines,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,WSM,Samoa,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SMR,San Marino,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,STP,Sao Tome and Principe,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SAU,Saudi Arabia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SEN,Senegal,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SRB,Serbia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SYC,Seychelles,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SLE,Sierra Leone,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SGP,Singapore,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SVK,Slovakia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SVN,Slovenia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SLB,Solomon Islands,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SOM,Somalia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ZAF,South Africa,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SSD,South Sudan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ESP,Spain,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,LKA,Sri Lanka,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SDN,Sudan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SUR,Suriname,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SWE,Sweden,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,CHE,Switzerland,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,SYR,Syrian Arab Republic,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TWN,"Taiwan, China",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TJK,Tajikistan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TZA,"Tanzania, United Republic of",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,THA,Thailand,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TLS,Timor-Leste,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TGO,Togo,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TON,Tonga,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TTO,Trinidad and Tobago,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TUN,Tunisia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TUR,Türkiye,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TKM,Turkmenistan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TCA,Turks and Caicos Islands,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,TUV,Tuvalu,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,UGA,Uganda,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,UKR,Ukraine,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ARE,United Arab Emirates,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,GBR,United Kingdom of Great Britain and Northern Ireland,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,USA,United States of America,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,VIR,United States Virgin Islands,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,URY,Uruguay,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,UZB,Uzbekistan,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,VUT,Vanuatu,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,VEN,"Venezuela, Bolivarian Republic of",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,VNM,Viet Nam,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,YEM,Yemen,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ZMB,Zambia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,ZWE,Zimbabwe,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X01,World,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X02,World: Low income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X03,World: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X04,World: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X05,World: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X98,World excluding India and China,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X99,World: Lower-middle income excluding India,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,XA1,World: Upper-middle income excluding China,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X06,Africa,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X07,Africa: Low income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X08,Africa: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X09,Africa: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X10,Northern Africa,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X11,Northern Africa: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X13,Sub-Saharan Africa,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X14,Sub-Saharan Africa: Low income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X15,Sub-Saharan Africa: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X16,Sub-Saharan Africa: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X17,Central Africa,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X18,Eastern Africa,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X19,Southern Africa,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X20,Western Africa,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X21,Americas,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X23,Americas: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X24,Americas: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X25,Americas: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X26,Latin America and the Caribbean,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X28,Latin America and the Caribbean: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X29,Latin America and the Caribbean: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X30,Latin America and the Caribbean: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X31,Caribbean,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X32,Central America,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X33,South America,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X34,Northern America,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X35,Northern America: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X36,Arab States,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X94,Arab States: Low income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X37,Arab States: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X38,Arab States: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X39,Arab States: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X40,Asia and the Pacific,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X41,Asia and the Pacific: Low income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X42,Asia and the Pacific: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X43,Asia and the Pacific: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X44,Asia and the Pacific: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X45,Eastern Asia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X48,Eastern Asia: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X49,South-Eastern Asia and the Pacific,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X51,South-Eastern Asia and the Pacific: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X52,South-Eastern Asia and the Pacific: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X53,South-Eastern Asia and the Pacific: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X54,South-Eastern Asia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X55,Pacific Islands,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X56,Southern Asia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X58,Southern Asia: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X60,Europe and Central Asia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X61,Europe and Central Asia: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X62,Europe and Central Asia: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X63,Europe and Central Asia: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X64,"Northern, Southern and Western Europe",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X65,"Northern, Southern and Western Europe: Upper-middle income",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X66,"Northern, Southern and Western Europe: High income",,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X67,Northern Europe,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X68,Southern Europe,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X69,Western Europe,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X70,Eastern Europe,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X72,Eastern Europe: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X73,Eastern Europe: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X78,Central and Western Asia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X75,Central and Western Asia: Lower-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X76,Central and Western Asia: Upper-middle income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X77,Central and Western Asia: High income,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X74,Central Asia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X79,Western Asia,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X84,ASEAN,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X97,APEC,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X85,BRICS,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X82,European Union 28,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X92,European Union 27,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X83,G20,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X87,World excluding BRICS,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X88,G7,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X89,MENA,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X90,Arab League,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+ref_area,X91,CARICOM,,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=ref_area
+indicator,SDG_0131_SEX_SOC_RT,SDG indicator 1.3.1: Proportion of population covered by social protection floors/systems by sex and function (%),,https://rplumber.ilo.org/metadata/dic?format=.csv&lang=en&var=indicator

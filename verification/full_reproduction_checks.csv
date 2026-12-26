@@ -2,6 +2,7 @@ file,status
 tables/main/Table_03_panel_B.csv,PASS
 tables/appendix/Table_A08.csv,PASS
 tables/main/Table_08.csv,PASS
+tables/main/Table_08a.csv,PASS
 tables/main/Table_02a_panel_C.csv,PASS
 tables/appendix/Table_A10_A.csv,PASS
 tables/main/Table_11.csv,PASS
@@ -18,6 +19,7 @@ tables/main/Table_04.csv,PASS
 tables/main/Table_07.csv,PASS
 tables/main/Table_02a_panel_A.csv,PASS
 tables/appendix/Table_A04.csv,PASS
+tables/appendix/Table_A13.csv,PASS
 tables/main/Table_06.csv,PASS
 tables/appendix/Table_A07.csv,PASS
 tables/appendix/Table_A05.csv,PASS
@@ -62,10 +64,13 @@ data/derived/merged_economy_data.csv,PASS
 data/derived/context_model_membership.csv,PASS
 data/derived/context_years_full.csv,PASS
 data/derived/wdi_audit.csv,PASS
+data/derived/ilo_models.csv,PASS
 data/derived/country_audit.csv,PASS
 data/derived/sample_membership.csv,PASS
 data/derived/gelbach.csv,PASS
 data/derived/indicator_dictionary.csv,PASS
+data/derived/ilo_economy_year.csv,PASS
+data/derived/ilo_skipped.csv,PASS
 data/derived/multinomial_coefficients.csv,PASS
 data/derived/gelbach_bootstrap.csv,PASS
 data/derived/auxiliary_model_membership.csv,PASS
@@ -73,7 +78,9 @@ data/derived/logit.csv,PASS
 data/derived/context_skipped.csv,PASS
 data/derived/context_models.csv,PASS
 data/derived/cross_reg.csv,PASS
+data/derived/ilo_model_membership.csv,PASS
 data/derived/multinomial.csv,PASS
+data/derived/ilo_year_distribution.csv,PASS
 data/derived/auxiliary_models.csv,PASS
 data/derived/cross_diag.csv,PASS
 data/derived/cross_model_membership.csv,PASS

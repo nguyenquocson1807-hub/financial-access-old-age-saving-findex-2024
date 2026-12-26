@@ -84,7 +84,7 @@ for nm,zz in [('All',a),('LMIC',a[a.lm])]:
 wd=['SP.POP.DPND.OL','SP.DYN.LE00.IN','NY.GDP.PCAP.PP.KD','SI.POV.GINI'];ctx=a.copy()
 for code in wd:
  try:
-  js=json.load(open(root/(code+'.json')))[1];j=pd.DataFrame([dict(codewb=x['countryiso3code'],year=int(x['date']),val=x['value']) for x in js if x['value'] is not None]).sort_values('year').drop_duplicates('codewb',keep='last').set_index('codewb')
+  cs=pd.read_csv(root/'eligible_context_long.csv');j=cs[cs.code==code].rename(columns={'country':'codewb','value':'val'}).sort_values('year').drop_duplicates('codewb',keep='last').set_index('codewb')
   ctx[code]=j.val;ctx[code+'_year']=j.year
  except Exception as e: print('WDI not available',code,str(e)[:80])
 if all(c in ctx for c in wd):

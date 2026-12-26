@@ -24,3 +24,30 @@ for code in s.code.unique():
  assert np.allclose(v.value,z[code],equal_nan=True) and np.allclose(v.year,z[code+'_year'],equal_nan=True)
  assert v.year.dropna().between(2018,2024).all()
 print('PASS: public file checksums, four OLS identities, all model membership counts, age reconciliation, multinomial AME sum, Figure 2 points and eight contextual series.')
+# Independently verify ILO selection, matches, model membership and key OLS/HC3 estimates.
+from scipy.stats import t
+p=ROOT/'data/context/ilo/SDG_0131_SEX_SOC_RT_A.csv.gz'
+a=pd.read_csv(R/'ilo_economy_year.csv').set_index('codewb')
+raw=pd.read_csv(p);sel=raw[(raw.indicator=='SDG_0131_SEX_SOC_RT')&(raw.sex=='SEX_T')&(raw.classif1=='SOC_CONTIG_PENSION')&raw.time.between(2018,2024)&raw.ref_area.isin(a.index)&raw.obs_value.notna()]
+assert not sel.duplicated(['ref_area','time']).any()
+sel=sel.sort_values('time').drop_duplicates('ref_area',keep='last').set_index('ref_area').reindex(a.index)
+assert np.allclose(sel.obs_value,a.pension_pct,equal_nan=True) and np.allclose(sel.time,a.pension_year,equal_nan=True)
+assert a.pension_pct.notna().sum()==93 and a.loc['VNM','pension_pct']==40.9 and a.loc['VNM','pension_year']==2019
+mod=pd.read_csv(R/'ilo_models.csv');mem=pd.read_csv(R/'ilo_model_membership.csv')
+assert mem.groupby('model').codewb.nunique().eq(mod.groupby('model').n.first()).all()
+assert mod.groupby('model').size().eq(mod.groupby('model').k.first()).all()
+assert len(mod.model.unique())==17 and mod.max_leverage.max()<1-1e-8
+# independently reconstruct design and OLS via QR for primary common-sample models
+for model in ['ILO M4 common','ILO M4 + pension','ILO M8 common','ILO M9','ILO recent M8','ILO recent M9','ILO lag M8','ILO lag M9']:
+ q=mod[mod.model==model];z=a.loc[mem[mem.model==model].codewb]
+ cols=q.term.tolist();X=[]
+ for col in cols:
+  if col=='constant':X.append(np.ones(len(z)))
+  elif col.startswith('income_'):X.append((z.income==col[7:]).astype(float))
+  elif col.startswith('region_'):X.append((z.region==col[7:]).astype(float))
+  else:X.append(z[col].values)
+ X=np.column_stack(X);y=z.fin45a.values;Q,RR=np.linalg.qr(X);b=np.linalg.solve(RR,Q.T@y);e=y-X@b;h=(Q**2).sum(axis=1);P=np.linalg.solve(RR,Q.T);se=np.sqrt((P**2)@((e/(1-h))**2))
+ assert np.allclose(b,q.b) and np.allclose(se,q.se)
+ assert np.allclose(2*t.sf(abs(b/se),len(z)-len(cols)),q.p)
+ assert np.isclose(1-e@e/np.sum((y-y.mean())**2),q.r2.iloc[0])
+print('PASS: ILO raw-to-latest join, all 17 model membership/rank/leverage audits, independent QR OLS/HC3/t and R² for eight primary models.')

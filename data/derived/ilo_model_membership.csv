@@ -1,0 +1,1070 @@
+model,codewb
+ILO M4 common,ALB
+ILO M4 common,ARG
+ILO M4 common,ARM
+ILO M4 common,AZE
+ILO M4 common,BGD
+ILO M4 common,BLZ
+ILO M4 common,BEN
+ILO M4 common,BOL
+ILO M4 common,BIH
+ILO M4 common,BWA
+ILO M4 common,BRA
+ILO M4 common,BGR
+ILO M4 common,BFA
+ILO M4 common,KHM
+ILO M4 common,CMR
+ILO M4 common,TCD
+ILO M4 common,COL
+ILO M4 common,COM
+ILO M4 common,COD
+ILO M4 common,CRI
+ILO M4 common,CIV
+ILO M4 common,DOM
+ILO M4 common,ECU
+ILO M4 common,EGY
+ILO M4 common,SLV
+ILO M4 common,SWZ
+ILO M4 common,ETH
+ILO M4 common,GEO
+ILO M4 common,GHA
+ILO M4 common,GTM
+ILO M4 common,GIN
+ILO M4 common,HND
+ILO M4 common,IND
+ILO M4 common,IDN
+ILO M4 common,IRQ
+ILO M4 common,JOR
+ILO M4 common,KAZ
+ILO M4 common,KEN
+ILO M4 common,KGZ
+ILO M4 common,LAO
+ILO M4 common,LBN
+ILO M4 common,LSO
+ILO M4 common,LBR
+ILO M4 common,MDG
+ILO M4 common,MWI
+ILO M4 common,MYS
+ILO M4 common,MLI
+ILO M4 common,MRT
+ILO M4 common,MEX
+ILO M4 common,MDA
+ILO M4 common,MNG
+ILO M4 common,MNE
+ILO M4 common,MAR
+ILO M4 common,MOZ
+ILO M4 common,NAM
+ILO M4 common,NPL
+ILO M4 common,NIC
+ILO M4 common,NGA
+ILO M4 common,MKD
+ILO M4 common,PAK
+ILO M4 common,PRY
+ILO M4 common,PER
+ILO M4 common,PHL
+ILO M4 common,SEN
+ILO M4 common,SRB
+ILO M4 common,SLE
+ILO M4 common,ZAF
+ILO M4 common,LKA
+ILO M4 common,TJK
+ILO M4 common,TZA
+ILO M4 common,THA
+ILO M4 common,TGO
+ILO M4 common,TUN
+ILO M4 common,TUR
+ILO M4 common,UGA
+ILO M4 common,UZB
+ILO M4 common,VEN
+ILO M4 common,VNM
+ILO M4 common,PSE
+ILO M4 common,ZMB
+ILO M4 common,ZWE
+ILO M4 + pension,ALB
+ILO M4 + pension,ARG
+ILO M4 + pension,ARM
+ILO M4 + pension,AZE
+ILO M4 + pension,BGD
+ILO M4 + pension,BLZ
+ILO M4 + pension,BEN
+ILO M4 + pension,BOL
+ILO M4 + pension,BIH
+ILO M4 + pension,BWA
+ILO M4 + pension,BRA
+ILO M4 + pension,BGR
+ILO M4 + pension,BFA
+ILO M4 + pension,KHM
+ILO M4 + pension,CMR
+ILO M4 + pension,TCD
+ILO M4 + pension,COL
+ILO M4 + pension,COM
+ILO M4 + pension,COD
+ILO M4 + pension,CRI
+ILO M4 + pension,CIV
+ILO M4 + pension,DOM
+ILO M4 + pension,ECU
+ILO M4 + pension,EGY
+ILO M4 + pension,SLV
+ILO M4 + pension,SWZ
+ILO M4 + pension,ETH
+ILO M4 + pension,GEO
+ILO M4 + pension,GHA
+ILO M4 + pension,GTM
+ILO M4 + pension,GIN
+ILO M4 + pension,HND
+ILO M4 + pension,IND
+ILO M4 + pension,IDN
+ILO M4 + pension,IRQ
+ILO M4 + pension,JOR
+ILO M4 + pension,KAZ
+ILO M4 + pension,KEN
+ILO M4 + pension,KGZ
+ILO M4 + pension,LAO
+ILO M4 + pension,LBN
+ILO M4 + pension,LSO
+ILO M4 + pension,LBR
+ILO M4 + pension,MDG
+ILO M4 + pension,MWI
+ILO M4 + pension,MYS
+ILO M4 + pension,MLI
+ILO M4 + pension,MRT
+ILO M4 + pension,MEX
+ILO M4 + pension,MDA
+ILO M4 + pension,MNG
+ILO M4 + pension,MNE
+ILO M4 + pension,MAR
+ILO M4 + pension,MOZ
+ILO M4 + pension,NAM
+ILO M4 + pension,NPL
+ILO M4 + pension,NIC
+ILO M4 + pension,NGA
+ILO M4 + pension,MKD
+ILO M4 + pension,PAK
+ILO M4 + pension,PRY
+ILO M4 + pension,PER
+ILO M4 + pension,PHL
+ILO M4 + pension,SEN
+ILO M4 + pension,SRB
+ILO M4 + pension,SLE
+ILO M4 + pension,ZAF
+ILO M4 + pension,LKA
+ILO M4 + pension,TJK
+ILO M4 + pension,TZA
+ILO M4 + pension,THA
+ILO M4 + pension,TGO
+ILO M4 + pension,TUN
+ILO M4 + pension,TUR
+ILO M4 + pension,UGA
+ILO M4 + pension,UZB
+ILO M4 + pension,VEN
+ILO M4 + pension,VNM
+ILO M4 + pension,PSE
+ILO M4 + pension,ZMB
+ILO M4 + pension,ZWE
+ILO M8 common,ALB
+ILO M8 common,ARG
+ILO M8 common,ARM
+ILO M8 common,BGD
+ILO M8 common,BLZ
+ILO M8 common,BEN
+ILO M8 common,BOL
+ILO M8 common,BIH
+ILO M8 common,BRA
+ILO M8 common,BGR
+ILO M8 common,BFA
+ILO M8 common,CMR
+ILO M8 common,TCD
+ILO M8 common,COL
+ILO M8 common,COM
+ILO M8 common,COD
+ILO M8 common,CRI
+ILO M8 common,CIV
+ILO M8 common,DOM
+ILO M8 common,ECU
+ILO M8 common,EGY
+ILO M8 common,SLV
+ILO M8 common,ETH
+ILO M8 common,GEO
+ILO M8 common,GTM
+ILO M8 common,GIN
+ILO M8 common,HND
+ILO M8 common,IND
+ILO M8 common,IDN
+ILO M8 common,IRQ
+ILO M8 common,KAZ
+ILO M8 common,KEN
+ILO M8 common,KGZ
+ILO M8 common,LAO
+ILO M8 common,LBN
+ILO M8 common,MDG
+ILO M8 common,MWI
+ILO M8 common,MYS
+ILO M8 common,MLI
+ILO M8 common,MRT
+ILO M8 common,MEX
+ILO M8 common,MDA
+ILO M8 common,MNG
+ILO M8 common,MNE
+ILO M8 common,MOZ
+ILO M8 common,NPL
+ILO M8 common,NGA
+ILO M8 common,MKD
+ILO M8 common,PAK
+ILO M8 common,PRY
+ILO M8 common,PER
+ILO M8 common,PHL
+ILO M8 common,SEN
+ILO M8 common,SRB
+ILO M8 common,SLE
+ILO M8 common,ZAF
+ILO M8 common,LKA
+ILO M8 common,TJK
+ILO M8 common,TZA
+ILO M8 common,THA
+ILO M8 common,TGO
+ILO M8 common,TUN
+ILO M8 common,TUR
+ILO M8 common,UGA
+ILO M8 common,UZB
+ILO M8 common,VNM
+ILO M8 common,PSE
+ILO M8 common,ZMB
+ILO M8 common,ZWE
+ILO M9,ALB
+ILO M9,ARG
+ILO M9,ARM
+ILO M9,BGD
+ILO M9,BLZ
+ILO M9,BEN
+ILO M9,BOL
+ILO M9,BIH
+ILO M9,BRA
+ILO M9,BGR
+ILO M9,BFA
+ILO M9,CMR
+ILO M9,TCD
+ILO M9,COL
+ILO M9,COM
+ILO M9,COD
+ILO M9,CRI
+ILO M9,CIV
+ILO M9,DOM
+ILO M9,ECU
+ILO M9,EGY
+ILO M9,SLV
+ILO M9,ETH
+ILO M9,GEO
+ILO M9,GTM
+ILO M9,GIN
+ILO M9,HND
+ILO M9,IND
+ILO M9,IDN
+ILO M9,IRQ
+ILO M9,KAZ
+ILO M9,KEN
+ILO M9,KGZ
+ILO M9,LAO
+ILO M9,LBN
+ILO M9,MDG
+ILO M9,MWI
+ILO M9,MYS
+ILO M9,MLI
+ILO M9,MRT
+ILO M9,MEX
+ILO M9,MDA
+ILO M9,MNG
+ILO M9,MNE
+ILO M9,MOZ
+ILO M9,NPL
+ILO M9,NGA
+ILO M9,MKD
+ILO M9,PAK
+ILO M9,PRY
+ILO M9,PER
+ILO M9,PHL
+ILO M9,SEN
+ILO M9,SRB
+ILO M9,SLE
+ILO M9,ZAF
+ILO M9,LKA
+ILO M9,TJK
+ILO M9,TZA
+ILO M9,THA
+ILO M9,TGO
+ILO M9,TUN
+ILO M9,TUR
+ILO M9,UGA
+ILO M9,UZB
+ILO M9,VNM
+ILO M9,PSE
+ILO M9,ZMB
+ILO M9,ZWE
+ILO recent M8,ARG
+ILO recent M8,ARM
+ILO recent M8,BGD
+ILO recent M8,BOL
+ILO recent M8,BRA
+ILO recent M8,BGR
+ILO recent M8,BFA
+ILO recent M8,TCD
+ILO recent M8,COL
+ILO recent M8,COM
+ILO recent M8,CRI
+ILO recent M8,CIV
+ILO recent M8,DOM
+ILO recent M8,ECU
+ILO recent M8,EGY
+ILO recent M8,SLV
+ILO recent M8,ETH
+ILO recent M8,GEO
+ILO recent M8,GTM
+ILO recent M8,HND
+ILO recent M8,IND
+ILO recent M8,IDN
+ILO recent M8,IRQ
+ILO recent M8,KAZ
+ILO recent M8,KEN
+ILO recent M8,KGZ
+ILO recent M8,LAO
+ILO recent M8,MDG
+ILO recent M8,MYS
+ILO recent M8,MLI
+ILO recent M8,MEX
+ILO recent M8,MDA
+ILO recent M8,MNG
+ILO recent M8,MOZ
+ILO recent M8,NPL
+ILO recent M8,NGA
+ILO recent M8,PAK
+ILO recent M8,PRY
+ILO recent M8,PER
+ILO recent M8,PHL
+ILO recent M8,SEN
+ILO recent M8,SRB
+ILO recent M8,TJK
+ILO recent M8,TGO
+ILO recent M8,TUN
+ILO recent M8,TUR
+ILO recent M8,UGA
+ILO recent M8,UZB
+ILO recent M8,PSE
+ILO recent M8,ZMB
+ILO recent M9,ARG
+ILO recent M9,ARM
+ILO recent M9,BGD
+ILO recent M9,BOL
+ILO recent M9,BRA
+ILO recent M9,BGR
+ILO recent M9,BFA
+ILO recent M9,TCD
+ILO recent M9,COL
+ILO recent M9,COM
+ILO recent M9,CRI
+ILO recent M9,CIV
+ILO recent M9,DOM
+ILO recent M9,ECU
+ILO recent M9,EGY
+ILO recent M9,SLV
+ILO recent M9,ETH
+ILO recent M9,GEO
+ILO recent M9,GTM
+ILO recent M9,HND
+ILO recent M9,IND
+ILO recent M9,IDN
+ILO recent M9,IRQ
+ILO recent M9,KAZ
+ILO recent M9,KEN
+ILO recent M9,KGZ
+ILO recent M9,LAO
+ILO recent M9,MDG
+ILO recent M9,MYS
+ILO recent M9,MLI
+ILO recent M9,MEX
+ILO recent M9,MDA
+ILO recent M9,MNG
+ILO recent M9,MOZ
+ILO recent M9,NPL
+ILO recent M9,NGA
+ILO recent M9,PAK
+ILO recent M9,PRY
+ILO recent M9,PER
+ILO recent M9,PHL
+ILO recent M9,SEN
+ILO recent M9,SRB
+ILO recent M9,TJK
+ILO recent M9,TGO
+ILO recent M9,TUN
+ILO recent M9,TUR
+ILO recent M9,UGA
+ILO recent M9,UZB
+ILO recent M9,PSE
+ILO recent M9,ZMB
+ILO lag M8,ALB
+ILO lag M8,ARG
+ILO lag M8,ARM
+ILO lag M8,BGD
+ILO lag M8,BLZ
+ILO lag M8,BEN
+ILO lag M8,BOL
+ILO lag M8,BIH
+ILO lag M8,BRA
+ILO lag M8,BGR
+ILO lag M8,BFA
+ILO lag M8,CMR
+ILO lag M8,TCD
+ILO lag M8,COL
+ILO lag M8,COM
+ILO lag M8,COD
+ILO lag M8,CRI
+ILO lag M8,CIV
+ILO lag M8,DOM
+ILO lag M8,ECU
+ILO lag M8,EGY
+ILO lag M8,SLV
+ILO lag M8,ETH
+ILO lag M8,GEO
+ILO lag M8,GTM
+ILO lag M8,GIN
+ILO lag M8,HND
+ILO lag M8,IND
+ILO lag M8,IDN
+ILO lag M8,IRQ
+ILO lag M8,KAZ
+ILO lag M8,KEN
+ILO lag M8,KGZ
+ILO lag M8,LAO
+ILO lag M8,LBN
+ILO lag M8,MDG
+ILO lag M8,MWI
+ILO lag M8,MYS
+ILO lag M8,MLI
+ILO lag M8,MRT
+ILO lag M8,MEX
+ILO lag M8,MDA
+ILO lag M8,MNG
+ILO lag M8,MNE
+ILO lag M8,MOZ
+ILO lag M8,NPL
+ILO lag M8,NGA
+ILO lag M8,MKD
+ILO lag M8,PAK
+ILO lag M8,PRY
+ILO lag M8,PER
+ILO lag M8,PHL
+ILO lag M8,SEN
+ILO lag M8,SRB
+ILO lag M8,SLE
+ILO lag M8,ZAF
+ILO lag M8,LKA
+ILO lag M8,TJK
+ILO lag M8,TZA
+ILO lag M8,THA
+ILO lag M8,TGO
+ILO lag M8,TUN
+ILO lag M8,TUR
+ILO lag M8,UGA
+ILO lag M8,UZB
+ILO lag M8,VNM
+ILO lag M8,PSE
+ILO lag M8,ZMB
+ILO lag M8,ZWE
+ILO lag M9,ALB
+ILO lag M9,ARG
+ILO lag M9,ARM
+ILO lag M9,BGD
+ILO lag M9,BLZ
+ILO lag M9,BEN
+ILO lag M9,BOL
+ILO lag M9,BIH
+ILO lag M9,BRA
+ILO lag M9,BGR
+ILO lag M9,BFA
+ILO lag M9,CMR
+ILO lag M9,TCD
+ILO lag M9,COL
+ILO lag M9,COM
+ILO lag M9,COD
+ILO lag M9,CRI
+ILO lag M9,CIV
+ILO lag M9,DOM
+ILO lag M9,ECU
+ILO lag M9,EGY
+ILO lag M9,SLV
+ILO lag M9,ETH
+ILO lag M9,GEO
+ILO lag M9,GTM
+ILO lag M9,GIN
+ILO lag M9,HND
+ILO lag M9,IND
+ILO lag M9,IDN
+ILO lag M9,IRQ
+ILO lag M9,KAZ
+ILO lag M9,KEN
+ILO lag M9,KGZ
+ILO lag M9,LAO
+ILO lag M9,LBN
+ILO lag M9,MDG
+ILO lag M9,MWI
+ILO lag M9,MYS
+ILO lag M9,MLI
+ILO lag M9,MRT
+ILO lag M9,MEX
+ILO lag M9,MDA
+ILO lag M9,MNG
+ILO lag M9,MNE
+ILO lag M9,MOZ
+ILO lag M9,NPL
+ILO lag M9,NGA
+ILO lag M9,MKD
+ILO lag M9,PAK
+ILO lag M9,PRY
+ILO lag M9,PER
+ILO lag M9,PHL
+ILO lag M9,SEN
+ILO lag M9,SRB
+ILO lag M9,SLE
+ILO lag M9,ZAF
+ILO lag M9,LKA
+ILO lag M9,TJK
+ILO lag M9,TZA
+ILO lag M9,THA
+ILO lag M9,TGO
+ILO lag M9,TUN
+ILO lag M9,TUR
+ILO lag M9,UGA
+ILO lag M9,UZB
+ILO lag M9,VNM
+ILO lag M9,PSE
+ILO lag M9,ZMB
+ILO lag M9,ZWE
+ILO exclude scope-note M8,ALB
+ILO exclude scope-note M8,ARG
+ILO exclude scope-note M8,ARM
+ILO exclude scope-note M8,BGD
+ILO exclude scope-note M8,BLZ
+ILO exclude scope-note M8,BEN
+ILO exclude scope-note M8,BOL
+ILO exclude scope-note M8,BIH
+ILO exclude scope-note M8,BRA
+ILO exclude scope-note M8,BGR
+ILO exclude scope-note M8,BFA
+ILO exclude scope-note M8,CMR
+ILO exclude scope-note M8,TCD
+ILO exclude scope-note M8,COL
+ILO exclude scope-note M8,COM
+ILO exclude scope-note M8,COD
+ILO exclude scope-note M8,CRI
+ILO exclude scope-note M8,CIV
+ILO exclude scope-note M8,DOM
+ILO exclude scope-note M8,ECU
+ILO exclude scope-note M8,EGY
+ILO exclude scope-note M8,SLV
+ILO exclude scope-note M8,ETH
+ILO exclude scope-note M8,GEO
+ILO exclude scope-note M8,GTM
+ILO exclude scope-note M8,GIN
+ILO exclude scope-note M8,HND
+ILO exclude scope-note M8,IDN
+ILO exclude scope-note M8,IRQ
+ILO exclude scope-note M8,KAZ
+ILO exclude scope-note M8,KEN
+ILO exclude scope-note M8,KGZ
+ILO exclude scope-note M8,LAO
+ILO exclude scope-note M8,LBN
+ILO exclude scope-note M8,MDG
+ILO exclude scope-note M8,MWI
+ILO exclude scope-note M8,MYS
+ILO exclude scope-note M8,MLI
+ILO exclude scope-note M8,MRT
+ILO exclude scope-note M8,MEX
+ILO exclude scope-note M8,MDA
+ILO exclude scope-note M8,MNG
+ILO exclude scope-note M8,MNE
+ILO exclude scope-note M8,MOZ
+ILO exclude scope-note M8,MKD
+ILO exclude scope-note M8,PAK
+ILO exclude scope-note M8,PRY
+ILO exclude scope-note M8,PER
+ILO exclude scope-note M8,PHL
+ILO exclude scope-note M8,SEN
+ILO exclude scope-note M8,SRB
+ILO exclude scope-note M8,SLE
+ILO exclude scope-note M8,ZAF
+ILO exclude scope-note M8,LKA
+ILO exclude scope-note M8,TJK
+ILO exclude scope-note M8,TZA
+ILO exclude scope-note M8,THA
+ILO exclude scope-note M8,TGO
+ILO exclude scope-note M8,TUN
+ILO exclude scope-note M8,TUR
+ILO exclude scope-note M8,UGA
+ILO exclude scope-note M8,UZB
+ILO exclude scope-note M8,VNM
+ILO exclude scope-note M8,PSE
+ILO exclude scope-note M8,ZMB
+ILO exclude scope-note M8,ZWE
+ILO exclude scope-note M9,ALB
+ILO exclude scope-note M9,ARG
+ILO exclude scope-note M9,ARM
+ILO exclude scope-note M9,BGD
+ILO exclude scope-note M9,BLZ
+ILO exclude scope-note M9,BEN
+ILO exclude scope-note M9,BOL
+ILO exclude scope-note M9,BIH
+ILO exclude scope-note M9,BRA
+ILO exclude scope-note M9,BGR
+ILO exclude scope-note M9,BFA
+ILO exclude scope-note M9,CMR
+ILO exclude scope-note M9,TCD
+ILO exclude scope-note M9,COL
+ILO exclude scope-note M9,COM
+ILO exclude scope-note M9,COD
+ILO exclude scope-note M9,CRI
+ILO exclude scope-note M9,CIV
+ILO exclude scope-note M9,DOM
+ILO exclude scope-note M9,ECU
+ILO exclude scope-note M9,EGY
+ILO exclude scope-note M9,SLV
+ILO exclude scope-note M9,ETH
+ILO exclude scope-note M9,GEO
+ILO exclude scope-note M9,GTM
+ILO exclude scope-note M9,GIN
+ILO exclude scope-note M9,HND
+ILO exclude scope-note M9,IDN
+ILO exclude scope-note M9,IRQ
+ILO exclude scope-note M9,KAZ
+ILO exclude scope-note M9,KEN
+ILO exclude scope-note M9,KGZ
+ILO exclude scope-note M9,LAO
+ILO exclude scope-note M9,LBN
+ILO exclude scope-note M9,MDG
+ILO exclude scope-note M9,MWI
+ILO exclude scope-note M9,MYS
+ILO exclude scope-note M9,MLI
+ILO exclude scope-note M9,MRT
+ILO exclude scope-note M9,MEX
+ILO exclude scope-note M9,MDA
+ILO exclude scope-note M9,MNG
+ILO exclude scope-note M9,MNE
+ILO exclude scope-note M9,MOZ
+ILO exclude scope-note M9,MKD
+ILO exclude scope-note M9,PAK
+ILO exclude scope-note M9,PRY
+ILO exclude scope-note M9,PER
+ILO exclude scope-note M9,PHL
+ILO exclude scope-note M9,SEN
+ILO exclude scope-note M9,SRB
+ILO exclude scope-note M9,SLE
+ILO exclude scope-note M9,ZAF
+ILO exclude scope-note M9,LKA
+ILO exclude scope-note M9,TJK
+ILO exclude scope-note M9,TZA
+ILO exclude scope-note M9,THA
+ILO exclude scope-note M9,TGO
+ILO exclude scope-note M9,TUN
+ILO exclude scope-note M9,TUR
+ILO exclude scope-note M9,UGA
+ILO exclude scope-note M9,UZB
+ILO exclude scope-note M9,VNM
+ILO exclude scope-note M9,PSE
+ILO exclude scope-note M9,ZMB
+ILO exclude scope-note M9,ZWE
+Joint common M8,ALB
+Joint common M8,ARG
+Joint common M8,ARM
+Joint common M8,BGD
+Joint common M8,BEN
+Joint common M8,BOL
+Joint common M8,BRA
+Joint common M8,BFA
+Joint common M8,CMR
+Joint common M8,TCD
+Joint common M8,COL
+Joint common M8,COM
+Joint common M8,CRI
+Joint common M8,CIV
+Joint common M8,DOM
+Joint common M8,ECU
+Joint common M8,SLV
+Joint common M8,ETH
+Joint common M8,GIN
+Joint common M8,HND
+Joint common M8,IDN
+Joint common M8,KAZ
+Joint common M8,KGZ
+Joint common M8,LAO
+Joint common M8,MWI
+Joint common M8,MLI
+Joint common M8,MEX
+Joint common M8,MDA
+Joint common M8,MNG
+Joint common M8,MOZ
+Joint common M8,NGA
+Joint common M8,PAK
+Joint common M8,PRY
+Joint common M8,PER
+Joint common M8,PHL
+Joint common M8,SEN
+Joint common M8,SRB
+Joint common M8,SLE
+Joint common M8,ZAF
+Joint common M8,LKA
+Joint common M8,THA
+Joint common M8,TGO
+Joint common M8,TUR
+Joint common M8,UZB
+Joint common M8,VNM
+Joint common M8,ZWE
+Joint ASPIRE,ALB
+Joint ASPIRE,ARG
+Joint ASPIRE,ARM
+Joint ASPIRE,BGD
+Joint ASPIRE,BEN
+Joint ASPIRE,BOL
+Joint ASPIRE,BRA
+Joint ASPIRE,BFA
+Joint ASPIRE,CMR
+Joint ASPIRE,TCD
+Joint ASPIRE,COL
+Joint ASPIRE,COM
+Joint ASPIRE,CRI
+Joint ASPIRE,CIV
+Joint ASPIRE,DOM
+Joint ASPIRE,ECU
+Joint ASPIRE,SLV
+Joint ASPIRE,ETH
+Joint ASPIRE,GIN
+Joint ASPIRE,HND
+Joint ASPIRE,IDN
+Joint ASPIRE,KAZ
+Joint ASPIRE,KGZ
+Joint ASPIRE,LAO
+Joint ASPIRE,MWI
+Joint ASPIRE,MLI
+Joint ASPIRE,MEX
+Joint ASPIRE,MDA
+Joint ASPIRE,MNG
+Joint ASPIRE,MOZ
+Joint ASPIRE,NGA
+Joint ASPIRE,PAK
+Joint ASPIRE,PRY
+Joint ASPIRE,PER
+Joint ASPIRE,PHL
+Joint ASPIRE,SEN
+Joint ASPIRE,SRB
+Joint ASPIRE,SLE
+Joint ASPIRE,ZAF
+Joint ASPIRE,LKA
+Joint ASPIRE,THA
+Joint ASPIRE,TGO
+Joint ASPIRE,TUR
+Joint ASPIRE,UZB
+Joint ASPIRE,VNM
+Joint ASPIRE,ZWE
+Joint ILO,ALB
+Joint ILO,ARG
+Joint ILO,ARM
+Joint ILO,BGD
+Joint ILO,BEN
+Joint ILO,BOL
+Joint ILO,BRA
+Joint ILO,BFA
+Joint ILO,CMR
+Joint ILO,TCD
+Joint ILO,COL
+Joint ILO,COM
+Joint ILO,CRI
+Joint ILO,CIV
+Joint ILO,DOM
+Joint ILO,ECU
+Joint ILO,SLV
+Joint ILO,ETH
+Joint ILO,GIN
+Joint ILO,HND
+Joint ILO,IDN
+Joint ILO,KAZ
+Joint ILO,KGZ
+Joint ILO,LAO
+Joint ILO,MWI
+Joint ILO,MLI
+Joint ILO,MEX
+Joint ILO,MDA
+Joint ILO,MNG
+Joint ILO,MOZ
+Joint ILO,NGA
+Joint ILO,PAK
+Joint ILO,PRY
+Joint ILO,PER
+Joint ILO,PHL
+Joint ILO,SEN
+Joint ILO,SRB
+Joint ILO,SLE
+Joint ILO,ZAF
+Joint ILO,LKA
+Joint ILO,THA
+Joint ILO,TGO
+Joint ILO,TUR
+Joint ILO,UZB
+Joint ILO,VNM
+Joint ILO,ZWE
+Joint both,ALB
+Joint both,ARG
+Joint both,ARM
+Joint both,BGD
+Joint both,BEN
+Joint both,BOL
+Joint both,BRA
+Joint both,BFA
+Joint both,CMR
+Joint both,TCD
+Joint both,COL
+Joint both,COM
+Joint both,CRI
+Joint both,CIV
+Joint both,DOM
+Joint both,ECU
+Joint both,SLV
+Joint both,ETH
+Joint both,GIN
+Joint both,HND
+Joint both,IDN
+Joint both,KAZ
+Joint both,KGZ
+Joint both,LAO
+Joint both,MWI
+Joint both,MLI
+Joint both,MEX
+Joint both,MDA
+Joint both,MNG
+Joint both,MOZ
+Joint both,NGA
+Joint both,PAK
+Joint both,PRY
+Joint both,PER
+Joint both,PHL
+Joint both,SEN
+Joint both,SRB
+Joint both,SLE
+Joint both,ZAF
+Joint both,LKA
+Joint both,THA
+Joint both,TGO
+Joint both,TUR
+Joint both,UZB
+Joint both,VNM
+Joint both,ZWE
+ILO M9 interaction,ALB
+ILO M9 interaction,ARG
+ILO M9 interaction,ARM
+ILO M9 interaction,BGD
+ILO M9 interaction,BLZ
+ILO M9 interaction,BEN
+ILO M9 interaction,BOL
+ILO M9 interaction,BIH
+ILO M9 interaction,BRA
+ILO M9 interaction,BGR
+ILO M9 interaction,BFA
+ILO M9 interaction,CMR
+ILO M9 interaction,TCD
+ILO M9 interaction,COL
+ILO M9 interaction,COM
+ILO M9 interaction,COD
+ILO M9 interaction,CRI
+ILO M9 interaction,CIV
+ILO M9 interaction,DOM
+ILO M9 interaction,ECU
+ILO M9 interaction,EGY
+ILO M9 interaction,SLV
+ILO M9 interaction,ETH
+ILO M9 interaction,GEO
+ILO M9 interaction,GTM
+ILO M9 interaction,GIN
+ILO M9 interaction,HND
+ILO M9 interaction,IND
+ILO M9 interaction,IDN
+ILO M9 interaction,IRQ
+ILO M9 interaction,KAZ
+ILO M9 interaction,KEN
+ILO M9 interaction,KGZ
+ILO M9 interaction,LAO
+ILO M9 interaction,LBN
+ILO M9 interaction,MDG
+ILO M9 interaction,MWI
+ILO M9 interaction,MYS
+ILO M9 interaction,MLI
+ILO M9 interaction,MRT
+ILO M9 interaction,MEX
+ILO M9 interaction,MDA
+ILO M9 interaction,MNG
+ILO M9 interaction,MNE
+ILO M9 interaction,MOZ
+ILO M9 interaction,NPL
+ILO M9 interaction,NGA
+ILO M9 interaction,MKD
+ILO M9 interaction,PAK
+ILO M9 interaction,PRY
+ILO M9 interaction,PER
+ILO M9 interaction,PHL
+ILO M9 interaction,SEN
+ILO M9 interaction,SRB
+ILO M9 interaction,SLE
+ILO M9 interaction,ZAF
+ILO M9 interaction,LKA
+ILO M9 interaction,TJK
+ILO M9 interaction,TZA
+ILO M9 interaction,THA
+ILO M9 interaction,TGO
+ILO M9 interaction,TUN
+ILO M9 interaction,TUR
+ILO M9 interaction,UGA
+ILO M9 interaction,UZB
+ILO M9 interaction,VNM
+ILO M9 interaction,PSE
+ILO M9 interaction,ZMB
+ILO M9 interaction,ZWE
+All-income ILO M8,ALB
+All-income ILO M8,ARG
+All-income ILO M8,ARM
+All-income ILO M8,BGD
+All-income ILO M8,BLZ
+All-income ILO M8,BEN
+All-income ILO M8,BOL
+All-income ILO M8,BIH
+All-income ILO M8,BRA
+All-income ILO M8,BGR
+All-income ILO M8,BFA
+All-income ILO M8,CMR
+All-income ILO M8,TCD
+All-income ILO M8,COL
+All-income ILO M8,COM
+All-income ILO M8,COD
+All-income ILO M8,CRI
+All-income ILO M8,CIV
+All-income ILO M8,HRV
+All-income ILO M8,DOM
+All-income ILO M8,ECU
+All-income ILO M8,EGY
+All-income ILO M8,SLV
+All-income ILO M8,ETH
+All-income ILO M8,GEO
+All-income ILO M8,GTM
+All-income ILO M8,GIN
+All-income ILO M8,HND
+All-income ILO M8,IND
+All-income ILO M8,IDN
+All-income ILO M8,IRQ
+All-income ILO M8,KAZ
+All-income ILO M8,KEN
+All-income ILO M8,KGZ
+All-income ILO M8,LAO
+All-income ILO M8,LBN
+All-income ILO M8,MDG
+All-income ILO M8,MWI
+All-income ILO M8,MYS
+All-income ILO M8,MLI
+All-income ILO M8,MRT
+All-income ILO M8,MEX
+All-income ILO M8,MDA
+All-income ILO M8,MNG
+All-income ILO M8,MNE
+All-income ILO M8,MOZ
+All-income ILO M8,NPL
+All-income ILO M8,NGA
+All-income ILO M8,MKD
+All-income ILO M8,PAK
+All-income ILO M8,PAN
+All-income ILO M8,PRY
+All-income ILO M8,PER
+All-income ILO M8,PHL
+All-income ILO M8,POL
+All-income ILO M8,ROU
+All-income ILO M8,SEN
+All-income ILO M8,SRB
+All-income ILO M8,SLE
+All-income ILO M8,ZAF
+All-income ILO M8,LKA
+All-income ILO M8,TJK
+All-income ILO M8,TZA
+All-income ILO M8,THA
+All-income ILO M8,TGO
+All-income ILO M8,TUN
+All-income ILO M8,TUR
+All-income ILO M8,UGA
+All-income ILO M8,UZB
+All-income ILO M8,VNM
+All-income ILO M8,PSE
+All-income ILO M8,ZMB
+All-income ILO M8,ZWE
+All-income ILO M9,ALB
+All-income ILO M9,ARG
+All-income ILO M9,ARM
+All-income ILO M9,BGD
+All-income ILO M9,BLZ
+All-income ILO M9,BEN
+All-income ILO M9,BOL
+All-income ILO M9,BIH
+All-income ILO M9,BRA
+All-income ILO M9,BGR
+All-income ILO M9,BFA
+All-income ILO M9,CMR
+All-income ILO M9,TCD
+All-income ILO M9,COL
+All-income ILO M9,COM
+All-income ILO M9,COD
+All-income ILO M9,CRI
+All-income ILO M9,CIV
+All-income ILO M9,HRV
+All-income ILO M9,DOM
+All-income ILO M9,ECU
+All-income ILO M9,EGY
+All-income ILO M9,SLV
+All-income ILO M9,ETH
+All-income ILO M9,GEO
+All-income ILO M9,GTM
+All-income ILO M9,GIN
+All-income ILO M9,HND
+All-income ILO M9,IND
+All-income ILO M9,IDN
+All-income ILO M9,IRQ
+All-income ILO M9,KAZ
+All-income ILO M9,KEN
+All-income ILO M9,KGZ
+All-income ILO M9,LAO
+All-income ILO M9,LBN
+All-income ILO M9,MDG
+All-income ILO M9,MWI
+All-income ILO M9,MYS
+All-income ILO M9,MLI
+All-income ILO M9,MRT
+All-income ILO M9,MEX
+All-income ILO M9,MDA
+All-income ILO M9,MNG
+All-income ILO M9,MNE
+All-income ILO M9,MOZ
+All-income ILO M9,NPL
+All-income ILO M9,NGA
+All-income ILO M9,MKD
+All-income ILO M9,PAK
+All-income ILO M9,PAN
+All-income ILO M9,PRY
+All-income ILO M9,PER
+All-income ILO M9,PHL
+All-income ILO M9,POL
+All-income ILO M9,ROU
+All-income ILO M9,SEN
+All-income ILO M9,SRB
+All-income ILO M9,SLE
+All-income ILO M9,ZAF
+All-income ILO M9,LKA
+All-income ILO M9,TJK
+All-income ILO M9,TZA
+All-income ILO M9,THA
+All-income ILO M9,TGO
+All-income ILO M9,TUN
+All-income ILO M9,TUR
+All-income ILO M9,UGA
+All-income ILO M9,UZB
+All-income ILO M9,VNM
+All-income ILO M9,PSE
+All-income ILO M9,ZMB
+All-income ILO M9,ZWE
