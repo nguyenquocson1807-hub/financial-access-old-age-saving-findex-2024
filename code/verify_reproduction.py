@@ -20,6 +20,6 @@ for p in (D/'Vietnam').glob('*.csv'):check(p,ROOT/'data/derived'/p.name)
 for p in (D/'sample_build').glob('*.csv'):check(p,ROOT/'data/samples'/p.name)
 for p in (D/'table_build').glob('*.csv'):
  if p.name.startswith(('desc_','corr_','identities')):check(p,ROOT/'data/derived'/p.name)
-assert len(list((D/'paper_outputs/tables').glob('*.csv')))==31
+assert len(list((D/'paper_outputs/tables').glob('*.csv')))==36
 pd.DataFrame(checks,columns=['file','status']).to_csv(D/'reproduction_checks.csv',index=False)
 print(f'{len(checks)} published tables/data files reproduced successfully.')

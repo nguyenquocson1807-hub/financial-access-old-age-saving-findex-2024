@@ -34,3 +34,8 @@ Figure 1,National rates with confidence intervals,figures/Figure_01.png,figures/
 Figure 2,92 LMIC points and two fitted lines,figures/Figure_02.png,figures/Figure_02_points.csv; figures/Figure_02_fitted_lines.csv
 Figure A1,Standardized ridge paths,figures/Figure_A01.png,figures/Figure_A01_data.csv
 Figure A2,Age-specific estimates and confidence intervals,figures/Figure_A02.png,figures/Figure_A02_data.csv
+Table A10 A,Common sample coefficients,tables/appendix/Table_A10_A.csv,tables/supplement/Economy_robustness_coefficients.csv
+Table A10 B,Grouped Gelbach decomposition,tables/appendix/Table_A10_B.csv,data/derived/gelbach.csv; data/derived/gelbach_bootstrap.csv
+Table A11 A,Robustness matrix regional M1–M4,tables/appendix/Table_A11_A.csv,tables/supplement/Economy_robustness_coefficients.csv; tables/supplement/Economy_robust_MM.csv
+Table A11 B,Bootstrap and leave-one-out,tables/appendix/Table_A11_B.csv,tables/supplement/Economy_bootstrap.csv; tables/supplement/Economy_influence_flags.csv
+Table A12,Viet Nam adjusted marginal effects,tables/appendix/Table_A12.csv,tables/supplement/VN_adjusted_marginal_effects.csv

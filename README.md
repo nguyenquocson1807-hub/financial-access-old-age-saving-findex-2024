@@ -1,4 +1,4 @@
-# Saving for Old Age and Financial Worry in Low- and Middle-Income Economies, with Evidence from Viet Nam
+# Saving for Old Age and Top Financial Concerns in Low- and Middle-Income Economies: Evidence from Viet Nam
 
 Replication package for the submitted manuscript. The study uses the **Global Findex Database 2025 (2024 survey)**, public-use Global Findex microdata v03, World Development Indicators (WDI) and the Atlas of Social Protection Indicators of Resilience and Equity (ASPIRE).
 
@@ -8,8 +8,8 @@ Start with the [exhibit index](EXHIBIT_INDEX.csv). The paths below follow the **
 
 | Directory | Contents |
 | --- | --- |
-| [tables/main](tables/main) | Tables 1–13, including every panel of Tables 2, 2a, 3 and 5, plus the sample-selection flow. Formatted CSVs reproduce the printed cells. |
-| [tables/appendix](tables/appendix) | Tables A1–A9, including the 141 published economies and the Figure 2 audit. |
+| [tables/main](tables/main) | Tables 1–13, including every panel of Tables 2, 2a, 3 and 5, plus the sample-selection flow. Formatted CSVs reproduce the numerical cells; the revised manuscript uses descriptive labels instead of some technical variable codes. |
+| [tables/appendix](tables/appendix) | Tables A1–A12, including the 141 published economies and the Figure 2 audit. |
 | [figures](figures) | Figures 1, 2, A1 and A2 as PNGs, with exact plotting coordinates, estimates, confidence intervals and fitted lines in CSVs. |
 | [tables/supplement](tables/supplement) | Additional full-precision Viet Nam counts and adjusted marginal effects, regional-model robustness and influence checks, common-sample estimates, exploratory robust MM, fractional logit, pension interactions and wild bootstrap, pooled income-interaction Wald test, and cross-wave series availability. |
 | [data/derived](data/derived) | Full-precision statistical output, country-level estimates, coefficients, covariance-derived standard errors/intervals, model counts and membership, and descriptive/OLS identities. |
@@ -64,3 +64,6 @@ The pipeline estimates all primary and supplementary models, builds the printed 
 - World Bank: Atlas of Social Protection Indicators of Resilience and Equity, Social Protection and Jobs Global Practice. [ASPIRE catalog](https://datacatalog.worldbank.org/search/dataset/0037942/the-atlas-of-social-protection-indicators-of-resilience-and-equity). Archived April 2025 Stata export.
 
 Published aggregate data and selected contextual indicators are shared with attribution under their source terms (CC BY 4.0 where identified by the providers). See the [World Bank dataset terms](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets) and [data licensing](https://datacatalog.worldbank.org/public-licenses). These extracts have been filtered, reshaped, merged and used to calculate author-derived statistics. No respondent-level records, manuscript, private correspondence or personal contact details are distributed. The analyses are the authors' work; the World Bank does not endorse them.
+
+## Additional appendix tables
+Tables A10–A12 collate the existing full-precision common-sample, Gelbach, robustness and Viet Nam marginal-effects outputs. The one-command pipeline regenerates these tables with `code/build_revision_appendix.py`. No new estimator or source is introduced by these formatted panels.

@@ -1,0 +1,5 @@
+﻿Model,Bootstrap 95% CI,Leave-one-out range,Valid draws
+Regional M1,"[0.1677, 0.4595]",0.2649–0.3450,993
+Regional M2,"[0.0992, 0.5318]",0.2292–0.3741,991
+Regional M3,"[0.1930, 0.6137]",0.3280–0.4164,993
+Regional M4,"[0.1558, 0.6340]",0.3079–0.4160,995
